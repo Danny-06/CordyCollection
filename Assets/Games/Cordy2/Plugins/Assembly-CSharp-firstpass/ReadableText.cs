@@ -21,6 +21,8 @@ public class ReadableText : IComparable<ReadableText>
 
 	public string Spanish;
 
+	public string Russian;   // port
+
 	private string[] mText;
 
 	public int CompareTo(ReadableText text)
@@ -44,6 +46,7 @@ public class ReadableText : IComparable<ReadableText>
 		mText[5] = German;
 		mText[6] = Italian;
 		mText[7] = Spanish;
+		mText[8] = Russian;
 	}
 
 	private void PerformReplacementsForTV()

@@ -177,6 +177,15 @@ public static class PortCompat
 		{
 			return picked;
 		}
+		// "-lang <code>" on the command line picks the language (es, fr, de, it, ru, ja, ko, zh, en)
+		string[] args = System.Environment.GetCommandLineArgs();
+		for (int i = 0; i + 1 < args.Length; i++)
+		{
+			if (args[i] == "-lang")
+			{
+				return args[i + 1].ToLowerInvariant();
+			}
+		}
 		switch (Application.systemLanguage)
 		{
 		case SystemLanguage.Japanese: return "ja";

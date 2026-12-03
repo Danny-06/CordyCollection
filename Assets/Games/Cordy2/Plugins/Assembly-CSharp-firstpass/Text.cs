@@ -129,6 +129,9 @@ public class Text : LocalizableText
 		case "es":
 			currentLanguage = Language.Spanish;
 			break;
+		case "ru":   // port
+			currentLanguage = Language.Russian;
+			break;
 		}
 		if (language.StartsWith("zh"))
 		{

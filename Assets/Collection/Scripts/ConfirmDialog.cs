@@ -182,7 +182,9 @@ namespace CordyCollection
 				}
 			}
 			mDim.color = new Color(0.01f, 0.02f, 0.08f, 0.68f * fade);
-			mPanel.localScale = Vector3.one * Mathf.LerpUnclamped(0.75f, 1f, open);
+			// Narrow (portrait) screens: the panel and its glow shrink to fit the width.
+			float fit = Mathf.Min(1f, mRoot.rect.width / (1000f + 120f));
+			mPanel.localScale = Vector3.one * (Mathf.LerpUnclamped(0.75f, 1f, open) * fit);
 			CanvasGroupAlpha(mPanel, fade);
 			float pulse = 0.5f + 0.5f * Mathf.Sin(now * 5f);
 			Style(mYes, mFocus == 0, pulse);

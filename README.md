@@ -5,19 +5,29 @@
 The three games were made by SilverTree Media. This is an unofficial fan project, not connected with them: it
 rebuilds the original Android releases as Unity projects and puts them together behind one menu.
 
+<p align="center">
+  <img src="docs/images/menu.jpg" alt="The selection screen" width="68%">
+  <img src="docs/images/menu_portrait.jpg" alt="The selection screen on a portrait screen" width="19%">
+</p>
+
+| Cordy | Cordy 2 | Cordy Sky |
+| :---: | :---: | :---: |
+| <img src="docs/images/cordy.jpg" alt="Cordy" height="220"> | <img src="docs/images/cordy2.jpg" alt="Cordy 2" height="220"> | <img src="docs/images/cordy_sky.jpg" alt="Cordy Sky" height="220"> |
+
 ## What's in it
 
 - **A selection screen** with the three games. You can use a mouse, touch, the keyboard (arrows + Enter) or a
-  gamepad.
+  gamepad. On a portrait screen (a phone held upright) the cards are stacked one above the other.
 - **Back / Escape** inside a game asks "leave the game?" and returns to the selection screen. On the selection
   screen it asks whether to quit.
 - **All levels unlocked** and no in-app purchases.
 - **Languages:** English, Spanish, French, German, Italian, Russian, Japanese, Korean and Chinese.
-  - The language button at the top right of the selection screen picks one for the menu and all three games.
+  - The language button on the selection screen (top right; at the bottom on a portrait screen) picks one for the menu and all three games.
     "Automatic" follows the system language.
   - Cordy 1 originally had English only; its translations were added for this collection. Some reuse Cordy 2's
     official wording.
-  - Cordy 2 has no Russian and shows English instead.
+  - Cordy 2 originally had no Russian. It now uses Cordy Sky's official Russian font and wording, plus
+    translations written for this collection.
 - **Saves next to the app:**
   - Windows: a `Saves` folder beside `CordyCollection.exe`. To move or back up your progress, copy that folder.
   - Android: `Documents/Cordy Collection`. On Android 11 and newer the app asks once for "All files access", so

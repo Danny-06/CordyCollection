@@ -19,6 +19,7 @@ namespace CordyCollection
 			public GameInfo Game;
 			public RectTransform Rt;
 			public RawImage Art;
+			public RectTransform Window, Rim;
 			public Image Glow;
 			public RectTransform PlayRt;
 			public Image PlayGlow;
@@ -26,6 +27,7 @@ namespace CordyCollection
 			public UiButton PlayButton;
 			public CordyText PlayLabel;
 			public float Appear;
+			public float Scale = 1f;
 		}
 
 		private readonly List<Card> mCards = new List<Card>();
@@ -41,12 +43,19 @@ namespace CordyCollection
 		private float mAxisRepeat;
 		private int mHeldDir;
 
-		// The language button (top right): opens the language list. Up arrow focuses it, Down goes back.
+		// The language button (top right; bottom centre in portrait): opens the language list. Up arrow focuses
+		// it, Down goes back (in portrait: Down past the last card, Up to come back).
 		private RectTransform mLangRt;
 		private UiButton mLangButton;
 		private Image mLangGlow;
 		private CordyText mLangCaption, mLangName;
 		private bool mLangFocus;
+
+		// Portrait screens (a phone held upright): the cards are stacked and laid out wide, the language button
+		// moves to the bottom, and Up/Down choose. Checked every frame, since a phone can turn on this screen.
+		private bool mPortrait;
+		private bool mLaidOut;
+		private float mFit = 1f;   // portrait: shrinks the column when the screen is narrower than the 1000-wide cards
 
 		public static SelectorMenu Create()
 		{
@@ -80,6 +89,7 @@ namespace CordyCollection
 				}
 			}
 			BuildLanguageButton();
+			ApplyLayout(Screen.height > Screen.width);
 			Lang.Changed += RefreshTexts;
 			mMusic = gameObject.AddComponent<AudioSource>();
 			mMusic.clip = Resources.Load<AudioClip>("Collection/menu_music");
@@ -194,6 +204,7 @@ namespace CordyCollection
 
 			// The game's title art in a rounded window.
 			RectTransform window = UiKit.Place(UiKit.Rect(c.Rt, "ArtWindow"), new Vector2(0.5f, 1f), new Vector2(0f, -178f), new Vector2(472f, 266f));
+			c.Window = window;
 			Image mask = window.gameObject.AddComponent<Image>();
 			mask.sprite = UiKit.Rounded(26);
 			mask.type = Image.Type.Sliced;
@@ -204,6 +215,7 @@ namespace CordyCollection
 			Image rim = UiKit.Image(c.Rt, "ArtRim", UiKit.Rounded(28), new Color(0.45f, 0.88f, 1f, 0.9f));
 			UiKit.Place(rim.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -178f), new Vector2(482f, 276f));
 			rim.transform.SetSiblingIndex(window.GetSiblingIndex());
+			c.Rim = rim.rectTransform;
 
 			// Name strip along the bottom of the picture.
 			RawImage shade = UiKit.Raw(window, "Shade", UiKit.Gradient("card_shade", new Color(0f, 0f, 0f, 0f), new Color(0.02f, 0.03f, 0.1f, 0.92f)), Color.white);
@@ -235,6 +247,51 @@ namespace CordyCollection
 			c.PlayButton.onHover = () => Select(i);
 			c.PlayButton.onClick = () => { Select(i); Launch(); };
 			mCards.Add(c);
+		}
+
+		// Landscape: three square cards side by side, art on top, PLAY below.
+		// Portrait: three wide cards one above the other, art on the left, PLAY on the right.
+		private void ApplyLayout(bool portrait)
+		{
+			mPortrait = portrait;
+			mLaidOut = true;
+			foreach (Card c in mCards)
+			{
+				if (portrait)
+				{
+					c.Rt.sizeDelta = new Vector2(1000f, 400f);
+					Vector2 left = new Vector2(0f, 0.5f);
+					PlaceAt(c.Window, left, new Vector2(330f, 4f), 1.15f);
+					PlaceAt(c.Rim, left, new Vector2(330f, 4f), 1.15f);
+					PlaceAt(c.PlayRt, new Vector2(1f, 0.5f), new Vector2(-200f, 0f), 1f);
+				}
+				else
+				{
+					c.Rt.sizeDelta = new Vector2(540f, 540f);
+					Vector2 top = new Vector2(0.5f, 1f);
+					PlaceAt(c.Window, top, new Vector2(0f, -178f), 1f);
+					PlaceAt(c.Rim, top, new Vector2(0f, -178f), 1f);
+					PlaceAt(c.PlayRt, new Vector2(0.5f, 0f), new Vector2(0f, 118f), 1f);
+				}
+			}
+			Vector2 corner = portrait ? new Vector2(0.5f, 0f) : new Vector2(1f, 1f);
+			mLangRt.anchorMin = corner;
+			mLangRt.anchorMax = corner;
+		}
+
+		private static void PlaceAt(RectTransform rt, Vector2 anchor, Vector2 pos, float scale)
+		{
+			rt.anchorMin = anchor;
+			rt.anchorMax = anchor;
+			rt.anchoredPosition = pos;
+			rt.localScale = new Vector3(scale, scale, 1f);
+		}
+
+		// Where card i rests: in a row (landscape) or in a column between the title and the language button.
+		private Vector2 CardPos(int i)
+		{
+			float centre = i - (mCards.Count - 1) * 0.5f;
+			return mPortrait ? new Vector2(0f, -90f - centre * 440f * mFit) : new Vector2(centre * 600f, -150f);
 		}
 
 		private void Select(int i)
@@ -270,6 +327,11 @@ namespace CordyCollection
 			float now = Time.unscaledTime;
 			float dt = Time.unscaledDeltaTime;
 			float t = now - mStart;
+			bool portrait = Screen.height > Screen.width;
+			if (!mLaidOut || portrait != mPortrait)
+			{
+				ApplyLayout(portrait);
+			}
 			if (!mLaunching && !Shell.DialogOpen && !LanguagePicker.IsOpen)
 			{
 				HandleKeys(dt);
@@ -287,6 +349,7 @@ namespace CordyCollection
 				rt.anchoredPosition = new Vector2(0f, Mathf.Repeat(t * d.w + d.y * 100f, 1080f) - 540f) * 0.05f;
 			}
 
+			mFit = mPortrait ? Mathf.Min(1f, (mCanvas.rect.width - 40f) / 1000f, (mCanvas.rect.height - 520f) / 1280f) : 1f;
 			float pulse = 0.5f + 0.5f * Mathf.Sin(now * 4f);
 			float k = 1f - Mathf.Exp(-dt * 12f);
 			for (int i = 0; i < mCards.Count; i++)
@@ -294,15 +357,18 @@ namespace CordyCollection
 				Card c = mCards[i];
 				bool sel = i == mSelected;
 				float appear = UiKit.Back((t - 0.15f - i * 0.1f) / 0.5f);
-				float target = mLaunching ? (sel ? 1.1f : 0.9f) : (sel ? 1.06f : 0.95f);
+				float target = mLaunching ? (sel ? 1.1f : 0.9f) : (sel ? (mPortrait ? 1.03f : 1.06f) : 0.95f);
 				if (sel && (c.Button.pressed || c.PlayButton.pressed))
 				{
 					target = 1.0f;
 				}
-				float s = Mathf.Lerp(c.Rt.localScale.x, target, k);
-				c.Rt.localScale = Vector3.one * s;
-				float x = (i - (mCards.Count - 1) * 0.5f) * 600f;
-				c.Rt.anchoredPosition = new Vector2(x, -150f - (1f - appear) * 700f + (sel ? Mathf.Sin(now * 2f) * 5f : 0f));
+				c.Scale = Mathf.Lerp(c.Scale, target, k);
+				c.Rt.localScale = Vector3.one * (c.Scale * mFit);
+				Vector2 rest = CardPos(i);
+				float bob = sel ? Mathf.Sin(now * 2f) * 5f : 0f;
+				c.Rt.anchoredPosition = mPortrait
+					? new Vector2(rest.x + (1f - appear) * 1200f, rest.y + bob)
+					: new Vector2(rest.x, rest.y - (1f - appear) * 700f + bob);
 				c.Glow.color = new Color(0.35f, 0.9f, 1f, sel ? 0.45f + 0.3f * pulse : 0f);
 				c.Art.color = Color.Lerp(c.Art.color, sel ? Color.white : new Color(0.62f, 0.66f, 0.78f), k);
 				c.PlayGlow.color = new Color(1f, 1f, 0.7f, sel ? 0.25f + 0.25f * pulse : 0f);
@@ -313,7 +379,8 @@ namespace CordyCollection
 			float langTarget = mLangButton.pressed ? 0.95f : (langLit ? 1.05f + 0.015f * pulse : 1f);
 			mLangRt.localScale = Vector3.one * Mathf.Lerp(mLangRt.localScale.x, langTarget, k);
 			mLangGlow.color = new Color(0.35f, 0.9f, 1f, langLit ? 0.35f + 0.25f * pulse : 0f);
-			mLangRt.anchoredPosition = new Vector2(-215f, -78f + (1f - UiKit.Ease(t / 0.6f)) * 200f);
+			float langIn = (1f - UiKit.Ease(t / 0.6f)) * 200f;
+			mLangRt.anchoredPosition = mPortrait ? new Vector2(0f, 110f - langIn) : new Vector2(-215f, -78f + langIn);
 
 			float vol = mLaunching ? Mathf.MoveTowards(mMusic.volume, 0f, dt * 1.5f) : Mathf.MoveTowards(mMusic.volume, 0.55f, dt * 0.5f);
 			mMusic.volume = vol;
@@ -324,12 +391,15 @@ namespace CordyCollection
 			// One held direction from keys or a stick. The merged "Horizontal" axis also holds the arrow keys,
 			// so keys and axis are combined into one direction, not added: a press moves one card, holding it
 			// repeats after a pause. Stops at the first and last card.
+			// In portrait the cards are a column: Up/Down move between them (Left/Right still work too).
 			int dir = 0;
-			if (Input.GetKey(KeyCode.LeftArrow) || Input.GetKey(KeyCode.A))
+			bool back = Input.GetKey(KeyCode.LeftArrow) || Input.GetKey(KeyCode.A) || (mPortrait && (Input.GetKey(KeyCode.UpArrow) || Input.GetKey(KeyCode.W)));
+			bool forward = Input.GetKey(KeyCode.RightArrow) || Input.GetKey(KeyCode.D) || (mPortrait && (Input.GetKey(KeyCode.DownArrow) || Input.GetKey(KeyCode.S)));
+			if (back)
 			{
 				dir = -1;
 			}
-			else if (Input.GetKey(KeyCode.RightArrow) || Input.GetKey(KeyCode.D))
+			else if (forward)
 			{
 				dir = 1;
 			}
@@ -339,6 +409,10 @@ namespace CordyCollection
 				try
 				{
 					axis = Input.GetAxisRaw("Horizontal");
+					if (mPortrait && Mathf.Abs(axis) < 0.6f)
+					{
+						axis = -Input.GetAxisRaw("Vertical");
+					}
 				}
 				catch (System.ArgumentException)
 				{
@@ -368,7 +442,23 @@ namespace CordyCollection
 					mAxisRepeat = 0.25f;
 				}
 			}
-			if (move != 0)
+			if (mPortrait)
+			{
+				// The language button is below the last card: Down from there reaches it, Up comes back.
+				if (move > 0 && mSelected == mCards.Count - 1)
+				{
+					mLangFocus = true;
+				}
+				else if (move < 0 && mLangFocus)
+				{
+					mLangFocus = false;
+				}
+				else if (move != 0 && !mLangFocus)
+				{
+					mSelected = Mathf.Clamp(mSelected + move, 0, mCards.Count - 1);
+				}
+			}
+			else if (move != 0)
 			{
 				mSelected = Mathf.Clamp(mSelected + move, 0, mCards.Count - 1);
 				mLangFocus = false;
@@ -382,7 +472,11 @@ namespace CordyCollection
 			catch (System.ArgumentException)
 			{
 			}
-			if (Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W) || (vertical > 0.6f && !mLangFocus && mHeldDir == 0))
+			if (mPortrait)
+			{
+				// handled with the cards above
+			}
+			else if (Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W) || (vertical > 0.6f && !mLangFocus && mHeldDir == 0))
 			{
 				mLangFocus = true;
 			}

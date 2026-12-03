@@ -95,8 +95,8 @@ nothing reacts to the games' input set-up). Art, all taken from the games:
   list: "automatic" (the system's language) and English, Spanish, French, German, Italian, Russian, Japanese,
   Korean, Chinese, each written in its own letters. The choice is `Language` in `collection.txt` (`Lang.cs`)
   and the games use it too (see the hand edits). Cordy 1 gained these languages in its own port
-  (`E:\development\Cordy\Cordy_Unity\PortNotes\lang\README.md`); Cordy 2 has no Russian and stays in English
-  for it; Sky has all nine.
+  (`E:\development\Cordy\Cordy_Unity\PortNotes\lang\README.md`), Cordy 2 gained Russian in its port (Cordy Sky's
+  font and wording, see that port's README); Sky has all nine.
 - The menu's words are in `Resources/Collection/texts.txt` (all nine languages; `Texts.cs` reads it).
   Russian, Japanese, Korean and Chinese need letters the games' font lacks: `font_<set>.png/.json`, made by
   `tools/menu_fonts.py` from `texts.txt` (letters the games' font has are copied from `font.png`, the others
@@ -105,6 +105,13 @@ nothing reacts to the games' input set-up). Art, all taken from the games:
   Chinese between characters, and with `maxWidth` shrinks a one-line text that would not fit.
 - The launcher icon (`Assets/Collection/Icon/app_icon.png`) is drawn by `tools/make_icon.ps1` from
   `art/icon_face.png`: the games' rounded icon shape with a gold frame (Cordy 1 green, Cordy 2 orange, Sky blue).
+
+- Portrait screens (a phone held upright, a tall window): `SelectorMenu.ApplyLayout` stacks the cards and lays
+  them out wide (art left, PLAY right), the language button moves to the bottom, Up/Down choose (Down past the
+  last card reaches the language button). It is checked every frame, so turning a phone switches it. The
+  language list and the dialogs shrink to fit a narrow screen. On a phone the selection screen turns freely;
+  Cordy and Cordy 2 lock landscape while they run (`Shell.SetLandscape`), Cordy Sky portrait.
+- README images: `docs/images/` (screenshots of a test build).
 
 ## Testing
 

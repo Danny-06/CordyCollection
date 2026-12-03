@@ -110,6 +110,10 @@ public class Achievement : LocalizableText
 
 		public string DescriptionSpanish;
 
+		public string TitleRussian;   // port
+
+		public string DescriptionRussian;   // port
+
 		private State _state;
 
 		public State state
@@ -169,6 +173,9 @@ public class Achievement : LocalizableText
 			case Language.Spanish:
 				text = TitleSpanish;
 				break;
+			case Language.Russian:
+				text = TitleRussian;
+				break;
 			}
 			if (text == string.Empty)
 			{
@@ -205,6 +212,9 @@ public class Achievement : LocalizableText
 				break;
 			case Language.Spanish:
 				text = DescriptionSpanish;
+				break;
+			case Language.Russian:
+				text = DescriptionRussian;
 				break;
 			}
 			if (text == string.Empty)

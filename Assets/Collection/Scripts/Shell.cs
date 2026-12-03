@@ -439,6 +439,10 @@ namespace CordyCollection
 			{
 				SetPortrait();
 			}
+			else
+			{
+				SetLandscape();
+			}
 		}
 
 		private void RestoreSettings()
@@ -458,12 +462,13 @@ namespace CordyCollection
 			SetSelectorOrientation();
 		}
 
-		// The selection screen and the two older games are landscape; Cordy Sky is portrait.
+		// Cordy Sky is portrait; the two older games are landscape. The selection screen works both ways (it has
+		// a portrait layout), so on a phone it turns with the device.
 		private void SetSelectorOrientation()
 		{
 #if UNITY_ANDROID || UNITY_IOS
-			Screen.autorotateToPortrait = false;
-			Screen.autorotateToPortraitUpsideDown = false;
+			Screen.autorotateToPortrait = true;
+			Screen.autorotateToPortraitUpsideDown = true;
 			Screen.autorotateToLandscapeLeft = true;
 			Screen.autorotateToLandscapeRight = true;
 			Screen.orientation = ScreenOrientation.AutoRotation;
@@ -473,6 +478,18 @@ namespace CordyCollection
 				Screen.SetResolution(mSavedW, mSavedH, FullScreenMode.Windowed);
 			}
 			mResized = false;
+#endif
+		}
+
+		// Cordy and Cordy 2: a phone turns to landscape (the selection screen may have been upright).
+		private static void SetLandscape()
+		{
+#if UNITY_ANDROID || UNITY_IOS
+			Screen.autorotateToPortrait = false;
+			Screen.autorotateToPortraitUpsideDown = false;
+			Screen.autorotateToLandscapeLeft = true;
+			Screen.autorotateToLandscapeRight = true;
+			Screen.orientation = ScreenOrientation.AutoRotation;
 #endif
 		}
 

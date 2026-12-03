@@ -44,6 +44,10 @@ public class Purchase : LocalizableText
 
 		public string DescriptionSpanish;
 
+		public string TitleRussian;   // port
+
+		public string DescriptionRussian;   // port
+
 		private ItemData _nextLevel;
 
 		private string realPrice = string.Empty;
@@ -117,6 +121,9 @@ public class Purchase : LocalizableText
 			case Language.Spanish:
 				text = TitleSpanish;
 				break;
+			case Language.Russian:
+				text = TitleRussian;
+				break;
 			}
 			if (text == string.Empty)
 			{
@@ -153,6 +160,9 @@ public class Purchase : LocalizableText
 				break;
 			case Language.Spanish:
 				text = DescriptionSpanish;
+				break;
+			case Language.Russian:
+				text = DescriptionRussian;
 				break;
 			}
 			if (text == string.Empty)

@@ -94,6 +94,7 @@ Transform:
   - {fileID: 431434}
   - {fileID: 496012}
   - {fileID: 403859}
+  - {fileID: 403899}
   m_Father: {fileID: 0}
   m_RootOrder: 0
 --- !u!114 &11419550
@@ -131,6 +132,9 @@ MonoBehaviour:
     sizeAdjust: 0
   - lang: 7
     fontAsset: {fileID: 11477035}
+    sizeAdjust: 0
+  - lang: 8
+    fontAsset: {fileID: 11469599}
     sizeAdjust: 0
 --- !u!4 &484216
 Transform:
@@ -232,6 +236,47 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   resourcePath: prefab/Korean
   path: Assets/Art/Fonts/Resources/prefab/Korean.prefab
+--- !u!1 &161599
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 403899}
+  - 114: {fileID: 11469599}
+  m_Layer: 0
+  m_Name: Russian
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &403899
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 161599}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 454010}
+  m_RootOrder: 4
+--- !u!114 &11469599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 161599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4f374abb7678ef857cb01edf5911e06, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  resourcePath: prefab/Russian
+  path: Assets/Art/Fonts/Resources/prefab/Russian.prefab
 --- !u!1001 &100100000
 Prefab:
   serializedVersion: 2

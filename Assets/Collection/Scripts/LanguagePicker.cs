@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -250,7 +250,9 @@ namespace CordyCollection
 				}
 			}
 			mDim.color = new Color(0.01f, 0.02f, 0.08f, 0.68f * fade);
-			mPanel.localScale = Vector3.one * Mathf.LerpUnclamped(0.75f, 1f, open);
+			// Narrow (portrait) screens: the panel and its glow shrink to fit the width.
+			float fit = Mathf.Min(1f, mRoot.rect.width / (1120f + 120f));
+			mPanel.localScale = Vector3.one * (Mathf.LerpUnclamped(0.75f, 1f, open) * fit);
 			CanvasGroup g = mPanel.GetComponent<CanvasGroup>();
 			if (g == null)
 			{
