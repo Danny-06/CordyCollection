@@ -457,7 +457,7 @@ public class StoreUI2 : MonoBehaviour
 				Material color = costumeOrColor.color;
 				if ((bool)color && color.HasProperty("_MainTex") && (bool)color.mainTexture && (array == null || Array.IndexOf(array, color.mainTexture) == -1))
 				{
-					Resources.UnloadAsset(color.mainTexture);
+					PortCompat.UnloadAsset(color.mainTexture);
 				}
 				if (!costumeOrColor.costume)
 				{
@@ -468,7 +468,7 @@ public class StoreUI2 : MonoBehaviour
 				{
 					if ((bool)meshFilter2 && (bool)meshFilter2.sharedMesh && (array2 == null || Array.IndexOf(array2, meshFilter2.sharedMesh) == -1))
 					{
-						Resources.UnloadAsset(meshFilter2.sharedMesh);
+						PortCompat.UnloadAsset(meshFilter2.sharedMesh);
 					}
 				}
 				Renderer[] componentsInChildren4 = costumeOrColor.costume.GetComponentsInChildren<Renderer>(true);
@@ -479,7 +479,7 @@ public class StoreUI2 : MonoBehaviour
 					{
 						if ((bool)material && material.HasProperty("_MainTex") && (bool)material.mainTexture && (array == null || Array.IndexOf(array, material.mainTexture) == -1))
 						{
-							Resources.UnloadAsset(material.mainTexture);
+							PortCompat.UnloadAsset(material.mainTexture);
 						}
 					}
 				}

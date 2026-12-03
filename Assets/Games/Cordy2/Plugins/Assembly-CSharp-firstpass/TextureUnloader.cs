@@ -35,7 +35,7 @@ public class TextureUnloader
 		}
 		foreach (Texture key in dictionary.Keys)
 		{
-			Resources.UnloadAsset(key);
+			PortCompat.UnloadAsset(key);
 		}
 		dictionary.Clear();
 	}

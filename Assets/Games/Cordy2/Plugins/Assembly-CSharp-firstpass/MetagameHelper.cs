@@ -383,7 +383,7 @@ public class MetagameHelper : Dispatcher, IDynamicActor
 		base.Awake();
 		if (pastFirstAwake)
 		{
-			Resources.UnloadAsset(loadingPrefab.GetComponent<Atlas>().textureSheet);
+			PortCompat.UnloadAsset(loadingPrefab.GetComponent<Atlas>().textureSheet);
 		}
 		else
 		{

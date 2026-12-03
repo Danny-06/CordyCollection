@@ -218,10 +218,10 @@ public class TitleSequence2 : ReloadableMonoBehaviour
 		btn_playFreeLevels.layer.EnableRendering(!wasPurchased);
 		btn_buyFullGame.layer.EnableRendering(!wasPurchased);
 		anim["icon_shoppingCart"].EnableRendering(!wasPurchased);
-		btn_moreGames.layer.EnableRendering(!DeviceInfo.IsTV);
+		btn_moreGames.layer.EnableRendering(PortCompat.ShowMoreGames && !DeviceInfo.IsTV);
 		if ((bool)anim["txt_moreGames"])
 		{
-			anim["txt_moreGames"].EnableRendering(!DeviceInfo.IsTV);
+			anim["txt_moreGames"].EnableRendering(PortCompat.ShowMoreGames && !DeviceInfo.IsTV);
 		}
 		UIButtonInfo cur_play_btn = ((!wasPurchased) ? btn_playFreeLevels : btn_play);
 		SelectableButtonInfo orig_select_btn = ((!wasPurchased) ? select_btn_playFreeLevels : select_btn_play);
@@ -396,10 +396,10 @@ public class TitleSequence2 : ReloadableMonoBehaviour
 				btn_playFreeLevels.layer.EnableRendering(!purchased);
 				btn_buyFullGame.layer.EnableRendering(!purchased);
 				anim["icon_shoppingCart"].EnableRendering(!purchased);
-				btn_moreGames.layer.EnableRendering(!DeviceInfo.IsTV);
+				btn_moreGames.layer.EnableRendering(PortCompat.ShowMoreGames && !DeviceInfo.IsTV);
 				if ((bool)anim["txt_moreGames"])
 				{
-					anim["txt_moreGames"].EnableRendering(!DeviceInfo.IsTV);
+					anim["txt_moreGames"].EnableRendering(PortCompat.ShowMoreGames && !DeviceInfo.IsTV);
 				}
 				while (!anim.AtStart)
 				{
@@ -440,10 +440,10 @@ public class TitleSequence2 : ReloadableMonoBehaviour
 						btn_playFreeLevels.layer.EnableRendering(!purchased2);
 						btn_buyFullGame.layer.EnableRendering(!purchased2);
 						anim["icon_shoppingCart"].EnableRendering(!purchased2);
-						btn_moreGames.layer.EnableRendering(!DeviceInfo.IsTV);
+						btn_moreGames.layer.EnableRendering(PortCompat.ShowMoreGames && !DeviceInfo.IsTV);
 						if ((bool)anim["txt_moreGames"])
 						{
-							anim["txt_moreGames"].EnableRendering(!DeviceInfo.IsTV);
+							anim["txt_moreGames"].EnableRendering(PortCompat.ShowMoreGames && !DeviceInfo.IsTV);
 						}
 						cur_play_btn = ((!purchased2) ? btn_playFreeLevels : btn_play);
 					}
@@ -469,10 +469,10 @@ public class TitleSequence2 : ReloadableMonoBehaviour
 				btn_playFreeLevels.layer.EnableRendering(!purchased3);
 				btn_buyFullGame.layer.EnableRendering(!purchased3);
 				anim["icon_shoppingCart"].EnableRendering(!purchased3);
-				btn_moreGames.layer.EnableRendering(!DeviceInfo.IsTV);
+				btn_moreGames.layer.EnableRendering(PortCompat.ShowMoreGames && !DeviceInfo.IsTV);
 				if ((bool)anim["txt_moreGames"])
 				{
-					anim["txt_moreGames"].EnableRendering(!DeviceInfo.IsTV);
+					anim["txt_moreGames"].EnableRendering(PortCompat.ShowMoreGames && !DeviceInfo.IsTV);
 				}
 				cur_play_btn = ((!purchased3) ? btn_playFreeLevels : btn_play);
 			}

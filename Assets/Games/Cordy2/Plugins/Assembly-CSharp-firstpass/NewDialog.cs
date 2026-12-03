@@ -125,7 +125,7 @@ public class NewDialog : ReloadableMonoBehaviour
 
 	private void UnloadTexture()
 	{
-		Resources.UnloadAsset(alertPrefab.GetComponent<Atlas>().textureSheet);
+		PortCompat.UnloadAsset(alertPrefab.GetComponent<Atlas>().textureSheet);
 	}
 
 	private void SetButtonColor(AnimLayer layer, BtnColor color)

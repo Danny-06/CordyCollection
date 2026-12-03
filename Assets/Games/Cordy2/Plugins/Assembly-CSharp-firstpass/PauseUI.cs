@@ -89,7 +89,7 @@ public class PauseUI : ReloadableMonoBehaviour
 
 	private void UnloadTexture()
 	{
-		Resources.UnloadAsset(pausePrefab.GetComponent<Atlas>().textureSheet);
+		PortCompat.UnloadAsset(pausePrefab.GetComponent<Atlas>().textureSheet);
 	}
 
 	private void Start()
@@ -159,7 +159,7 @@ public class PauseUI : ReloadableMonoBehaviour
 		UIButtonInfo btn_controls = new UIButtonInfo(anim["btn_controls"], 3, 4, 0.1f, 0.3f, 0.2f, 0.4f);
 		UIButtonInfo btn_store = new UIButtonInfo(anim["btn_store"], 3, 4, 0.1f, 0.3f, 0.2f, 0.4f);
 		UIButtonInfo btn_moreGames = null;
-		if (!DeviceInfo.IsTV)
+		if (PortCompat.ShowMoreGames && !DeviceInfo.IsTV)
 		{
 			btn_moreGames = new UIButtonInfo(anim["btn_moreGames"], 3, 4, 0.5f, 0.5f, 0.2f, 0.2f);
 		}

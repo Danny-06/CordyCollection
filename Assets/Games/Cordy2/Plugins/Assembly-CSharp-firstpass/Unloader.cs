@@ -21,7 +21,7 @@ public class Unloader : ReloadableMonoBehaviour
 		{
 			if ((bool)obj)
 			{
-				Resources.UnloadAsset(obj);
+				PortCompat.UnloadAsset(obj);
 			}
 		}
 	}

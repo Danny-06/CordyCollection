@@ -138,7 +138,7 @@ public class CordyRig : Rig
 	{
 		if ((!mScreenMaterial || tex != mScreenMaterial.mainTexture) && (bool)tex && (!Cordy.Inst || !Cordy.Inst.Rig || tex != Cordy.Inst.Rig.mScreenMaterial.mainTexture))
 		{
-			Resources.UnloadAsset(tex);
+			PortCompat.UnloadAsset(tex);
 		}
 	}
 

@@ -97,7 +97,7 @@ public class OptionsUI : ReloadableMonoBehaviour
 
 	private void UnloadTexture()
 	{
-		Resources.UnloadAsset(optionsPrefab.GetComponent<Atlas>().textureSheet);
+		PortCompat.UnloadAsset(optionsPrefab.GetComponent<Atlas>().textureSheet);
 	}
 
 	private IEnumerator DoShow()
@@ -161,6 +161,12 @@ public class OptionsUI : ReloadableMonoBehaviour
 			btn_controls = optionButtons[optionButtonsIndex++];
 		}
 		UIButtonInfo btn_feedback = optionButtons[optionButtonsIndex++];
+		// Port: no Restore Purchase (nothing is sold) and no Send Feedback (it went to SilverTree's server). Their
+		// slots stay in place but are hidden, the way the game hides its unused slots, so the grid keeps its shape.
+		UIButtonInfo hidden_restore = btn_restore;
+		UIButtonInfo hidden_feedback = btn_feedback;
+		btn_restore = null;
+		btn_feedback = null;
 		anim.PlayTrack(0, 1f, LoopType.Clamp);
 		yield return null;
 		anim.EnableRendering(true);
@@ -180,6 +186,13 @@ public class OptionsUI : ReloadableMonoBehaviour
 			if ((bool)optionButtons[optionButtonsIndex].layer)
 			{
 				optionButtons[optionButtonsIndex].layer.EnableRendering(false);
+			}
+		}
+		foreach (UIButtonInfo hidden in new UIButtonInfo[2] { hidden_restore, hidden_feedback })
+		{
+			if (hidden != null && (bool)hidden.layer)
+			{
+				hidden.layer.EnableRendering(false);
 			}
 		}
 		if (!PauseUI.Inst.IsActive)
@@ -272,7 +285,7 @@ public class OptionsUI : ReloadableMonoBehaviour
 				}
 				SelectionUI.Inst[SelectionUI.Index.Menu].ActivateMenuSelection(selectInfos, select_btn_restore);
 			}
-			if (btn_feedback.clicked)
+			if (btn_feedback != null && btn_feedback.clicked)
 			{
 				btn_feedback.clicked = false;
 				IEnumerator iter = HandleFeedbackButton(btn_feedback, null);

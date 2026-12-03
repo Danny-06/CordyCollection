@@ -50,7 +50,7 @@ public class MegaHackDestructor : ReloadableMonoBehaviour
 		{
 			if ((bool)renderer && (bool)renderer.sharedMaterial && (bool)renderer.sharedMaterial.mainTexture)
 			{
-				Resources.UnloadAsset(renderer.sharedMaterial.mainTexture);
+				PortCompat.UnloadAsset(renderer.sharedMaterial.mainTexture);
 			}
 		}
 		Transform[] array3 = forceDeletesAllPlatforms;

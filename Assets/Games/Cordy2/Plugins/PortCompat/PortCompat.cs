@@ -29,6 +29,10 @@ public static class PortCompat
 	// "Full Unlocked" APK gave). Set to false for the original progression.
 	public const bool AllLevelsUnlocked = true;
 
+	// The title's "More games" icon opened SilverTree's games page, which is gone. Hidden the way the game's
+	// TV mode hid it (TitleSequence2, PauseUI). Set to true to show it again.
+	public const bool ShowMoreGames = false;
+
 	// The original store sold items for real money through Android billing (Cordy 2: gear packs, costumes,
 	// the full game). That service does not exist in this port. When true (and the Java plugin is absent),
 	// choosing one of those items simply grants it. Set to false to make them unavailable instead.
@@ -243,5 +247,13 @@ public static class PortCompat
 		default:
 			return 1;
 		}
+	}
+
+	// The original game frees atlas textures, meshes and costume textures with Resources.UnloadAsset as soon as
+	// a menu closes (OptionsUI, PauseUI, NewDialog, the store, ...). Old Unity reloaded an unloaded asset when
+	// something drew it again; Unity 2022 does not, so the settings menu, the pause menu and dialogs came up as
+	// white boxes. These assets are small, so the port keeps them loaded: every such call comes here instead.
+	public static void UnloadAsset(Object asset)
+	{
 	}
 }

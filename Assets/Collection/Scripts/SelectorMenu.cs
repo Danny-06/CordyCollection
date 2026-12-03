@@ -51,11 +51,18 @@ namespace CordyCollection
 		private CordyText mLangCaption, mLangName;
 		private bool mLangFocus;
 
-		// Portrait screens (a phone held upright): the cards are stacked and laid out wide, the language button
-		// moves to the bottom, and Up/Down choose. Checked every frame, since a phone can turn on this screen.
-		private bool mPortrait;
+		// The layout follows the screen's shape (checked every frame: windows get resized, phones turn):
+		// - a row of three square cards, or a column of three wide cards (art left, PLAY right; Up/Down choose),
+		//   whichever lets the cards be bigger;
+		// - the cards are scaled to fit what is left under the title;
+		// - the language button sits top right, or at the bottom when the corner would run into the title.
+		private const float TitleSpace = 345f;   // canvas units taken by the title and "choose a game"
+		private const float LangSpace = 170f;    // taken at the bottom by the language button when it is there
+		private bool mPortrait;                  // column layout
+		private bool mLangBelow;
 		private bool mLaidOut;
-		private float mFit = 1f;   // portrait: shrinks the column when the screen is narrower than the 1000-wide cards
+		private float mFit = 1f;
+		private float mCardsY = -150f;           // centre of the free space under the title
 
 		public static SelectorMenu Create()
 		{
@@ -89,7 +96,7 @@ namespace CordyCollection
 				}
 			}
 			BuildLanguageButton();
-			ApplyLayout(Screen.height > Screen.width);
+			UpdateLayout();
 			Lang.Changed += RefreshTexts;
 			mMusic = gameObject.AddComponent<AudioSource>();
 			mMusic.clip = Resources.Load<AudioClip>("Collection/menu_music");
@@ -254,7 +261,6 @@ namespace CordyCollection
 		private void ApplyLayout(bool portrait)
 		{
 			mPortrait = portrait;
-			mLaidOut = true;
 			foreach (Card c in mCards)
 			{
 				if (portrait)
@@ -274,9 +280,39 @@ namespace CordyCollection
 					PlaceAt(c.PlayRt, new Vector2(0.5f, 0f), new Vector2(0f, 118f), 1f);
 				}
 			}
-			Vector2 corner = portrait ? new Vector2(0.5f, 0f) : new Vector2(1f, 1f);
-			mLangRt.anchorMin = corner;
-			mLangRt.anchorMax = corner;
+		}
+
+		// Picks the row or the column and the scale, from the canvas' size in its own units (the reference is
+		// 1920x1080, or 1080x1920 on a portrait screen; the other side follows the screen's shape).
+		private void UpdateLayout()
+		{
+			float w = mCanvas.rect.width, h = mCanvas.rect.height;
+			// Top right needs the half-width of the title (about 380) plus the button (about 420) on each side.
+			bool langBelow = w < 1600f;
+			float bottom = langBelow ? LangSpace : 40f;
+			float free = h - TitleSpace - bottom - 20f;
+			float rowFit = Mathf.Min(1f, (w - 60f) / 1800f, free / 640f);   // the selected card and its glow
+			float colFit = Mathf.Min(1f, (w - 40f) / 1100f, (h - TitleSpace - LangSpace - 20f) / 1420f);   // 3 cards 460 apart + the selected glow
+			bool column = colFit > rowFit * 1.05f;
+			if (column)
+			{
+				langBelow = true;   // the wide cards fill the width
+				bottom = LangSpace;
+			}
+			if (!mLaidOut || column != mPortrait)
+			{
+				ApplyLayout(column);
+			}
+			if (!mLaidOut || langBelow != mLangBelow)
+			{
+				Vector2 corner = langBelow ? new Vector2(0.5f, 0f) : new Vector2(1f, 1f);
+				mLangRt.anchorMin = corner;
+				mLangRt.anchorMax = corner;
+				mLangBelow = langBelow;
+			}
+			mFit = Mathf.Max(0.3f, column ? colFit : rowFit);
+			mCardsY = (bottom - TitleSpace) * 0.5f;
+			mLaidOut = true;
 		}
 
 		private static void PlaceAt(RectTransform rt, Vector2 anchor, Vector2 pos, float scale)
@@ -291,7 +327,7 @@ namespace CordyCollection
 		private Vector2 CardPos(int i)
 		{
 			float centre = i - (mCards.Count - 1) * 0.5f;
-			return mPortrait ? new Vector2(0f, -90f - centre * 440f * mFit) : new Vector2(centre * 600f, -150f);
+			return mPortrait ? new Vector2(0f, mCardsY - centre * 460f * mFit) : new Vector2(centre * 600f * mFit, mCardsY);
 		}
 
 		private void Select(int i)
@@ -327,11 +363,7 @@ namespace CordyCollection
 			float now = Time.unscaledTime;
 			float dt = Time.unscaledDeltaTime;
 			float t = now - mStart;
-			bool portrait = Screen.height > Screen.width;
-			if (!mLaidOut || portrait != mPortrait)
-			{
-				ApplyLayout(portrait);
-			}
+			UpdateLayout();
 			if (!mLaunching && !Shell.DialogOpen && !LanguagePicker.IsOpen)
 			{
 				HandleKeys(dt);
@@ -349,7 +381,6 @@ namespace CordyCollection
 				rt.anchoredPosition = new Vector2(0f, Mathf.Repeat(t * d.w + d.y * 100f, 1080f) - 540f) * 0.05f;
 			}
 
-			mFit = mPortrait ? Mathf.Min(1f, (mCanvas.rect.width - 40f) / 1000f, (mCanvas.rect.height - 520f) / 1280f) : 1f;
 			float pulse = 0.5f + 0.5f * Mathf.Sin(now * 4f);
 			float k = 1f - Mathf.Exp(-dt * 12f);
 			for (int i = 0; i < mCards.Count; i++)
@@ -380,7 +411,7 @@ namespace CordyCollection
 			mLangRt.localScale = Vector3.one * Mathf.Lerp(mLangRt.localScale.x, langTarget, k);
 			mLangGlow.color = new Color(0.35f, 0.9f, 1f, langLit ? 0.35f + 0.25f * pulse : 0f);
 			float langIn = (1f - UiKit.Ease(t / 0.6f)) * 200f;
-			mLangRt.anchoredPosition = mPortrait ? new Vector2(0f, 110f - langIn) : new Vector2(-215f, -78f + langIn);
+			mLangRt.anchoredPosition = mLangBelow ? new Vector2(0f, 110f - langIn) : new Vector2(-215f, -78f + langIn);
 
 			float vol = mLaunching ? Mathf.MoveTowards(mMusic.volume, 0f, dt * 1.5f) : Mathf.MoveTowards(mMusic.volume, 0.55f, dt * 0.5f);
 			mMusic.volume = vol;
@@ -463,7 +494,7 @@ namespace CordyCollection
 				mSelected = Mathf.Clamp(mSelected + move, 0, mCards.Count - 1);
 				mLangFocus = false;
 			}
-			// Up: the language button; Down: back to the games.
+			// The language button: Up when it is top right, Down when it is at the bottom.
 			float vertical = 0f;
 			try
 			{
@@ -472,15 +503,29 @@ namespace CordyCollection
 			catch (System.ArgumentException)
 			{
 			}
+			bool upKey = Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W);
+			bool downKey = Input.GetKeyDown(KeyCode.DownArrow) || Input.GetKeyDown(KeyCode.S);
 			if (mPortrait)
 			{
 				// handled with the cards above
 			}
-			else if (Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W) || (vertical > 0.6f && !mLangFocus && mHeldDir == 0))
+			else if (mLangBelow)
+			{
+				// Row with the language button under it: Down reaches it, Up goes back to the games.
+				if (downKey || (vertical < -0.6f && !mLangFocus && mHeldDir == 0))
+				{
+					mLangFocus = true;
+				}
+				else if (upKey || (vertical > 0.6f && mLangFocus))
+				{
+					mLangFocus = false;
+				}
+			}
+			else if (upKey || (vertical > 0.6f && !mLangFocus && mHeldDir == 0))
 			{
 				mLangFocus = true;
 			}
-			else if (Input.GetKeyDown(KeyCode.DownArrow) || Input.GetKeyDown(KeyCode.S) || (vertical < -0.6f && mLangFocus))
+			else if (downKey || (vertical < -0.6f && mLangFocus))
 			{
 				mLangFocus = false;
 			}

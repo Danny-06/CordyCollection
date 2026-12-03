@@ -175,7 +175,7 @@ public class AutoUnloadWhenInactive : ReloadableMonoBehaviour
 		{
 			if ((bool)obj && !(obj is Texture))
 			{
-				Resources.UnloadAsset(obj);
+				PortCompat.UnloadAsset(obj);
 			}
 		}
 		unloaded = true;
