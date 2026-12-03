@@ -1,0 +1,583 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: MasterTracker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 21.933731, y: 5.114407, z: -7.969337}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1edf991997510f7004319ec4b93b7de, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  decorationTrackerData: {fileID: 11400000, guid: f3ba9a5a4af25a34eb28995eacf49b55, type: 2}
+  decorationInfinityTrackerData: {fileID: 11400000, guid: 1dbfb9f30c79a7f2008bf4ed4a26b0a7, type: 2}
+  trackSections:
+  - name: 100 - 200 Tutorial
+    mode: 1
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: baf82ae6268b3bb30c3ff1efd3e32728, type: 2}
+  - name: 100 - 200 Global_Common
+    mode: 4
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  - name: 200 - 300 Tutorial
+    mode: 1
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 2adbc61d6a2ed7d258b2fee7e5b03bcf, type: 2}
+  - name: 200 - 300 Normal
+    mode: 4
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 91cda7029962f695055e720ba0be85ca, type: 2}
+    - {fileID: 11400000, guid: ea35f7826aa8b9052ef52aa8a3c91d09, type: 2}
+    - {fileID: 11400000, guid: 60036c5ff1d9ecc1830e79154bb14fa2, type: 2}
+    - {fileID: 11400000, guid: 854c38d1b6ee941fc459294b6f3a568e, type: 2}
+    - {fileID: 11400000, guid: fa706348c4467f94ea7278cb82cf424d, type: 2}
+    - {fileID: 11400000, guid: 6d436a5d75b176e979760479c396a3f6, type: 2}
+  - name: 300 - 400 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  - name: 400 - 500 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: fb9aa166b72f1dff7b92587cea797f69, type: 2}
+    - {fileID: 11400000, guid: 1d80aeec1bbd18aa70e80bfbd65b5187, type: 2}
+    - {fileID: 11400000, guid: 72d2914e43bbaa413df55edaa83ba403, type: 2}
+    - {fileID: 11400000, guid: 1f25740afd5d6b925b106e5198373f09, type: 2}
+    - {fileID: 11400000, guid: f6f4f2d978553258c17441e2e9fb6b30, type: 2}
+    - {fileID: 11400000, guid: 8ac081ed37c079dec2568e69f475e7fd, type: 2}
+  - name: 500 - 600 Moving platforms intro
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: c2208af1efc93feb064c2eafd5f9d26d, type: 2}
+    - {fileID: 11400000, guid: d45a6cf0c07ae566807aa1aff4dea0b8, type: 2}
+  - name: 600 - 700 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  - name: 700 - 800 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 605a796536dfe8c9702cb9d82f62f16e, type: 2}
+    - {fileID: 11400000, guid: 3edcd5e78e774d08292873fa84d4c4b8, type: 2}
+    - {fileID: 11400000, guid: 29ebf47d551228dbd0e3fc03a0096621, type: 2}
+    - {fileID: 11400000, guid: 004f96ede1980d917ec64256efd9565d, type: 2}
+    - {fileID: 11400000, guid: 14feb6d263df1b6aed2f3a52400275ff, type: 2}
+    - {fileID: 11400000, guid: 3588fc0f64aecadbff981b13bb63fde4, type: 2}
+  - name: 800 - 900 Global_Common with Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: b7774c886f3befd76d60a78a58c9d2f1, type: 2}
+    - {fileID: 11400000, guid: 7a126d016733d1511ef85e44c6d54e2b, type: 2}
+    - {fileID: 11400000, guid: ebecc0a6644a59f6245e640d811d84b7, type: 2}
+    - {fileID: 11400000, guid: e7647c9fbcece2465335cc34b0aee181, type: 2}
+    - {fileID: 11400000, guid: c24435269af6c6e5170a3e6975c64825, type: 2}
+  - name: 900 - 1000 Green Arena End
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 00926c4799883a3948b63cdf88d38630, type: 2}
+    - {fileID: 11400000, guid: d90c6a6103e348cc6a644d0c9d4a071e, type: 2}
+  - name: GEAR MOUNTAIN START 1000 - 1100 Intro
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: c8424d04579ee55b2ebd20661ac8436e, type: 2}
+    - {fileID: 11400000, guid: 38af7291d537252a027d87d282da0028, type: 2}
+    - {fileID: 11400000, guid: ceea1f0563b4e030b7aafa3c1ef2b0a0, type: 2}
+  - name: 1100 - 1200 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: 76b054c7d06d584acc7f9fbb7287b408, type: 2}
+  - name: 1200 - 1300 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 1293962de7b3b5c5b9f575a168879425, type: 2}
+    - {fileID: 11400000, guid: b845946f40bc34f9df9fe8ae53f3eeaf, type: 2}
+    - {fileID: 11400000, guid: 42b010923f76dc8dc54d5301bd1911b3, type: 2}
+    - {fileID: 11400000, guid: 15f8827e34ab6a139650d0baec053d10, type: 2}
+    - {fileID: 11400000, guid: 5c3240163a7ca9bdac339c053d7cc586, type: 2}
+    - {fileID: 11400000, guid: 5aaf96fa64fe7ff78655c40db523c6ed, type: 2}
+  - name: 1300 - 1400 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  - name: 1400 - 1500 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: e070c8abb536a7c502fe1325602b283a, type: 2}
+    - {fileID: 11400000, guid: a2d869d7d04283e5c617a48d5393ac0d, type: 2}
+    - {fileID: 11400000, guid: 8236b887c5f5d2b74a85621850335477, type: 2}
+    - {fileID: 11400000, guid: e070c8abb536a7c502fe1325602b283a, type: 2}
+    - {fileID: 11400000, guid: 21a9f82bff0a51c021f607ebebd64926, type: 2}
+    - {fileID: 11400000, guid: 6da2b6210b9ec8bddf9c5e302b0c79d4, type: 2}
+  - name: 1500 - 1600 New Item intro
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 5dd5f435d98dcc3bf91d6000cff1c2e4, type: 2}
+  - name: 1600 - 1700 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  - name: 1700 - 1800 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: b3e93e0382545e9168fb4999949c6455, type: 2}
+    - {fileID: 11400000, guid: 029039a85b489b3dd1c940f593df62db, type: 2}
+    - {fileID: 11400000, guid: eb2d43b629cc01c377b31cee039fe856, type: 2}
+    - {fileID: 11400000, guid: c93f886d0a0e5157a92751a4b4f780cf, type: 2}
+    - {fileID: 11400000, guid: 443a3f1273ce69e21d1a242466e4064a, type: 2}
+    - {fileID: 11400000, guid: 8f463c7f597989a8179e07db5eb420b4, type: 2}
+  - name: 1800 - 1900 Global_Common with Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: 755c2415ed5321e7be0ab40ad460b529, type: 2}
+    - {fileID: 11400000, guid: 939651577ab106c1d62e82f6839ab1f4, type: 2}
+    - {fileID: 11400000, guid: bb1f7131ba52f455b5a9bfbe5b8a857a, type: 2}
+    - {fileID: 11400000, guid: 2d33d5bbf78a4560d3b1c29f14903719, type: 2}
+    - {fileID: 11400000, guid: bceb94ed9c095385aedc16688e7aa773, type: 2}
+  - name: '1900 - 2000 Gear Mountain end '
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 2bb8f9a6246f1c16ee153b03b0a91bfd, type: 2}
+  - name: CLOUDS START 2000-2100 Intro
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 1175e39967c32e8b270adb1460ea706d, type: 2}
+    - {fileID: 11400000, guid: 98404f26b724b5d491382d6e0308c6cb, type: 2}
+    - {fileID: 11400000, guid: b7a39f9a09bb2ab59c30081962278210, type: 2}
+  - name: 2100 - 2200 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: 3c9803bb72fd761e97495c6a7c473801, type: 2}
+  - name: 2200 - 2300 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: b601b077c0d15c73f2c1016ed263ba5c, type: 2}
+    - {fileID: 11400000, guid: 066f15238ecf031ddf661fbcd7159c01, type: 2}
+    - {fileID: 11400000, guid: a68ab14481b57c8fb18e12ca9efab9ae, type: 2}
+    - {fileID: 11400000, guid: 8294a496f8b322c2830284ee347d17ec, type: 2}
+    - {fileID: 11400000, guid: 75d3ab0ab0ac2e2766e8c925c177cbea, type: 2}
+    - {fileID: 11400000, guid: 3d7e60ad354a42ee23ca1727981ee4cc, type: 2}
+  - name: 2300 - 2400 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  - name: 2400 - 2500 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 2c6f9ccb8666b1ec8571b697b5c85d70, type: 2}
+    - {fileID: 11400000, guid: a334bf0f1ac5f9ecb0ce139f562b9e0f, type: 2}
+    - {fileID: 11400000, guid: a7f8f584824d6c568df6d58bef1c5aa5, type: 2}
+    - {fileID: 11400000, guid: b6ac4256e7d30eeaef5f746f637e4a19, type: 2}
+    - {fileID: 11400000, guid: 3e767d55a6c38b9c0a01670758b480e0, type: 2}
+    - {fileID: 11400000, guid: 6b89be1fdc0241a52496cdd910c3c1ca, type: 2}
+  - name: 2500 - 2600 New item intro
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 77ce9cb5bd74c1008bf140d97c31287f, type: 2}
+    - {fileID: 11400000, guid: a2e5a7d35140035051c61bd4e03e9df1, type: 2}
+  - name: 2600 - 2700 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 1
+    trackerData:
+    - {fileID: 11400000, guid: 50caf000fb0e88686c948526bd0426e4, type: 2}
+    - {fileID: 11400000, guid: 75dbe9633ae1ae77ddbfc4af5356472f, type: 2}
+    - {fileID: 11400000, guid: 8aee9bcf0e0167c272a897f3e4c2498c, type: 2}
+  - name: 2700 - 2800 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 1
+    trackerData:
+    - {fileID: 11400000, guid: 0c917242c80cfa080cdf63c148f2fd9b, type: 2}
+    - {fileID: 11400000, guid: fde60270ba683ce37a2c1fc6f8d4675e, type: 2}
+    - {fileID: 11400000, guid: 4adc0b2964ceaf593de779f5b3623751, type: 2}
+  - name: 2800 - 2900 Global_Common with Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: 780be9b66026df39be7ebd4b4d231883, type: 2}
+    - {fileID: 11400000, guid: 2e435ef525a2e28cca3fe04e5b904418, type: 2}
+    - {fileID: 11400000, guid: 262c32bda46b1b152ff6b79081264680, type: 2}
+    - {fileID: 11400000, guid: c1ab340d365de152a4a7bcf7b8923f69, type: 2}
+    - {fileID: 11400000, guid: 079bf00179e628fcbfff11fcf8196574, type: 2}
+  - name: 2900 - 3000 Clouds End
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 118afbf44d099c867fdb0f9d49e537bf, type: 2}
+  - name: SAT START 3000 - 3100 Intro
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: cfe3996bf24395f92a8b145d71885ba7, type: 2}
+    - {fileID: 11400000, guid: 2050d3c9ffc9f1a3cb1c6abea7682303, type: 2}
+    - {fileID: 11400000, guid: ae642c63595089a57526dd8d363efebf, type: 2}
+  - name: 3100 - 3200 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: fcc183b4ed25751affa28b543cd7d476, type: 2}
+  - name: 3200 - 3300 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 30d24213793f88155cbd984d8c27cfa5, type: 2}
+    - {fileID: 11400000, guid: bff2f126a3ba47cecacca53701e0bcfc, type: 2}
+    - {fileID: 11400000, guid: 458c1e3f5f67649cc5a3825dae0c499e, type: 2}
+    - {fileID: 11400000, guid: f27afffb267dbc71af1bf95f7349c722, type: 2}
+    - {fileID: 11400000, guid: 22543789f4bd54f1e64342c3869f1b4e, type: 2}
+    - {fileID: 11400000, guid: 973d20e37c3ecf02a09800197e690607, type: 2}
+  - name: 3300 - 3400 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  - name: 3400 - 3500 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 2d6d02f2ba3193fb5ec423f2db0969d5, type: 2}
+    - {fileID: 11400000, guid: 93b696edd491682525b21e754c05c2d6, type: 2}
+    - {fileID: 11400000, guid: 245d1c8550c4c7e6bfceb3f2c63eab06, type: 2}
+    - {fileID: 11400000, guid: f72af000192389bffc9b19dc8dfdc46b, type: 2}
+    - {fileID: 11400000, guid: e9d4838e899fe6b395044c8d5fb5f7ad, type: 2}
+    - {fileID: 11400000, guid: f3fc3c29b0387f831a65308f9e0a7a75, type: 2}
+  - name: 3500 - 3600 New Item Intro
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 5a77161feebe210ac9f8718380fc6a5e, type: 2}
+  - name: 3600 - 3700 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 1
+    trackerData:
+    - {fileID: 11400000, guid: b6e18569916cf944833812d3f059711c, type: 2}
+    - {fileID: 11400000, guid: 88b410084c66fa6e99aae76130054148, type: 2}
+    - {fileID: 11400000, guid: 0118043c92c6c2a5b95e1898989d97a2, type: 2}
+  - name: 3700 - 3800 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 1
+    trackerData:
+    - {fileID: 11400000, guid: e025741fed4b4c9e16d40041928bd112, type: 2}
+    - {fileID: 11400000, guid: 4c8718b3a0037cee5d079137e95a1599, type: 2}
+    - {fileID: 11400000, guid: d29b07b09c6febf27ac0264aecf025e6, type: 2}
+  - name: 3800 - 3900 Global_Common with Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: 9c3353ba9de6b9c2077e02b76ec01c0a, type: 2}
+    - {fileID: 11400000, guid: 1fda1a6bf4de54238e8983e31bc0c767, type: 2}
+    - {fileID: 11400000, guid: d638bdfc98be375d6cc55c0be1b24594, type: 2}
+    - {fileID: 11400000, guid: 0225cd0af284a15bae7a6486efa0bcb5, type: 2}
+    - {fileID: 11400000, guid: e41299e4b9519b2c42327da570dc591f, type: 2}
+  - name: 3900 - 4000 Satellite Stratosphere End
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 317a380f110df85ed9ee29df72578c47, type: 2}
+  - name: SPACE START 4000 - 4100 Intro
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 8e3417a496e40f6fbe033e6a47eeb9c1, type: 2}
+    - {fileID: 11400000, guid: 0ea442793bfebcf061dab0b01eb5e400, type: 2}
+    - {fileID: 11400000, guid: 0e401cd2b7e7e097a55308a6403ca4ca, type: 2}
+  - name: 4100 - 4200 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: 2b02b3c65d8b8f3a0456f31d7ecfea80, type: 2}
+    - {fileID: 11400000, guid: ad5aad56e8a1f7c6a2ba6df37be22357, type: 2}
+  - name: 4200 - 4300 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: f8e059777333633338fc1cc2e196095d, type: 2}
+    - {fileID: 11400000, guid: 9acedc7a43086479df82eaaf254e5c25, type: 2}
+    - {fileID: 11400000, guid: 388b88e50363015dc7312b820c3b8f65, type: 2}
+    - {fileID: 11400000, guid: e2ab0648088baa5a32f05e95db6ae2d6, type: 2}
+    - {fileID: 11400000, guid: 5b69b595d0daa15b849c29d5ba0128aa, type: 2}
+    - {fileID: 11400000, guid: 6bcbd74ecf61fecf50eff9f2bf0c043f, type: 2}
+  - name: 4300 - 4400 Global_Common
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  - name: 4400 - 4500 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 2
+    trackerData:
+    - {fileID: 11400000, guid: fc138d089aa2390d23f11b357d07fad2, type: 2}
+    - {fileID: 11400000, guid: 580101c85f4194681aca92b4380aaaec, type: 2}
+    - {fileID: 11400000, guid: fc085dae473e9e99c22257c6f6806b24, type: 2}
+    - {fileID: 11400000, guid: e08632dc1cba92ad06855b3973bc8612, type: 2}
+    - {fileID: 11400000, guid: d77beb02e1def7ea64000fd4c290d3b3, type: 2}
+    - {fileID: 11400000, guid: d63b57bc3b9995be2981f5b3e4559979, type: 2}
+  - name: 4500 - 4600 New Item Intro
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 9acedc7a43086479df82eaaf254e5c25, type: 2}
+  - name: 4600 - 4700 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 1
+    trackerData:
+    - {fileID: 11400000, guid: 693a25f8523362507d2de9fd05752ae4, type: 2}
+    - {fileID: 11400000, guid: f0361d544cfa8e053ff3c91d3663efcb, type: 2}
+    - {fileID: 11400000, guid: 5621c0164edfa320a6e3ff7bc12e3ef8, type: 2}
+    - {fileID: 11400000, guid: 3067882119364374459c069c710cf18e, type: 2}
+  - name: 4700 - 4800 Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 1
+    trackerData:
+    - {fileID: 11400000, guid: de79d860bdf633437b9079634c0e144c, type: 2}
+    - {fileID: 11400000, guid: c50048c9b75d7c526433bd8285827788, type: 2}
+    - {fileID: 11400000, guid: 8748c72470d540c0eebe2ca4e8498774, type: 2}
+    - {fileID: 11400000, guid: c88e3ed1f605f8278aff3f32bc8fc569, type: 2}
+  - name: 4800 - 4900 Global_Common with Normal
+    mode: 0
+    timesToRandomize: 1
+    infinityChanceBonus: 1
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    - {fileID: 11400000, guid: d68c18b9d7b6ebf881dc524b4c4d4d21, type: 2}
+    - {fileID: 11400000, guid: c921689dc4196c570b7a7afed001da44, type: 2}
+    - {fileID: 11400000, guid: bfbe269cc75cafd90ac8dfbd2aee7b06, type: 2}
+  - name: 4900 - 5000 Space End
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 4ca4e0a7e2b8702d215677cc55fab41c, type: 2}
+  - name: INFINITY START
+    mode: 5
+    timesToRandomize: 1
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 8e3417a496e40f6fbe033e6a47eeb9c1, type: 2}
+  - name: INFINITY MODE SPECIFIC
+    mode: 0
+    timesToRandomize: 8
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: a52fbb4bef0b3a9976fe314904ec0e47, type: 2}
+    - {fileID: 11400000, guid: f0361d544cfa8e053ff3c91d3663efcb, type: 2}
+    - {fileID: 11400000, guid: f2ae96810e0bdfe18b225b453c883ab3, type: 2}
+    - {fileID: 11400000, guid: 8748c72470d540c0eebe2ca4e8498774, type: 2}
+    - {fileID: 11400000, guid: a81382fe3b8a081e65a89a27bcd6d9af, type: 2}
+    - {fileID: 11400000, guid: c88e3ed1f605f8278aff3f32bc8fc569, type: 2}
+    - {fileID: 11400000, guid: 16a1113146f88a2ba0219cf4a86b6e18, type: 2}
+    - {fileID: 11400000, guid: c8bcbba91d4b1518ebcb4bb880afafcf, type: 2}
+    - {fileID: 11400000, guid: 7a1dba79a924da33be1a991ee9154f8d, type: 2}
+    - {fileID: 11400000, guid: 3afb2916496b198a84cb73fbf3a15e43, type: 2}
+    - {fileID: 11400000, guid: 2196f1830d029223aaefdf366b8b20dc, type: 2}
+    - {fileID: 11400000, guid: 1d3dec166b8558f4b9cc3de6329b6898, type: 2}
+    - {fileID: 11400000, guid: c4e04d81f2373b2566996e63bdfc8efb, type: 2}
+    - {fileID: 11400000, guid: bffb4a224c2fd29daf8e800fea7013ef, type: 2}
+    - {fileID: 11400000, guid: b49a70e821eb0cba08938544ffb5d0fd, type: 2}
+    - {fileID: 11400000, guid: bfbe269cc75cafd90ac8dfbd2aee7b06, type: 2}
+  - name: INFINITY MODE SPECIFIC Global_Common
+    mode: 0
+    timesToRandomize: 20
+    infinityChanceBonus: 0
+    trackerData:
+    - {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+  introTracks:
+  - {fileID: 11400000, guid: 03a674992e5b43f7c7c5085448466c5d, type: 2}
+  - {fileID: 11400000, guid: 62851d464760896593c1b65af3a5828f, type: 2}
+  - {fileID: 11400000, guid: 41bd992c5ae5e554b68fee785ce47cea, type: 2}
+  patchTrack: {fileID: 11400000, guid: c9fc136ff08f2b2004ce5c9b378ee8f7, type: 2}
+  infinityCommonIntros:
+  - {fileID: 11400000, guid: b91973d665c8a1776d7366195671d1c6, type: 2}
+  - {fileID: 11400000, guid: c2be9f6a53748e06ba68ca9a718ee1d8, type: 2}
+  - {fileID: 11400000, guid: 8b38dc9c61d8bef2c5e74fbcce2202ff, type: 2}
+  replacements:
+  - name: 5k - global_common replace
+    minHeight: 5000
+    maxHeight: 10000
+    from: {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    to:
+    - {fileID: 11400000, guid: 3ed6de96e5c7dbc61c53e2d865f2c977, type: 2}
+  - name: 10k - global_common replace
+    minHeight: 10000
+    maxHeight: 15000
+    from: {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    to:
+    - {fileID: 11400000, guid: 5fab2b0773a1730ba89f5b5974a9dca2, type: 2}
+  - name: 15k - global_common replace
+    minHeight: 15000
+    maxHeight: 20000
+    from: {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    to:
+    - {fileID: 11400000, guid: fac54914de0f153aed45bb101c9a9251, type: 2}
+  - name: 20k - global_common replace
+    minHeight: 20000
+    maxHeight: 25000
+    from: {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    to:
+    - {fileID: 11400000, guid: 39ff3c52bff7e71ea7db0db25c69c90e, type: 2}
+  - name: 20k - BlueBumpers Replace
+    minHeight: 20000
+    maxHeight: 25000
+    from: {fileID: 11400000, guid: c2208af1efc93feb064c2eafd5f9d26d, type: 2}
+    to:
+    - {fileID: 11400000, guid: 27ebd31d3c35f5421bf5805f50a09f16, type: 2}
+  - name: 20k - BlueBumpers Replace
+    minHeight: 20000
+    maxHeight: 25000
+    from: {fileID: 11400000, guid: 5dd5f435d98dcc3bf91d6000cff1c2e4, type: 2}
+    to:
+    - {fileID: 11400000, guid: 27ebd31d3c35f5421bf5805f50a09f16, type: 2}
+  - name: 20k - BlueBumpers Replace
+    minHeight: 20000
+    maxHeight: 25000
+    from: {fileID: 11400000, guid: 77ce9cb5bd74c1008bf140d97c31287f, type: 2}
+    to:
+    - {fileID: 11400000, guid: 27ebd31d3c35f5421bf5805f50a09f16, type: 2}
+  - name: 20k - BlueBumpers Replace
+    minHeight: 20000
+    maxHeight: 25000
+    from: {fileID: 11400000, guid: 5a77161feebe210ac9f8718380fc6a5e, type: 2}
+    to:
+    - {fileID: 11400000, guid: 27ebd31d3c35f5421bf5805f50a09f16, type: 2}
+  - name: 25k - global_common replace
+    minHeight: 25000
+    maxHeight: 30000
+    from: {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    to:
+    - {fileID: 11400000, guid: 82c7a7d52956ed3b19ffb046b5bcf192, type: 2}
+  - name: 30k - global_common replace
+    minHeight: 30000
+    maxHeight: Infinity
+    from: {fileID: 11400000, guid: 68bd96aec2465bf7d14ab24ab58989f2, type: 2}
+    to:
+    - {fileID: 11400000, guid: 3ed6de96e5c7dbc61c53e2d865f2c977, type: 2}
+    - {fileID: 11400000, guid: 5fab2b0773a1730ba89f5b5974a9dca2, type: 2}
+    - {fileID: 11400000, guid: fac54914de0f153aed45bb101c9a9251, type: 2}
+    - {fileID: 11400000, guid: 39ff3c52bff7e71ea7db0db25c69c90e, type: 2}
+    - {fileID: 11400000, guid: 82c7a7d52956ed3b19ffb046b5bcf192, type: 2}
+    - {fileID: 11400000, guid: 27ebd31d3c35f5421bf5805f50a09f16, type: 2}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

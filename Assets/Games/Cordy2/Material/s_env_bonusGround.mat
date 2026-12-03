@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: s_env_bonusGround
+  m_Shader: {fileID: 4800000, guid: 33fe80d0074aee7e722791930ea95138, type: 3}
+  m_ShaderKeywords: []
+  m_CustomRenderQueue: -1
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: 547fc153cd80f9dcb0430bd5d68b63ff, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+    m_Floats: {}
+    m_Colors:
+      data:
+        first:
+          name: _TopColor
+        second: {r: 0.18990865, g: 0.19761983, b: 0.41044778, a: 0}
+      data:
+        first:
+          name: _BottomColor
+        second: {r: 0.39215687, g: 0.28848985, b: 0.25682428, a: 1}

@@ -1,0 +1,50 @@
+Shader "Hidden/Render Color" {
+SubShader { 
+ Tags { "RenderType"="Opaque" }
+ Pass {
+  Tags { "RenderType"="Opaque" }
+  Fog { Mode Off }
+CGPROGRAM
+#pragma vertex vert
+#pragma fragment frag
+#include "UnityCG.cginc"
+#include "CordyGLSL.cginc"
+float4 _Color;
+struct appdata
+{
+	float4 vertex : POSITION;
+	float3 normal : NORMAL;
+	float4 texcoord : TEXCOORD0;
+	float4 texcoord1 : TEXCOORD1;
+	float4 tangent : TANGENT;
+	float4 color : COLOR;
+};
+struct v2f
+{
+	float4 pos : SV_POSITION;
+	float2 xlv_TEXCOORD1 : TEXCOORD0;
+};
+v2f vert(appdata v)
+{
+	v2f o;
+	float4 gl_Position = float4(0.0, 0.0, 0.0, 1.0);
+	float2 xlv_TEXCOORD1 = (float2)0;
+	gl_Position = (mul(CORDY_MATRIX_MVP, v.vertex));
+	xlv_TEXCOORD1 = v.texcoord.xy;
+	o.pos = CordyClipFromGL(gl_Position);
+	o.xlv_TEXCOORD1 = xlv_TEXCOORD1;
+	return o;
+}
+float4 frag(v2f i) : SV_Target
+{
+	float4 gl_FragColor = float4(0.0, 0.0, 0.0, 0.0);
+	gl_FragColor = _Color;
+	return gl_FragColor;
+}
+ENDCG
+
+
+ }
+}
+
+}

@@ -1,0 +1,3506 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &73
+SceneSettings:
+  m_ObjectHideFlags: 0
+  m_PVSData:
+  m_PVSObjectsArray: []
+  m_PVSPortalsArray: []
+  m_OcclusionBakeSettings:
+    smallestOccluder: 0
+    smallestHole: 0
+    backfaceThreshold: 0
+--- !u!104 &80
+RenderSettings:
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientLight: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 0}
+  m_ObjectHideFlags: 0
+--- !u!127 &82
+HaloManager:
+  m_ObjectHideFlags: 0
+--- !u!157 &83
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  m_LightProbes: {fileID: 0}
+  m_Lightmaps: []
+  m_LightmapsMode: 1
+  m_BakedColorSpace: 0
+  m_UseDualLightmapsInForward: 0
+  m_LightmapEditorSettings:
+    m_Resolution: 2
+    m_LastUsedResolution: 0
+    m_TextureWidth: 1024
+    m_TextureHeight: 1024
+    m_BounceBoost: 1
+    m_BounceIntensity: 1
+    m_SkyLightColor: {r: 0.86, g: 0.93, b: 1, a: 1}
+    m_SkyLightIntensity: 0
+    m_Quality: 0
+    m_Bounces: 1
+    m_FinalGatherRays: 1000
+    m_FinalGatherContrastThreshold: 0.05
+    m_FinalGatherGradientThreshold: 0
+    m_FinalGatherInterpolationPoints: 15
+    m_AOAmount: 0
+    m_AOMaxDistance: 1
+    m_AOContrast: 1
+    m_LODSurfaceMappingDistance: 1
+    m_Padding: 2
+    m_TextureCompression: 1
+    m_LockAtlas: 0
+--- !u!196 &84
+NavMeshSettings:
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    accuratePlacement: 0
+    minRegionArea: 2
+    widthInaccuracy: 0
+    heightInaccuracy: 0
+  m_NavMesh: {fileID: 0}
+--- !u!1 &18
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 45}
+  - 114: {fileID: 85}
+  m_Layer: 0
+  m_Name: BootstrapOnlyMetagameHelperStuff
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &19
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 46}
+  - 114: {fileID: 86}
+  m_Layer: 0
+  m_Name: SelectionUIForBootstrapOnly
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &20
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 47}
+  - 114: {fileID: 87}
+  m_Layer: 0
+  m_Name: RateMe
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &21
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 48}
+  - 114: {fileID: 88}
+  m_Layer: 0
+  m_Name: PauseManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &22
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 49}
+  - 114: {fileID: 89}
+  m_Layer: 0
+  m_Name: Scaler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &23
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 52}
+  - 114: {fileID: 94}
+  m_Layer: 0
+  m_Name: Layer1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &24
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 54}
+  - 114: {fileID: 96}
+  m_Layer: 0
+  m_Name: Layer1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &25
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 51}
+  - 114: {fileID: 93}
+  m_Layer: 0
+  m_Name: CordyFace
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &26
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 53}
+  - 114: {fileID: 95}
+  m_Layer: 0
+  m_Name: TV
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &27
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 50}
+  - 114: {fileID: 90}
+  - 114: {fileID: 91}
+  - 114: {fileID: 92}
+  m_Layer: 0
+  m_Name: CordyAndroidAnimation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &28
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 55}
+  - 114: {fileID: 97}
+  m_Layer: 13
+  m_Name: txt_loading
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &29
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 56}
+  - 114: {fileID: 98}
+  m_Layer: 0
+  m_Name: IOSScreenRotator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &30
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 58}
+  m_Layer: 0
+  m_Name: UISounds
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &31
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 57}
+  - 82: {fileID: 75}
+  m_Layer: 0
+  m_Name: PauseSFX
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &32
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 59}
+  - 82: {fileID: 77}
+  m_Layer: 0
+  m_Name: TransitionInSFX
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &33
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 60}
+  - 82: {fileID: 76}
+  m_Layer: 0
+  m_Name: TransitionOutSFX
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &34
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 61}
+  - 114: {fileID: 99}
+  m_Layer: 0
+  m_Name: LevelDatabase
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &35
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 62}
+  - 114: {fileID: 100}
+  m_Layer: 0
+  m_Name: English
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &36
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 63}
+  - 114: {fileID: 102}
+  m_Layer: 0
+  m_Name: BillingMgr
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &37
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 64}
+  - 114: {fileID: 103}
+  - 82: {fileID: 78}
+  m_Layer: 0
+  m_Name: Jukebox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &38
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 65}
+  - 114: {fileID: 104}
+  m_Layer: 0
+  m_Name: Analytics
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &39
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 66}
+  - 114: {fileID: 105}
+  m_Layer: 0
+  m_Name: SettingsMgr
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &40
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 67}
+  - 114: {fileID: 106}
+  m_Layer: 0
+  m_Name: SaveManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &41
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 68}
+  - 114: {fileID: 107}
+  m_Layer: 0
+  m_Name: SystemCallHandler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &42
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 69}
+  - 114: {fileID: 108}
+  m_Layer: 0
+  m_Name: WWWConfig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &43
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 70}
+  - 114: {fileID: 109}
+  - 114: {fileID: 101}
+  m_Layer: 0
+  m_Name: Bootstrap
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &44
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 71}
+  - 20: {fileID: 72}
+  - 124: {fileID: 81}
+  - 81: {fileID: 74}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &45
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 46}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &46
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 19}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 45}
+  m_RootOrder: 0
+--- !u!4 &47
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 20}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &48
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &49
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 51}
+  - {fileID: 53}
+  m_Father: {fileID: 50}
+  m_RootOrder: 0
+--- !u!4 &50
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 49}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &51
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 636.5, y: -350.45, z: 0}
+  m_LocalScale: {x: 0.03125, y: 0.03125, z: 1}
+  m_Children:
+  - {fileID: 52}
+  m_Father: {fileID: 49}
+  m_RootOrder: 0
+--- !u!4 &52
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -128, y: 129.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 0}
+  m_Children: []
+  m_Father: {fileID: 51}
+  m_RootOrder: 0
+--- !u!4 &53
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_LocalRotation: {x: 0, y: 0, z: -0.17212598, w: 0.985075}
+  m_LocalPosition: {x: 615.2, y: 738.2, z: 0}
+  m_LocalScale: {x: 0.8007509, y: 1.02658, z: 1}
+  m_Children:
+  - {fileID: 54}
+  m_Father: {fileID: 49}
+  m_RootOrder: 1
+--- !u!4 &54
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 0}
+  m_Children: []
+  m_Father: {fileID: 53}
+  m_RootOrder: 0
+--- !u!4 &55
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 640, y: -700, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &56
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 29}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 26.817924, y: 1.6817896, z: 10.166752}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &57
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -8.243563, y: -9.182884, z: 0.6022301}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 58}
+  m_RootOrder: 0
+--- !u!4 &58
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 30}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -105.91028, y: 448.11893, z: -234.32642}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 57}
+  - {fileID: 59}
+  - {fileID: 60}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &59
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 32}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -8.243563, y: -9.182884, z: 0.6022301}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 58}
+  m_RootOrder: 1
+--- !u!4 &60
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 33}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -8.243563, y: -9.182884, z: 0.6022301}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 58}
+  m_RootOrder: 2
+--- !u!4 &61
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 34}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &62
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 35}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &63
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 36}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 14.579773, y: 4.317749, z: -3.2993164}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &64
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 37}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -19.855103, y: 12.532959, z: -3.9406738}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &65
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 38}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -506.58365, y: -1.2058959, z: -508.38834}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &66
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 39}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 24.31836, y: 7.318115, z: -21.086548}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &67
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 40}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &68
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 41}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -7.7488537, y: 1.298825, z: -1.2456126}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &69
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 42}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 12.103062, y: -1.834274, z: 6.940216}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &70
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 43}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 684.4131, y: -475.80017, z: 102.15825}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &71
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 640, y: -475, z: -181.04395}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!20 &72
+Camera:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_Enabled: 1
+  m_ClearFlags: 1
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0.019607844}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 1
+  orthographic size: 400
+  m_Depth: -1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_HDR: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!81 &74
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_Enabled: 1
+--- !u!82 &75
+AudioSource:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_Enabled: 1
+  m_audioClip: {fileID: 8300000, guid: ca66d51edbdcc122f48927a56e02d8bb, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.21238938
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+--- !u!82 &76
+AudioSource:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 33}
+  m_Enabled: 1
+  m_audioClip: {fileID: 8300000, guid: 074afd65879eee6388f378c15068db9c, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.20943953
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+--- !u!82 &77
+AudioSource:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 32}
+  m_Enabled: 1
+  m_audioClip: {fileID: 8300000, guid: 91713d328c8e9b93aad284c11fb12ba7, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.21238938
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+--- !u!82 &78
+AudioSource:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 37}
+  m_Enabled: 1
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.25
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Priority: 0
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+--- !u!124 &81
+FlareLayer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_Enabled: 1
+--- !u!114 &85
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a052fce566aad3c71a13dd6a69a4d907, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &86
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 19}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7dc7cbc7f7fa70639590c9a4d536b85, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  prefab: {fileID: 11470521, guid: c8dc5c8d0dc2099183abddde77ad988c, type: 2}
+--- !u!114 &87
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 20}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d20b07f0ff563909b9eb437da9f4f47f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &88
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b78913e295312ac6fce3349c5725d2e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &89
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7b5b5e8cd40f3ab5a06e53e735a216a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  minCanvas: {x: 1280, y: 752}
+  maxCanvas: {x: 1280, y: 752}
+  maxFactor: 1.25
+  xAnchor: 0
+  yAnchor: 0
+--- !u!114 &90
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9742c3a5194e28bbe462a3e466956b9e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  textureSheet: {fileID: 2800000, guid: 30ebaf7ee1b167d51b9b5948e16e65bd, type: 3}
+  symbols:
+  - name: cordyFace_png
+    textureBounds:
+      serializedVersion: 2
+      x: 0.6699219
+      y: 0
+      width: 0.32617188
+      height: 0.33007812
+    uvAdjust:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    size: {x: 256, y: 259}
+    pivot: {x: 0, y: 259}
+  - name: screen_png
+    textureBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0.66796875
+      height: 0.78125
+    uvAdjust:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    size: {x: 502, y: 587}
+    pivot: {x: 0, y: 586.9}
+--- !u!114 &91
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5aa16fc92f06f437bb396acbf8edb843, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  shader: {fileID: 4800000, guid: 9fd8d9f64909913eb7e076485c631df4, type: 3}
+  renderQueue: -100
+  autoUpdate: 1
+  isActive: 1
+  canvasWidth: 1280
+  canvasHeight: 752
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  alpha: 1
+--- !u!114 &92
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae207b4eaeb30f80fb0d730363a05877, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  loopType: 0
+  currentTrackIndex: 0
+  speed: 1
+  time: 0
+--- !u!114 &93
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e77468ac8e703629b9fd020643b08fec, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  tracks:
+  - name: intro
+    length: 3.3
+    positionX:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 636.5
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: 636.5
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: 636.5
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: 636.5
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: 636.5
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 636.5
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    positionY:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -350.45
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: -391.75
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: -390.45
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: -390.45
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: -390.45
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: -391.45
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    rotation:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    scaleX:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.03125
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: 0.03125
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    scaleY:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.03125
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: 0.03125
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    r:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    g:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    b:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    alpha:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.73333335
+        value: 0.03137255
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.8666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.4666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.2666667
+        value: 0.011764706
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 0.011764706
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+  childCountForLoading: 0
+--- !u!114 &94
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d714642a54698967964d89822e339e9f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  symbol: 0
+  zOrder: 0
+  alpha: 1
+  visible: 1
+  animColor: {r: 1, g: 1, b: 1, a: 0}
+  modColor: {r: 1, g: 1, b: 1, a: 1}
+  clickEnabled: 1
+  DBG_DrawRect: 0
+--- !u!114 &95
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e77468ac8e703629b9fd020643b08fec, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  tracks:
+  - name: intro
+    length: 3.3
+    positionX:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 615.2
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 472.3
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: 397.05
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: 338.75
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: 369
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: 385.55
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: 385.55
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: 385.55
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 385.55
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    positionY:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 738.2
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 120.45
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: -181.4
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: -25.8
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: -30.4
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: -31.1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: -31.1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: -31.1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: -31.1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    rotation:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -19.8229
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: -5.8385406
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: -0.244797
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: 6.05351
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: 2.0178366
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: -0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    scaleX:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.800751
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 0.9114449
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: 0.95572245
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    scaleY:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1.02658
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 1.17104
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: 0.719879
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    r:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    g:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    b:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    alpha:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 0.99607843
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.23333333
+        value: 0.99215686
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.3
+        value: 0.9882353
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.36666667
+        value: 0.9882353
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.4
+        value: 0.9882353
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 1.9
+        value: 0.9882353
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 2.7
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 3.3
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+  childCountForLoading: 0
+--- !u!114 &96
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d714642a54698967964d89822e339e9f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  symbol: 1
+  zOrder: 501
+  alpha: 1
+  visible: 1
+  animColor: {r: 1, g: 1, b: 1, a: 1}
+  modColor: {r: 1, g: 1, b: 1, a: 1}
+  clickEnabled: 1
+  DBG_DrawRect: 0
+--- !u!114 &97
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a8f5680215cf662660944c347fbf2c9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  alignment: 2
+  text: Loading...
+  width: 0
+  multilineLimit: 0
+  color: {r: 1, g: 1, b: 1, a: 1}
+  animColor: {r: 1, g: 1, b: 1, a: 1}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  font: {fileID: 11409266, guid: 63669cba7c07b0711cbb84d906bf192c, type: 2}
+  fontSize: 36
+  shader: {fileID: 4800000, guid: 170a01d97bb1613a64e0ef0025ea9dc5, type: 3}
+  canvasWidth: 1280
+  canvasHeight: 752
+  fixedWidth: 0
+--- !u!114 &98
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 29}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d2bdd76f82438e1825173323082b604, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &99
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 34}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24606b569e823146601551592fe4e47e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  data:
+  - levelName: Title
+    levelDisplayName: Title
+    defaultUnlocked: 1
+    showHUDGear: 0
+    showHUDBattery: 0
+    showHUDTime: 0
+    showResultScreen: 0
+    showMapButton: 0
+    goalCollection: 0
+    goalTime: 0
+    collectionStars: 0
+    timeTrialStars: 0
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Maze
+    levelDisplayName: Level 6
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 100
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-01
+    invUnlock: cos_totem_horns
+    isPremium: 1
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Hub01
+    levelDisplayName:
+    defaultUnlocked: 1
+    showHUDGear: 0
+    showHUDBattery: 0
+    showHUDTime: 0
+    showResultScreen: 0
+    showMapButton: 1
+    goalCollection: 0
+    goalTime: 0
+    collectionStars: 0
+    timeTrialStars: 0
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: -1
+    includeInRegular: 0
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-01
+    levelDisplayName: Level 1
+    defaultUnlocked: 1
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 30
+    goalTime: 40
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle01-02
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-02
+    levelDisplayName: Level 2
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 40
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle01-03
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-03
+    levelDisplayName: Level 3
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 30
+    goalTime: 40
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle01-04
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-04
+    levelDisplayName: Level 4
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 30
+    goalTime: 30
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle01-05
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-05
+    levelDisplayName: Level 5
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 65
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Maze
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Hub02
+    levelDisplayName:
+    defaultUnlocked: 1
+    showHUDGear: 0
+    showHUDBattery: 0
+    showHUDTime: 0
+    showResultScreen: 0
+    showMapButton: 1
+    goalCollection: 0
+    goalTime: 65
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: -1
+    includeInRegular: 0
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-01
+    levelDisplayName: Level 7
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 40
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-02
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-02
+    levelDisplayName: Level 8
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 60
+    goalTime: 45
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-03
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-03
+    levelDisplayName: Level 9
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-04
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-04
+    levelDisplayName: Level 10
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 60
+    goalTime: 30
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-05
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-05
+    levelDisplayName: Level 11
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 55
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Maze02
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Maze02
+    levelDisplayName: Level 12
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 100
+    goalTime: 160
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-01
+    invUnlock: cos_propeller_beanie
+    isPremium: 1
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-01
+    levelDisplayName: Level 13
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 100
+    goalTime: 30
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-02
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-02
+    levelDisplayName: Level 14
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-03
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-03
+    levelDisplayName: Level 15
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 150
+    goalTime: 160
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-04
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-04
+    levelDisplayName: Level 16
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 120
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-05
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-05
+    levelDisplayName: Level 17
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 150
+    goalTime: 160
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Maze03
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Hub03
+    levelDisplayName:
+    defaultUnlocked: 1
+    showHUDGear: 0
+    showHUDBattery: 0
+    showHUDTime: 0
+    showResultScreen: 0
+    showMapButton: 1
+    goalCollection: 21
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: -1
+    includeInRegular: 0
+    includeInLite: 0
+    levelFileName:
+  - levelName: Maze03
+    levelDisplayName: Level 18
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 270
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-01
+    invUnlock: cos_balloon_hat
+    isPremium: 1
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-01
+    levelDisplayName: Level 19
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-02
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-02
+    levelDisplayName: Level 20
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 90
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-03
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-03
+    levelDisplayName: Level 21
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 80
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-04
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-04
+    levelDisplayName: Level 22
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 110
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-05
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-05
+    levelDisplayName: Level 23
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 80
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-06
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-06
+    levelDisplayName: Level 24
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 105
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-07
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-07
+    levelDisplayName: Level 25
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 110
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-08
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-08
+    levelDisplayName: Level 26
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 90
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - PlanetCore
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: PlanetCore
+    levelDisplayName: Core
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 100
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  hubData:
+  - name: TOTEM WORLD
+    hubLevel: Hub01
+    innerLevels:
+    - Puzzle01-01
+    - Puzzle01-02
+    - Puzzle01-03
+    - Puzzle01-04
+    - Puzzle01-05
+    - Maze
+    isPremium: 0
+  - name: WINDMILL WORLD
+    hubLevel: Hub02
+    innerLevels:
+    - Puzzle02-01
+    - Puzzle02-02
+    - Puzzle02-03
+    - Puzzle02-04
+    - Puzzle02-05
+    - Maze02
+    isPremium: 0
+  - name: BALLOON WORLD
+    hubLevel: Hub03
+    innerLevels:
+    - Puzzle03-01
+    - Puzzle03-02
+    - Puzzle03-03
+    - Puzzle03-04
+    - Puzzle03-05
+    - Maze03
+    isPremium: 1
+  - name: MOUNTAIN WORLD
+    hubLevel: Hub04
+    innerLevels:
+    - Puzzle04-01
+    - Puzzle04-02
+    - Puzzle04-03
+    - Puzzle04-04
+    - Puzzle04-05
+    - Puzzle04-06
+    - Puzzle04-07
+    - Puzzle04-08
+    isPremium: 1
+  - name: CORE WORLD
+    hubLevel: HubCore
+    innerLevels:
+    - PlanetCore
+    isPremium: 1
+  debugBuildOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags:
+    - DEVELOPMENT_BUILD
+  releaseBuildOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags:
+    - RELEASE_BUILD
+  androidMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags:
+      - ANDROID_MARKET
+      - UNCHECKED_MARKET
+    manifest: AndroidMarketManifest.xml
+  verizonMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags:
+      - VERIZON_MARKET
+    manifest: AndroidMarketManifest.xml
+  nookMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags:
+      - NOOK_MARKET
+      - UNCHECKED_MARKET
+      - NO_INAPP_PURCHASE
+    manifest: NookMarketManifest.xml
+  amazonMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags:
+      - AMAZON_MARKET
+      - UNCHECKED_MARKET
+      - NO_INAPP_PURCHASE
+    manifest: AmazonMarketManifest.xml
+  liteOptions:
+    iOSIcons:
+    - {fileID: 2800000, guid: dafe44a769dc5d21c2663ad5ed5a2684, type: 3}
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: e95e8006e09c8faf70e3e6184ca75883, type: 3}
+    AndroidIcons:
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: 6a3fefee35cff59e9db9bf43e74c212e, type: 3}
+    flags:
+    - LITE_VERSION
+  HDOptions:
+    iOSIcons:
+    - {fileID: 2800000, guid: f24e7b3166afdd70e2688435343230ac, type: 3}
+    - {fileID: 2800000, guid: dafe44a769dc5d21c2663ad5ed5a2684, type: 3}
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: e95e8006e09c8faf70e3e6184ca75883, type: 3}
+    AndroidIcons:
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: 6a3fefee35cff59e9db9bf43e74c212e, type: 3}
+    flags:
+    - HD_VERSION
+  phoneOnlyOptions:
+    iOSIcons:
+    - {fileID: 2800000, guid: dafe44a769dc5d21c2663ad5ed5a2684, type: 3}
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: e95e8006e09c8faf70e3e6184ca75883, type: 3}
+    AndroidIcons:
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: 6a3fefee35cff59e9db9bf43e74c212e, type: 3}
+    flags:
+    - PHONE_ONLY_VERSION
+  unlimitedOptions:
+    iOSIcons:
+    - {fileID: 2800000, guid: dafe44a769dc5d21c2663ad5ed5a2684, type: 3}
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: e95e8006e09c8faf70e3e6184ca75883, type: 3}
+    AndroidIcons:
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: 6a3fefee35cff59e9db9bf43e74c212e, type: 3}
+    flags:
+    - UNLIMITED_VERSION
+  buildVersion: 16760
+  buildVersionCode: 30
+--- !u!114 &100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 35}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 908a86b3bd773412b333aff19ffe5b0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  defaultText:
+  - id: a5RestoreTransaction
+    text: Restore Transaction
+    textIOS:
+  - id: amBillingProblem
+    text: The game can't communicate with the server. Please try again later.
+    textIOS:
+  - id: amBillingProblemNotSupported
+    text: In-App Billing is not available. Please make sure Android Market app is up to date.
+    textIOS: In-App Purchase is not available.
+  - id: amCancel
+    text: Your purchase has been canceled.
+    textIOS:
+  - id: amExitGame
+    text: Are you sure you want to exit the game?
+    textIOS:
+  - id: amExitLevel
+    text: Are you sure you want to exit the current level?
+    textIOS:
+  - id: amFoundPurchase
+    text: We found this purchase already under your account. It has been restored on this device.
+    textIOS:
+  - id: amGraphics
+    text: CORDY will play best on your device with SIMPLE graphics. You can change this option from the PAUSE menu.
+    textIOS:
+  - id: amLowMemory
+    text: "There are too many applications/services running.\nPlease close them to run Cordy smoothly!"
+    textIOS:
+  - id: amNewVersion
+    text: There is a new version of Cordy available! Would you like to download it now?
+    textIOS:
+  - id: amNoPurchaseHistory
+    text: We can't find a purchase to restore. Please ensure you made a purchase, confirm your network connection, and try again later.
+    textIOS:
+  - id: amPhonePurchaseFound
+    text: text for android
+    textIOS: We found a purchase for the iPhone & iPod Touch version of Cordy already under your account. It has been restored on this device.
+  - id: amPurchaseSettings
+    text: This game features in-app billing if you choose to purchase additional content.  You may disable this feature from the settings menu.
+    textIOS: This game allows you to buy additional content. You may disable this feature in your device's Settings > General > Restrictions menu, by setting In-App Purchases to "OFF"
+  - id: amPurchaseSettingsDisabled
+    text: Please enable in-app billing.
+    textIOS: Please enable in-app purchase. You may enable this feature in your device's Settings > General > Restrictions menu, by setting In-App Purchases to "ON"
+  - id: amPurchaseUpgraded
+    text: text for android
+    textIOS: Congratulations, you can now play Cordy on your iPad as well. To do so, please launch Cordy on your iPad, go to the Settings menu, and press the "Restore" button.
+  - id: amRestartLevel
+    text: Do you want to restart the level?
+    textIOS:
+  - id: amTimeout
+    text: The transaction seems to be taking a while. We will let you know if the transaction goes through.
+    textIOS: This seems to be taking a while. Please try again later.
+  - id: amTutorial1
+    text: Welcome to Totem Land!        Press Left or Right to move CORDY.
+    textIOS:
+  - id: amTutorial1_NACL
+    text: Welcome to Totem Land!        Press Left or Right arrows to move CORDY.
+    textIOS:
+  - id: amTutorial10
+    text: Jump onto yellow buttons to open gates.
+    textIOS:
+  - id: amTutorial11
+    text: Jump on Crabots for extra bounce!
+    textIOS:
+  - id: amTutorial12
+    text: Run at full speed to break through walls.
+    textIOS:
+  - id: amTutorial13
+    text: Press the Cord button to grab the ball.
+    textIOS:
+  - id: amTutorial13_NACL
+    text: Press the shift button to grab the ball.
+    textIOS:
+  - id: amTutorial14
+    text: Press the Drop button to place the ball in the holder.
+    textIOS:
+  - id: amTutorial14_NACL
+    text: Press the shift button to place the ball in the holder.
+    textIOS:
+  - id: amTutorial15
+    text: Jump onto Crabots to flip them, then press the Cord button to grab them.
+    textIOS:
+  - id: amTutorial16
+    text: Press the Swing button to use SwingRings.
+    textIOS:
+  - id: amTutorial16_NACL
+    text: Press the shift button to use SwingRings.
+    textIOS:
+  - id: amTutorial17
+    text: Go from SwingRing to SwingRing by simply pressing the Swing button repeatedly.
+    textIOS:
+  - id: amTutorial17_NACL
+    text: Go from SwingRing to SwingRing by simply pressing the shift button repeatedly.
+    textIOS:
+  - id: amTutorial18
+    text: Place or remove the ball to control the angle of the spring pads.
+    textIOS:
+  - id: amTutorial19
+    text: Control the angle of the rotating circle by placing or removing the ball.
+    textIOS:
+  - id: amTutorial2
+    text: Press the Jump button to make CORDY jump.
+    textIOS:
+  - id: amTutorial2_NACL
+    text: Press the spacebar to make CORDY jump.
+    textIOS:
+  - id: amTutorial20
+    text: Get all the gears in each level to achieve the Collection Star.
+    textIOS:
+  - id: amTutorial21
+    text: Some gears are hidden.
+    textIOS:
+  - id: amTutorial22
+    text: Hold the Jump button to stay in the air a little longer.
+    textIOS:
+  - id: amTutorial22_NACL
+    text: Hold the space button to stay in the air a little longer.
+    textIOS:
+  - id: amTutorial23
+    text: Remember to look at these circle hints for clues!
+    textIOS:
+  - id: amTutorial24
+    text: Cord the SwingRing while standing on the yellow button.
+    textIOS:
+  - id: amTutorial25
+    text: Push the button while carrying the ball.
+    textIOS:
+  - id: amTutorial26
+    text: Cordy can push the Big Ball.
+    textIOS:
+  - id: amTutorial27
+    text: While on a SwingRing, you can use the Left and Right Buttons to rock back and forth.
+    textIOS:
+  - id: amTutorial28
+    text: Cordy cannot bring balls past this point.
+    textIOS:
+  - id: amTutorial29
+    text: 'Hint: Push the ball up the hill, run down, hill hop at the triangle, hop over the ball.'
+    textIOS:
+  - id: amTutorial3
+    text: Push the box to the right!
+    textIOS:
+  - id: amTutorial30
+    text: 'Hint: Jump on this button, run left and hill hop at the triangle, cord ball before it falls.'
+    textIOS:
+  - id: amTutorial31
+    text: 'Hint: Help the Crabot by giving him the red ball.'
+    textIOS:
+  - id: amTutorial4
+    text: 'Hill Hopping: Run downhill and press Jump at the Yellow Triangles.'
+    textIOS:
+  - id: amTutorial5
+    text: These are Zap-Drops!  You need to find all 6 of them to complete each level!
+    textIOS:
+  - id: amTutorial6
+    text: Press the Cord button to give CORDY's power to the land and open the door!
+    textIOS:
+  - id: amTutorial6_NACL
+    text: Press the shift button to give CORDY's power to the land and open the door!
+    textIOS:
+  - id: amTutorial7
+    text: Press and hold the Pull button to drag the box.
+    textIOS:
+  - id: amTutorial7_NACL
+    text: Press and hold the Shift button to drag the box.
+    textIOS:
+  - id: amTutorial8
+    text: 'Remember:  Collect all the Zap-Drops and charge the Yellow Outlet.'
+    textIOS:
+  - id: amTutorial9
+    text: Fall from above the dotted line to break the blocks.
+    textIOS:
+  - id: amWelcome1
+    text: Welcome to Totem Land!
+    textIOS:
+  - id: amWelcome2
+    text: Welcome to Windmill Land!
+    textIOS:
+  - id: amWelcome3
+    text: Welcome to Balloon Land!
+    textIOS:
+  - id: amWelcome4
+    text: Welcome to Hover Land!
+    textIOS:
+  - id: atCancel
+    text: CANCELED
+    textIOS:
+  - id: atExitGame
+    text: EXIT GAME
+    textIOS:
+  - id: atExitLevel
+    text: EXIT LEVEL
+    textIOS:
+  - id: atFoundPurchase
+    text: PURCHASE FOUND!
+    textIOS:
+  - id: atGraphics
+    text: GRAPHICS ALERT!
+    textIOS:
+  - id: atLowMemory
+    text: Not Enough Memory
+    textIOS:
+  - id: atNewVersion
+    text: NEW VERSION!
+    textIOS:
+  - id: atNoPurchaseHistory
+    text: NO PAST PURCHASES
+    textIOS:
+  - id: atPhonePurchaseFound
+    text: PURCHASE FOUND!
+    textIOS:
+  - id: atPurchaseSettings
+    text: IN-APP BILLING
+    textIOS: IN-APP PURCHASE
+  - id: atPurchaseSettingsDisabled
+    text: IN-APP BILLING
+    textIOS: IN-APP PURCHASE
+  - id: atPurchaseUpgraded
+    text: UPGRADED!
+    textIOS:
+  - id: atRestartLevel
+    text: RESTART LEVEL
+    textIOS:
+  - id: atSorry
+    text: SORRY
+    textIOS:
+  - id: atTutorial
+    text: Tutorial!
+    textIOS:
+  - id: atWelcome
+    text: Welcome!
+    textIOS:
+  - id: cmBonus
+    text: You've been awarded {0} as a bonus to help you through this level!  Equip it now!
+    textIOS:
+  - id: cmBuyFullGame
+    text: Would you like to buy the full game?  This includes all 27 levels, plus brand new abilities like swinging and launching!
+    textIOS:
+  - id: cmBuyFullGameTablet
+    text: Would you like to buy the full game?  This includes all 27 levels, plus brand new abilities like swinging and launching!
+    textIOS: Would you like to buy the full game? It includes all 27 levels, plus brand new abilities like swinging and launching! It will work on your iPad, iPhone and iPod Touch.
+  - id: cmBuyHub
+    text: Do you want to purchase all these levels?
+    textIOS:
+  - id: cmOfferHub
+    text: "Do you want to BUY all the doors in BALLOON WORLD on sale for {0}?\r\n\r\nAs a bonus, you'll also receive a surprise hat!"
+    textIOS:
+  - id: cmOfferLevel
+    text: Do you want to purchase just this level for {0}?
+    textIOS:
+  - id: cmPurchase
+    text: Congratulations! {0} has been unlocked, do you want to equip it now?
+    textIOS:
+  - id: cmPurchaseFullGame
+    text: Thank you for purchasing Cordy! All levels have been UNLOCKED!  Have fun!
+    textIOS:
+  - id: cmPurchaseHub
+    text: Congratulations! {0} has been unlocked, do you want to go there now?
+    textIOS:
+  - id: cmPurchaseLevel
+    text: Level {0} has been unlocked, do you want go there now?
+    textIOS:
+  - id: cmPurchaseNoNetwork
+    text: Can't communicate with server. Please ensure you have a network connection, and try again later.
+    textIOS:
+  - id: cmUpgradeFullGame
+    text: Would you like to upgrade your phone purchase to also work on tablet for the reduced price of {0}?
+    textIOS: Would you like to upgrade your iPhone & iPod Touch purchase to also work on iPad for the reduced price of {0}?
+  - id: continue
+    text: CONTINUE
+    textIOS:
+  - id: ctBonus
+    text: BONUS PRESENT!
+    textIOS:
+  - id: ctBuyFullGame
+    text: BUY FULL GAME!
+    textIOS:
+  - id: ctNoNetwork
+    text: NO NETWORK
+    textIOS:
+  - id: ctOfferHub
+    text: BALLOON WORLD!
+    textIOS:
+  - id: ctPaidArea
+    text: PAID AREA
+    textIOS:
+  - id: ctPurchase
+    text: YOU GOT IT!
+    textIOS:
+  - id: ctUpgradeFullGame
+    text: UPGRADE TO iPAD
+    textIOS:
+  - id: ctLogin
+    text: LOGIN
+    textIOS:
+  - id: cmLoginForInventory
+    text: To see all available costumes, please log into Google account.
+    textIOS:
+  - id: cmLoginForFullGame
+    text: Please log into your google account to buy the full game.
+    textIOS:
+  - id: defMat
+    text: Classic Cordy
+    textIOS:
+  - id: ending1
+    text: CORDY has powered up the planet!
+    textIOS:
+  - id: ending2
+    text: Now CORDY is off to new adventures!
+    textIOS:
+  - id: ending2b
+    text: Now he can take a look at his handywork!
+    textIOS:
+  - id: ending3
+    text: Wow! This planet sure is bright!
+    textIOS:
+  - id: ending4
+    text: Try getting all the stars for full power!
+    textIOS:
+  - id: ending5
+    text: You earned all the stars and the planet shines again!
+    textIOS:
+  - id: ending6
+    text: Try looking up at the night sky...
+    textIOS:
+  - id: ending7
+    text: You just might see CORDY!
+    textIOS:
+  - id: equipped
+    text: Equipped!
+    textIOS:
+  - id: igcHub1Complete
+    text: You've powered up Totem Land!
+    textIOS:
+  - id: igcHub2Complete
+    text: You've powered up Windmill Land!
+    textIOS:
+  - id: igcHub3Complete
+    text: You've powered up Balloon Land!
+    textIOS:
+  - id: igcHub4Complete
+    text: You've powered up Hover Land!
+    textIOS:
+  - id: igcHub4CompleteNext
+    text: But there's one more...
+    textIOS:
+  - id: igcHubCompleteNext
+    text: On to the next!
+    textIOS:
+  - id: MarketingCopy0
+    text: Look out for new games by SilverTree Media!
+    textIOS:
+  - id: MarketingCopy1
+    text: 'Special robots guard the exits in levels 6, 12 and 18. '
+    textIOS:
+  - id: MarketingCopy2
+    text: Press the Swing Button to get on and off SwingRings.
+    textIOS:
+  - id: MarketingCopy3
+    text: Look out for new games by SilverTree Media!
+    textIOS:
+  - id: MarketingCopy4
+    text: Stronger SpringPads have more stripes.
+    textIOS:
+  - id: MarketingCopy5
+    text: Customize Cordy with Awesome Costumes!
+    textIOS:
+  - id: MarketingCopy6
+    text: Charge the outlets to open doors!
+    textIOS:
+  - id: MarketingCopy7
+    text: Wanna reach new heights? Jump at the yellow triangles!
+    textIOS:
+  - id: MarketingCopy8
+    text: Clear the dotted line to bust through blocks!
+    textIOS:
+  - id: MarketingCopy9
+    text: 'Earn more stars by replaying levels! '
+    textIOS:
+  - id: no
+    text: NO
+    textIOS:
+  - id: noProps
+    text: No Costume
+    textIOS:
+  - id: ok
+    text: OK
+    textIOS:
+  - id: subIntro0
+    text: 'SilverTree Media proudly presents: CORDY'
+    textIOS:
+  - id: subIntro1
+    text: There is a tiny mechanical planet not so far from Earth.
+    textIOS:
+  - id: subIntro2
+    text: It was once the brightest star in the sky.
+    textIOS:
+  - id: subIntro3
+    text: But its power faded.
+    textIOS:
+  - id: subIntro4
+    text: Fortunately, on the planet there's a mighty little robot named CORDY!
+    textIOS:
+  - id: subIntro5
+    text: By quickly collecting energy, CORDY must give power to the planet to make it shine again!
+    textIOS:
+  - id: subIntro6
+    text: When he does, Earth will never forget about CORDY and the light he brings to the night sky!
+    textIOS:
+  - id: subIntro7
+    text:
+    textIOS:
+  - id: yes
+    text: YES
+    textIOS:
+  - id: amTutorial32
+    text: Welcome to the secret Preview Zone of the full game!
+    textIOS:
+  - id: amTutorial33
+    text: In Windmill Land Cordy learns to pick up, roll, and throw objects!
+    textIOS:
+  - id: amTutorial34
+    text: In Balloon Land Cordy learns to use his cord to swing around!
+    textIOS:
+  - id: amTutorial35
+    text: In Hover world, Cordy gets his float on!
+    textIOS:
+  - id: amTutorial36
+    text: Thanks for visiting the Preview Zone!  Buy the full game to see it all!
+    textIOS:
+  - id: amTutorial36b
+    text: Thanks for visiting the Preview Zone!  Keep playing to see it all!
+    textIOS:
+  - id: amTutorial37
+    text: 'Push box down and place here. '
+    textIOS:
+  - id: inappTNoNetwork
+    text: NO NETWORK
+    textIOS:
+  - id: inappMNoNetwork
+    text: Can't communicate with the server. Please ensure you have a network connection, and try again later.
+    textIOS:
+  - id: inappTFound
+    text: YOU GOT IT!
+    textIOS:
+  - id: inappMFound
+    text: We found a purchase  already under your account. It has been restored on this device.
+    textIOS:
+  - id: MarketingCopy10
+    text: Look out for new games by SilverTree Media!
+    textIOS:
+--- !u!114 &101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 43}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e5298e5c12600901fe6da2904ded383, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  transitionIn: {fileID: 77}
+  transitionOut: {fileID: 76}
+  buttonTap: {fileID: 75}
+  alertPrefab: {fileID: 11492819, guid: 8a2001ae6589841e120dd48ab644b2b1, type: 2}
+  spinnerPrefab: {fileID: 11431434, guid: 845405a156b73ba474672b0c3eb4d7af, type: 2}
+  tutorial2Prefab: {fileID: 0}
+--- !u!114 &102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 36}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1203006a88d58a3fc0262db2798833c5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  DBGBillingSupported: 1
+  DBGResponseDelayInSec: 1
+  DBGPurchaseStateChangeDelayInSec: 5
+  DBGResponseCode: 2
+  DBGPurchaseState: 8
+  DBGProductID: cos_balloon_hat
+  forceNotify: 0
+  forceHide: 0
+--- !u!114 &103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 37}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83f9a881d292e9c1b5ffb3fa9f3c4545, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: e5679dcab3b751c1bdfa1ed1385cb5e1, type: 3}
+  - {fileID: 8300000, guid: fa0eac34c229dd2ec3ca12e2bfb0c45c, type: 3}
+  - {fileID: 8300000, guid: 16f1c091adcade152d09bd15761fabc8, type: 3}
+  - {fileID: 8300000, guid: a9014881e4c651878109680607dfa926, type: 3}
+  - {fileID: 8300000, guid: 7cd95494b1b03a3eaed6f8ab2ec0396c, type: 3}
+--- !u!114 &104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 38}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 631a81860e1c3c528cf642d54e256eec, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  autoDispatch: 1
+  dispatchIntervalInSec: 10
+  heapMapIntervalInSec: 1
+--- !u!114 &105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 39}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4db03e34f0b1c9d754d33b0a552016f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 40}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f40bf0b4e7dfd3709e17df54b8689b0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  data:
+    totalPlayTime: 0
+    currentStars: 0
+    totalStars: 0
+    totalGears: 0
+    lastPlayedDate: 0
+    pendingRequest: 0
+    readNewsVersion: 0
+    needsToRestoreTransactions: 1
+    hasBoughtSomething: 0
+    _dataVersion: 2
+    _isOldUser: 0
+--- !u!114 &107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 41}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bf95a5e3a512dfeded274f89e68581c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 42}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c251559f6bf0d8982dd3869ad70fc2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  defaultEvents: []
+  url: http://cordygame.appspot.com/etc/cordy_config.json
+  nookUrl: http://cordygame.appspot.com/etc/cordy_config_nook.json
+  amazonUrl: http://cordygame.appspot.com/etc/cordy_config_amazon.json
+  status: 0
+  MaxWaitSec: 8
+--- !u!114 &109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 43}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa3ee7752ba645a9371d3c4433b840c2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  doGraphicsAlert: 1
+  doNewStuff: 0
+  introMoviePrefab: {fileID: 11409266, guid: b5fcfd855bd90162bb9ef9b1101e38c4, type: 2}
+  levelDatabase: {fileID: 11409266, guid: 4f4650654652a3ed8a76baa229fbb0df, type: 2}
+  loadingUiPrefab: {fileID: 147589, guid: 6a4835d190baf77dcf2fa2f8de0913b3, type: 2}
+  preloads:
+  - {fileID: 147589, guid: 3b77ed41cc6620319717151fa5e8587a, type: 2}
+  - {fileID: 147589, guid: f6f73679466cd6cc95c116160ec96f97, type: 2}
+  - {fileID: 147589, guid: c4a3c6e217af3bd741a86a19949ed152, type: 2}
+  - {fileID: 176054, guid: f6f73679466cd6cc95c116160ec96f97, type: 2}
+  - {fileID: 147589, guid: f6bcc243d37e83296441b7cf1800432a, type: 2}
+  newStuffPrefab: {fileID: 11476054, guid: e55a088f7bfb5776c819db74b00c7d98, type: 2}
+  loadingText: {fileID: 97}

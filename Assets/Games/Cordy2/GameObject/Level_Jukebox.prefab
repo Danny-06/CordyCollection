@@ -1,0 +1,571 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 82: {fileID: 8209266}
+  - 114: {fileID: 11405782}
+  m_Layer: 0
+  m_Name: Level_Jukebox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!82 &8209266
+AudioSource:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 1
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+--- !u!114 &11405782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7573cc60db6d5589a65ebb028a4ee70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  isMaster: 0
+  mute: 0
+  sfx:
+  - id: SFX_CS_Bumper
+    clip: {fileID: 8300000, guid: e801fe85de86dacf708eb88ba06f0bf2, type: 3}
+    volumeAdjust: 0
+    repeatCount: 1
+    priority: 0
+  - id: SFX_CS_ButtonDown
+    clip: {fileID: 8300000, guid: a979ba52456a0bcfc573115e59100f83, type: 3}
+    volumeAdjust: -0.4
+    repeatCount: 0
+    priority: 0
+  - id: SFX_CS_ButtonLetgo
+    clip: {fileID: 8300000, guid: 8813bf54b1dfe890d900754d7067141d, type: 3}
+    volumeAdjust: -0.4
+    repeatCount: 0
+    priority: 0
+  - id: SFX_CS_ButtonConfirm
+    clip: {fileID: 8300000, guid: 8813bf54b1dfe890d900754d7067141d, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_CS_ButtonBack
+    clip: {fileID: 8300000, guid: 8813bf54b1dfe890d900754d7067141d, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_CS_DialogBubbleIn
+    clip: {fileID: 8300000, guid: 6e27257efa7d609b4fd77031db1e8e1e, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_CS_DialogBubbleOut
+    clip: {fileID: 8300000, guid: baf386233a4a0655bb4eb652c134654a, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_CS_RocketLoop
+    clip: {fileID: 8300000, guid: 13df53ce75881bbbbb3a0f0d680e6322, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_CS_RotatingPlatform1
+    clip: {fileID: 8300000, guid: b04688d63ba10baa60b1f016ef542e77, type: 3}
+    volumeAdjust: -0.9
+    repeatCount: 1
+    priority: 0
+  - id: SFX_CS_RotatingPlatform2
+    clip: {fileID: 8300000, guid: 44528be409e9adf2e8d25f4a42799a77, type: 3}
+    volumeAdjust: -0.9
+    repeatCount: 1
+    priority: 0
+  - id: SFX_CS_Reward
+    clip: {fileID: 8300000, guid: 647fca4e0dc1cacb9996b7d817094d1b, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_SmashBox
+    clip: {fileID: 8300000, guid: 16701579f0c61110a71cc4dccdd465b4, type: 3}
+    volumeAdjust: -0.3
+    repeatCount: 0
+    priority: 0
+  - id: SFX_Land
+    clip: {fileID: 8300000, guid: 12023bc4333920334ead404ea7e42828, type: 3}
+    volumeAdjust: -0.55
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_SignPopsUp
+    clip: {fileID: 8300000, guid: cdea9615eeebb6218a3ee1f0dfa5447c, type: 3}
+    volumeAdjust: -0.2
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_BumpJump1
+    clip: {fileID: 8300000, guid: 4f3621c213fa3580d0b87ad3ab64bd89, type: 3}
+    volumeAdjust: -0.35
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_ButtonPress1
+    clip: {fileID: 8300000, guid: e191446c3900841296ed4b326eaaa742, type: 3}
+    volumeAdjust: -0.4
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_ButtonPress2
+    clip: {fileID: 0}
+    volumeAdjust: -0.4
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Checkpoint
+    clip: {fileID: 8300000, guid: 0fb1d91aa0102a1a105da74c3463edd4, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Hint
+    clip: {fileID: 8300000, guid: d7c1207ccf4fdc3f043ad938465a1255, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_IrisIn
+    clip: {fileID: 8300000, guid: c9794b13d4f6e855108a51d1579f8f9c, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_IrisOut
+    clip: {fileID: 8300000, guid: 7407e24bda7d5fc621ae45f5a9d43f0c, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_LandBadGuy
+    clip: {fileID: 8300000, guid: 60e9c3aaeb856c30f1ec7dfcbad7dc10, type: 3}
+    volumeAdjust: -0.4
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_MagnetBoost
+    clip: {fileID: 8300000, guid: edf99d74472d53a917af7826e394db0e, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_PlanetPick3
+    clip: {fileID: 8300000, guid: 8f987ddc13c2633dd972c6c2408b92e8, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Pop
+    clip: {fileID: 8300000, guid: 80292c6ce4fd54538435bb9e7894df46, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Reward
+    clip: {fileID: 8300000, guid: 740d3bb37191af2b60a264b0ce9732e9, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_SmashPop
+    clip: {fileID: 8300000, guid: d76df3c5df05479c75c91a282b03ec7a, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Star1
+    clip: {fileID: 8300000, guid: 832b33b071edabcb77ed8f403f9f002c, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Star2
+    clip: {fileID: 8300000, guid: 61b7ce2cb3ae5ea4bf43672c67b33146, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Star3
+    clip: {fileID: 8300000, guid: a08dcca2eadbb2e68ab60f1f4522048c, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Throw
+    clip: {fileID: 8300000, guid: 6134e6804b440478ac67b85db3f7c82f, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_VoltBellFull
+    clip: {fileID: 8300000, guid: 4fa94020c749eca06a45c5a5d790d736, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_ZoomBig
+    clip: {fileID: 8300000, guid: 7205300cfccedfecd5d2fee125896b8f, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_SJ_AsteroidExplode
+    clip: {fileID: 8300000, guid: 40bca71309c517e5d824a7644e0a0806, type: 3}
+    volumeAdjust: 1
+    repeatCount: 0
+    priority: 0
+  - id: SFX_SJ_BombBlast
+    clip: {fileID: 8300000, guid: a7379350c153e8a24ccab5695011a301, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_SJ_Enemy1Explode
+    clip: {fileID: 8300000, guid: 0523f9b86658c2c99927c405c9f2f63e, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_SJ_Enemy2Explode
+    clip: {fileID: 8300000, guid: 883d85a8f70d5916028c96b3def0e523, type: 3}
+    volumeAdjust: -0.625
+    repeatCount: 0
+    priority: 0
+  - id: SFX_SJ_ObstacleExplode
+    clip: {fileID: 8300000, guid: e09a67bef9912484595e93c85d7eefd0, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C1_DoorClose
+    clip: {fileID: 8300000, guid: f9c54bbc3e6fa45fd9fe9ee8d9c4cecf, type: 3}
+    volumeAdjust: -0.15
+    repeatCount: 0
+    priority: 0
+  - id: C2_RunningStart
+    clip: {fileID: 8300000, guid: 09e1cf948e620f705106087a29168e8f, type: 3}
+    volumeAdjust: -0.5
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C1_DoorOpen
+    clip: {fileID: 8300000, guid: ff3d8e914ba2a9a5c62316e8b471eff2, type: 3}
+    volumeAdjust: -0.85
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Connect
+    clip: {fileID: 8300000, guid: fbc139363667fc1ec35b08402a0ec10f, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_DoubleJump
+    clip: {fileID: 8300000, guid: 0ee8c176bac11827cb39d93593281d53, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_Jump
+    clip: {fileID: 8300000, guid: 2efcc17ae48fa96309b95dff4a04df8e, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C2_JumpAssist
+    clip: {fileID: 8300000, guid: ef3df7f6cb7b3ff2c9d870739f01bc1f, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C1_ThrowBlocked
+    clip: {fileID: 8300000, guid: c82c9ea1c41b75e660f5d39c027638d7, type: 3}
+    volumeAdjust: -0.4
+    repeatCount: 0
+    priority: 0
+  - id: SFX_C1_buttonHit
+    clip: {fileID: 8300000, guid: f556014721a6f28e466e92dfa634185e, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: C2_boogalooLaugh
+    clip: {fileID: 8300000, guid: d5f97b12759701a27c669381ffeb7175, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: C2_boogalooOutOfControl
+    clip: {fileID: 8300000, guid: 6619af950fe92ba9cb5de15d6013531b, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: C2_boogalooSpawn
+    clip: {fileID: 8300000, guid: 06e64dc1951f664aeea30c37d9796090, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: C2_boogalooIntro
+    clip: {fileID: 8300000, guid: 1c26a8c9e1090f8f7a9249f9e23eb490, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: C2_boogalooStruggle
+    clip: {fileID: 8300000, guid: 917c9e844f1ec13cc2f78c0007b79404, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: C2_boogalooFinalHit
+    clip: {fileID: 8300000, guid: 5f93807d1ee1b08af2f836fcb62a64f9, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: Flourish_Star1
+    clip: {fileID: 8300000, guid: d28144c4ab1d5ccc1389441f0d597d95, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: Flourish_Star2
+    clip: {fileID: 8300000, guid: 920a090f7c87a8f90b702211eefbd176, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: Flourish_Star3
+    clip: {fileID: 8300000, guid: 2ff9548105878de631e8416cc907388d, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: Flourish_Results3
+    clip: {fileID: 8300000, guid: 2e6f21a2f0321722c28c2abe3d5b991f, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: Flourish_BoogieIntro
+    clip: {fileID: 8300000, guid: be896938bbd9b982eaf85116367ee0cd, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_Hit
+    clip: {fileID: 8300000, guid: 033b56c83e5b0630ac0b2eb88743044f, type: 3}
+    volumeAdjust: -0.5
+    repeatCount: 0
+    priority: 0
+  - id: SFX_Killed
+    clip: {fileID: 8300000, guid: 033b56c83e5b0630ac0b2eb88743044f, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_Shoot
+    clip: {fileID: 8300000, guid: b358a1ec0841c5b0b896f59532230d31, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_tinyzoom
+    clip: {fileID: 8300000, guid: 26829d7e7d82c7e106866150086ccdd3, type: 3}
+    volumeAdjust: 0
+    repeatCount: 1
+    priority: -1
+  - id: SFX_rocketLaunch
+    clip: {fileID: 8300000, guid: 96864caa2137c73b8a22b9b1392c7fca, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 0
+    priority: 0
+  - id: SFX_gearGather
+    clip: {fileID: 8300000, guid: f1ee7eda99e231d0f2e50eb0261ff04d, type: 3}
+    volumeAdjust: -0.7
+    repeatCount: 2
+    priority: -1
+  - id: SFX_bigGearGather
+    clip: {fileID: 8300000, guid: f1ee7eda99e231d0f2e50eb0261ff04d, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_appGather
+    clip: {fileID: 8300000, guid: 61b7ce2cb3ae5ea4bf43672c67b33146, type: 3}
+    volumeAdjust: -0.4
+    repeatCount: 0
+    priority: 1
+  - id: SFX_departure
+    clip: {fileID: 8300000, guid: 925faf91da532c39573065493466afb8, type: 3}
+    volumeAdjust: -0.6
+    repeatCount: 2
+    priority: -1
+  - id: SFX_laser31
+    clip: {fileID: 8300000, guid: 7211315de84e091ba9e6bb747ebf5c0e, type: 3}
+    volumeAdjust: -0.76
+    repeatCount: 2
+    priority: -1
+  - id: SFX_spacebomb
+    clip: {fileID: 8300000, guid: 643d0e1633a2d8a90f44427825ad7c39, type: 3}
+    volumeAdjust: -0.45
+    repeatCount: 2
+    priority: -1
+  - id: SFX_prepToLaunch
+    clip: {fileID: 8300000, guid: da25a05b3d5de26713d291312b154c84, type: 3}
+    volumeAdjust: 0.5
+    repeatCount: 2
+    priority: -1
+  - id: SFX_takeoff
+    clip: {fileID: 8300000, guid: 81f13f4f919b226e8add2d7d28411dce, type: 3}
+    volumeAdjust: -0.76
+    repeatCount: 2
+    priority: -1
+  - id: SFX_zapping
+    clip: {fileID: 8300000, guid: 06db5d75d15b3ecefae86e1513e7cac6, type: 3}
+    volumeAdjust: -0.2
+    repeatCount: 0
+    priority: 0
+  - id: SFX_warpin
+    clip: {fileID: 8300000, guid: 0c222186a5633d8f0d5449b745a7730a, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_slomo01
+    clip: {fileID: 8300000, guid: 9ce0646a99801616e02a4d45984dc6d2, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_slomo03
+    clip: {fileID: 8300000, guid: bc21404b6979c9fe9df06f92aa0d874d, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_splash
+    clip: {fileID: 8300000, guid: a05a91350be1c2b318716e0898e3e1e7, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_jetloop
+    clip: {fileID: 8300000, guid: 1630e9b74dcaeaca2f5d9867194a9610, type: 3}
+    volumeAdjust: -0.1
+    repeatCount: 0
+    priority: -2
+  - id: SFX_spring
+    clip: {fileID: 8300000, guid: 181c2511c485feb7e7eb901f011a3715, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  - id: SFX_bumper2
+    clip: {fileID: 8300000, guid: b9503ab1c2538e757d631fdbcf47166a, type: 3}
+    volumeAdjust: 0
+    repeatCount: 0
+    priority: 0
+  music:
+  - id: Music_Ominous
+    clip: {fileID: 8300000, guid: df14857af496561337560f856c1c00b5, type: 3}
+    volumeAdjust: -0.25
+  - id: Music_Playful
+    clip: {fileID: 8300000, guid: b1b340f46630e308ff534095f1f68418, type: 3}
+    volumeAdjust: 0
+  - id: Music_Intermission
+    clip: {fileID: 8300000, guid: 4a9fea3a620aae4fc766792191e6d208, type: 3}
+    volumeAdjust: -0.1
+  - id: Music_Urgent
+    clip: {fileID: 8300000, guid: ed3404052faefe3cadcf514f03fb4681, type: 3}
+    volumeAdjust: -0.325
+  - id: Music_Cool
+    clip: {fileID: 8300000, guid: e8a1fb955d96b2b5a78d76ab1ee3b240, type: 3}
+    volumeAdjust: 0
+  - id: Music_Light
+    clip: {fileID: 8300000, guid: ae888d126194b1f00dbcd8e87ee9632c, type: 3}
+    volumeAdjust: 0
+  - id: Music_Happy
+    clip: {fileID: 8300000, guid: 3d4578a8ded9b4101f4c2ffbcde80909, type: 3}
+    volumeAdjust: -0.25
+  - id: Music_Jumpy
+    clip: {fileID: 8300000, guid: e4e68749223910d8cf66df243e1f3c82, type: 3}
+    volumeAdjust: 0
+  - id: Music_Funky
+    clip: {fileID: 8300000, guid: 665c4f27182e4006633d248f0c7dde25, type: 3}
+    volumeAdjust: -0.25
+  - id: Music_Disco
+    clip: {fileID: 8300000, guid: 6c13633f0e28c0d0d4b802d8eff2167e, type: 3}
+    volumeAdjust: -0.375
+  - id: Music_Calm
+    clip: {fileID: 8300000, guid: 76dc77eee91ed2806ff5a6b5ef26abe5, type: 3}
+    volumeAdjust: -0.5
+  - id: Music_Peaceful
+    clip: {fileID: 8300000, guid: f48b234621008315a55ee04548ff686f, type: 3}
+    volumeAdjust: 0
+  - id: Music_Nice
+    clip: {fileID: 8300000, guid: f48b234621008315a55ee04548ff686f, type: 3}
+    volumeAdjust: 0
+  - id: Music_Ancient
+    clip: {fileID: 8300000, guid: e8a1fb955d96b2b5a78d76ab1ee3b240, type: 3}
+    volumeAdjust: -0.25
+  - id: Music_Patient
+    clip: {fileID: 8300000, guid: 7accf938b48501694a402b7e47a12926, type: 3}
+    volumeAdjust: -0.5
+  - id: Music_Night
+    clip: {fileID: 8300000, guid: a9ee2bc4e840d43696ce53b77e508b93, type: 3}
+    volumeAdjust: -0.2
+  - id: Music_BigBoss
+    clip: {fileID: 8300000, guid: 62aba6cbadaa75964a8a068635aea5be, type: 3}
+    volumeAdjust: -0.375
+  - id: Music_BigBossWin
+    clip: {fileID: 8300000, guid: 2c446ce4cc4b82fd9b6636b009bffb66, type: 3}
+    volumeAdjust: -0.125
+  - id: Music_Run
+    clip: {fileID: 8300000, guid: 373c61097402218923274492e4103279, type: 3}
+    volumeAdjust: 0
+  initialMusic: Music_Light
+  introSFX:
+  testIPodMusicOn: 0
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

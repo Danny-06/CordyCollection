@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: StaticInstantiator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8327bb66fff8ee5600b2d0b502e95d98, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  prefabs:
+  - {fileID: 479954, guid: 9160d30bf4cccc4a79dfd6a3bf031697, type: 2}
+  - {fileID: 479954, guid: a3288f2452e038c2a1d3243bafd5532a, type: 2}
+  - {fileID: 479954, guid: 020385659e907582f16d70393f0eb73c, type: 2}
+  - {fileID: 479954, guid: 5eff89f41d0a03c5f36e40ae688419ff, type: 2}
+  - {fileID: 479954, guid: 383b361f5b2697ac07a94bdb0823c1f6, type: 2}
+  - {fileID: 479954, guid: 9052d70b49e5782437e24af6ccfbb6c5, type: 2}
+  - {fileID: 479954, guid: 5d2ff7d02ff6fdb6eef38304fca9358a, type: 2}
+  - {fileID: 454010, guid: 97cc3d7c44771b9f2d99b3a7421af428, type: 2}
+  - {fileID: 479954, guid: 794662ea365a1d2c9392e0149e207549, type: 2}
+  - {fileID: 479954, guid: cbb65e4aad9d1af2cb5d058c6fc27d02, type: 2}
+  - {fileID: 479954, guid: ce67d95adb96db5ba6338acb1c70722e, type: 2}
+  - {fileID: 479954, guid: ab439bcf5eaea2002ddbd76231e88364, type: 2}
+  - {fileID: 479954, guid: b96e30d44d4403240893cad77e855ef0, type: 2}
+  - {fileID: 479954, guid: 285baf2678882acddfe2a41ca40850d6, type: 2}
+  - {fileID: 479954, guid: 1059f4a86998b525eb5df7486346702c, type: 2}
+  - {fileID: 479954, guid: 43cd70c240a4648b6b6120ef1aece4bb, type: 2}
+  - {fileID: 479954, guid: 7ea744178ca6b7a9674df6cc780d58fb, type: 2}
+  - {fileID: 479954, guid: 0ac239b83394560ebc2c082d5c5df4bc, type: 2}
+  - {fileID: 479954, guid: 5f7e00958c91bb3dcf8a716e47eea038, type: 2}
+  - {fileID: 479954, guid: d2fbc88463ee330ffc3467d417d34a5c, type: 2}
+  - {fileID: 479954, guid: c1a2dd7e4177c6e481307b531a5d95d0, type: 2}
+  - {fileID: 479954, guid: 878627df35e0b3efa8789e44ff3e33d3, type: 2}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

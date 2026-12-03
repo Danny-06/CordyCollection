@@ -1,0 +1,591 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: StoreUI2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15f3567d3c67fe9f8647a500c43bacd7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  costumeFlashPrefab: {fileID: 11454360, guid: f45e188cd1658419464d8763e61d8c13, type: 2}
+  cordyRigPrefab: {fileID: 11491709, guid: ca718421ce23375122030571e9931fa2, type: 2}
+  permissiblePairs:
+  - prefabA: {fileID: 405782, guid: 4b413b48db1a7e3858cc3d1f8959bb94, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 405782, guid: 4b413b48db1a7e3858cc3d1f8959bb94, type: 2}
+    prefabB: {fileID: 479954, guid: 5ef608cb4b4b95da2347205b3695e8c3, type: 2}
+  - prefabA: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+    prefabB: {fileID: 479954, guid: 5ef608cb4b4b95da2347205b3695e8c3, type: 2}
+  - prefabA: {fileID: 409266, guid: e287423bfa28574171fa339697427c25, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 479954, guid: 8a22dd77340f9c2640b39dcd897ca43e, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 409266, guid: 2ca69de183b4a2402d245eba47ac5174, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 409266, guid: 9c00a7e85fecfe63136acbb601183558, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 409266, guid: 49f2f4239e0730590ae93c182c8f8f1a, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 409266, guid: 49f2f4239e0730590ae93c182c8f8f1a, type: 2}
+    prefabB: {fileID: 479954, guid: 5ef608cb4b4b95da2347205b3695e8c3, type: 2}
+  - prefabA: {fileID: 461526, guid: 711d8463bb5fbac1418d9853c5d24c8f, type: 2}
+    prefabB: {fileID: 479954, guid: 5ef608cb4b4b95da2347205b3695e8c3, type: 2}
+  - prefabA: {fileID: 461526, guid: 711d8463bb5fbac1418d9853c5d24c8f, type: 2}
+    prefabB: {fileID: 479954, guid: 5ef608cb4b4b95da2347205b3695e8c3, type: 2}
+  - prefabA: {fileID: 479954, guid: 6de30ac0e9024cea4d0e43f5c753d319, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 405782, guid: 5b80d09c61a4d4bf8ab5c0fc18802305, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 405782, guid: b4e0c724ac0d9eb2204a18429561aa9b, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 479954, guid: 8a22dd77340f9c2640b39dcd897ca43e, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 409266, guid: d27e76e51d4ae91a9ab16f0ff399ff2f, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 409266, guid: d27e76e51d4ae91a9ab16f0ff399ff2f, type: 2}
+    prefabB: {fileID: 479954, guid: 5ef608cb4b4b95da2347205b3695e8c3, type: 2}
+  - prefabA: {fileID: 409266, guid: a8f97aa8acc76ef4ac925347ea9584bc, type: 2}
+    prefabB: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+  - prefabA: {fileID: 409266, guid: a8f97aa8acc76ef4ac925347ea9584bc, type: 2}
+    prefabB: {fileID: 479954, guid: 5ef608cb4b4b95da2347205b3695e8c3, type: 2}
+  storeItems:
+  - ID: animalpack
+    theGoods:
+    - ID: lioncostume
+      category: 0
+      costume: {fileID: 409266, guid: 2ca69de183b4a2402d245eba47ac5174, type: 2}
+      color: {fileID: 0}
+      animName: dance2
+      expression: 1
+    - ID: dogcostume
+      category: 0
+      costume: {fileID: 409266, guid: 9c00a7e85fecfe63136acbb601183558, type: 2}
+      color: {fileID: 0}
+      animName: dance5
+      expression: 1
+    - ID: frogcostume
+      category: 0
+      costume: {fileID: 409266, guid: a8f97aa8acc76ef4ac925347ea9584bc, type: 2}
+      color: {fileID: 0}
+      animName: dance5
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: waterpack
+    theGoods:
+    - ID: scubacostume
+      category: 0
+      costume: {fileID: 461526, guid: b5ada037e7ecbd920927bc04d166be2c, type: 2}
+      color: {fileID: 0}
+      animName: dance4
+      expression: 4
+    - ID: whalecostume
+      category: 0
+      costume: {fileID: 461526, guid: 711d8463bb5fbac1418d9853c5d24c8f, type: 2}
+      color: {fileID: 0}
+      animName: dance5
+      expression: 1
+    - ID: sharkcostume
+      category: 0
+      costume: {fileID: 409266, guid: 62aa39f4b4fc5b0e61fdf96286b2dee1, type: 2}
+      color: {fileID: 0}
+      animName: dance5
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: xmaspack
+    theGoods:
+    - ID: santacostume
+      category: 0
+      costume: {fileID: 479954, guid: 76a472fd2c1e24f0f3deab48826051c4, type: 2}
+      color: {fileID: 0}
+      animName: landFromHighFall
+      expression: 1
+    - ID: deercostume
+      category: 0
+      costume: {fileID: 409266, guid: cec3ca206fc68f605f194537aa6fa8cc, type: 2}
+      color: {fileID: 0}
+      animName: dance3
+      expression: 7
+    - ID: xmastreecostume
+      category: 0
+      costume: {fileID: 454010, guid: 1a17e81a427ba709da9b2a94830e1927, type: 2}
+      color: {fileID: 0}
+      animName: dance3
+      expression: 1
+    isFree: 1
+    hiddenUnlessPurchased: 1
+  - ID: fighterpack
+    theGoods:
+    - ID: ninjacostume
+      category: 0
+      costume: {fileID: 479954, guid: 42cb70a8b547ba723cbf96a36804a007, type: 2}
+      color: {fileID: 0}
+      animName: land
+      expression: 1
+    - ID: chinesesoldiercostume
+      category: 0
+      costume: {fileID: 479954, guid: 6de30ac0e9024cea4d0e43f5c753d319, type: 2}
+      color: {fileID: 0}
+      animName:
+      expression: 1
+    - ID: piratecostume
+      category: 0
+      costume: {fileID: 409266, guid: d27e76e51d4ae91a9ab16f0ff399ff2f, type: 2}
+      color: {fileID: 0}
+      animName: talkToVolt
+      expression: 2
+    - ID: samuraicostume
+      category: 0
+      costume: {fileID: 409266, guid: 16645394174bde3cd11100cb828b0fd4, type: 2}
+      color: {fileID: 0}
+      animName:
+      expression: 5
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: footballpack
+    theGoods:
+    - ID: footballcostume1
+      category: 0
+      costume: {fileID: 409266, guid: a12f5f67c96645cfbc7c657160614a09, type: 2}
+      color: {fileID: 0}
+      animName: RUN
+      expression: 3
+    - ID: footballcostume2
+      category: 0
+      costume: {fileID: 409266, guid: de7e3c50e61fcaeec08ea46476c35832, type: 2}
+      color: {fileID: 0}
+      animName: RUN
+      expression: 7
+    - ID: footballcostume3
+      category: 0
+      costume: {fileID: 409266, guid: 668307365b12bdbc79e220e43cd974f1, type: 2}
+      color: {fileID: 0}
+      animName: RUN
+      expression: 5
+    - ID: footballcostume4
+      category: 0
+      costume: {fileID: 409266, guid: 35c640f3c60ac0464b6afa049a4acc23, type: 2}
+      color: {fileID: 0}
+      animName: RUN
+      expression: 6
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: wisepack
+    theGoods:
+    - ID: owlcostume
+      category: 0
+      costume: {fileID: 409266, guid: 49f2f4239e0730590ae93c182c8f8f1a, type: 2}
+      color: {fileID: 0}
+      animName: fallFromHigh
+      expression: 3
+    - ID: dragoncostume
+      category: 0
+      costume: {fileID: 405782, guid: 5b80d09c61a4d4bf8ab5c0fc18802305, type: 2}
+      color: {fileID: 0}
+      animName:
+      expression: 2
+    - ID: reddragoncostume
+      category: 0
+      costume: {fileID: 405782, guid: b4e0c724ac0d9eb2204a18429561aa9b, type: 2}
+      color: {fileID: 0}
+      animName:
+      expression: 2
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: pointypack
+    theGoods:
+    - ID: wizardcostume
+      category: 0
+      costume: {fileID: 409266, guid: b7014780ef45c32f9dcc527cefaed3b0, type: 2}
+      color: {fileID: 0}
+      animName: spin
+      expression: 1
+    - ID: villagercostume
+      category: 0
+      costume: {fileID: 409266, guid: e287423bfa28574171fa339697427c25, type: 2}
+      color: {fileID: 0}
+      animName: spin
+      expression: 1
+    - ID: sombrerocostume
+      category: 0
+      costume: {fileID: 409266, guid: 551657962ebec0adc1dab62a28eb3ac6, type: 2}
+      color: {fileID: 0}
+      animName: spin
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: cappack
+    theGoods:
+    - ID: nightcapcostume
+      category: 0
+      costume: {fileID: 409266, guid: a2b61c7949488ff3aacf4d8978f87b5b, type: 2}
+      color: {fileID: 0}
+      animName: spin
+      expression: 1
+    - ID: eyebrowhatcostume
+      category: 0
+      costume: {fileID: 479954, guid: 8a22dd77340f9c2640b39dcd897ca43e, type: 2}
+      color: {fileID: 0}
+      animName: talkToVolt
+      expression: 3
+    - ID: romanhelmetcostume
+      category: 0
+      costume: {fileID: 409266, guid: 4fc5bf80f080d04afbbbeb354ead0b56, type: 2}
+      color: {fileID: 0}
+      animName: getApp
+      expression: 7
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: gurupack
+    theGoods:
+    - ID: kungfucostume
+      category: 3
+      costume: {fileID: 405782, guid: 4b413b48db1a7e3858cc3d1f8959bb94, type: 2}
+      color: {fileID: 0}
+      animName: landFromHighFall
+      expression: 1
+    - ID: kungfubeard
+      category: 0
+      costume: {fileID: 479954, guid: 9a20e73b32f39320b445612379c9b2a9, type: 2}
+      color: {fileID: 0}
+      animName: dance4
+      expression: 1
+    - ID: kungfubrows
+      category: 0
+      costume: {fileID: 479954, guid: 5ef608cb4b4b95da2347205b3695e8c3, type: 2}
+      color: {fileID: 0}
+      animName: dance4
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: blackandwhitecolors
+    theGoods:
+    - ID: blackcolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 98bc8fb213bc7bac8cbb05dfd3add79b, type: 2}
+      animName:
+      expression: 1
+    - ID: cloudcolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 3b077d5e63222c6fd4ad92dde3135c8a, type: 2}
+      animName:
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: partycolors
+    theGoods:
+    - ID: redpartycolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: c8356951aec1b8834bdc19a3384da495, type: 2}
+      animName: dance5
+      expression: 1
+    - ID: whitepartycolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 0c455e1acb2d6cadc78854d9bdb87020, type: 2}
+      animName: dance5
+      expression: 1
+    - ID: bluepartycolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: a2da47075514244f7e66f35cca7f041b, type: 2}
+      animName: dance5
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: uniquecolors
+    theGoods:
+    - ID: greenuniquecolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 2ef746b3b7d2215b511747784ee19f9c, type: 2}
+      animName: dance5
+      expression: 1
+    - ID: orangeuniquecolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 6851438d96445bab9fe180f0518fc997, type: 2}
+      animName: dance7
+      expression: 7
+    - ID: purpleuniquecolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: e0765a94ab1eee03ba8c4c04a83561d6, type: 2}
+      animName: dance4
+      expression: 2
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: coolcolors
+    theGoods:
+    - ID: purplecolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: e69c4e8e0359324e900fc185b95fa71a, type: 2}
+      animName:
+      expression: 6
+    - ID: cyancolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 45834620e9cb85ff97f2e376232f48be, type: 2}
+      animName:
+      expression: 6
+    - ID: silvercolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 1bdf53f4fab2307acd8d3a31e58159d5, type: 2}
+      animName:
+      expression: 6
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: primecolors
+    theGoods:
+    - ID: yellowprimecolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 72e0102f995eea1cd9ce216bb9e43456, type: 2}
+      animName:
+      expression: 1
+    - ID: redprimecolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: a4bb1761dda8b44443b334c010e85cf9, type: 2}
+      animName:
+      expression: 5
+    - ID: blueprimecolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 21abad6f10d6d58bee53746c74ab3681, type: 2}
+      animName:
+      expression: 4
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: greencolors
+    theGoods:
+    - ID: greencolor1
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: a90a7ffd671be8f5876511d008d254ad, type: 2}
+      animName:
+      expression: 1
+    - ID: greencolor2
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 2ef746b3b7d2215b511747784ee19f9c, type: 2}
+      animName:
+      expression: 1
+    - ID: greencolor3
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 4dadd3f5386283a3b9c524da14568f80, type: 2}
+      animName:
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: badguycolors
+    theGoods:
+    - ID: badguycolor1
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 739f99f19df5d8f1335f5dfa7adf1df2, type: 2}
+      animName: dance4
+      expression: 5
+    - ID: badguycolor2
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: a300a5e390697076981d576f38f331f3, type: 2}
+      animName: dance4
+      expression: 5
+    - ID: badguycolor3
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 8dd5c32d7737152319e8936c316dce96, type: 2}
+      animName: dance4
+      expression: 5
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: metalcolors
+    theGoods:
+    - ID: yellowgoldcolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: d6331e6c4ab10050d1115a1f387d1402, type: 2}
+      animName:
+      expression: 1
+    - ID: antiquecolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 6440e81153e5df5ad235d3b5934fb243, type: 2}
+      animName:
+      expression: 1
+    - ID: golddustcolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: f043ba29c0c16e74f12b8825dd41f625, type: 2}
+      animName:
+      expression: 1
+    - ID: silveryogicolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 229730dbcb6cd152b68a9abe412a7271, type: 2}
+      animName:
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: hotcolors
+    theGoods:
+    - ID: hotcolor1
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 97b23b2b0f8b6a541c5d47da63026a31, type: 2}
+      animName:
+      expression: 1
+    - ID: hotcolor2
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: c3e90f637cda9d3efe404e321b920d7a, type: 2}
+      animName:
+      expression: 1
+    - ID: hotcolor3
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: b6da6c5fb84eeb3021ae6a3dfbd5e58d, type: 2}
+      animName:
+      expression: 1
+    - ID: hotcolor4
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: eb4ce38b09995a139a22f028c1b08738, type: 2}
+      animName:
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: vegetablecolors
+    theGoods:
+    - ID: greendustcolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 664fcf8d664ce419567c2a075c8a3827, type: 2}
+      animName:
+      expression: 1
+    - ID: pumpkincolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 3b814dd5357df141c1331eabffb560c4, type: 2}
+      animName:
+      expression: 1
+    - ID: biohazardcolor
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 7210884776a707f06c5d1c04a40ce512, type: 2}
+      animName:
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: purplecolors
+    theGoods:
+    - ID: purplecolor1
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 824806e87e232855e9584435f9fdfe26, type: 2}
+      animName: dance7
+      expression: 1
+    - ID: purplecolor2
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 29b9fc77f17db19d0b018975ff1e713b, type: 2}
+      animName: dance7
+      expression: 1
+    - ID: purplecolor3
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 914c58365ce8d8d857011f2600a502b1, type: 2}
+      animName: dance7
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: spectrumcolors
+    theGoods:
+    - ID: spectrumcolor1
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 5757f8a1bd68f3aea840d56709693b9e, type: 2}
+      animName:
+      expression: 1
+    - ID: spectrumcolor2
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 95e75a3d3b05df3c28c8a651838fad81, type: 2}
+      animName:
+      expression: 1
+    - ID: spectrumcolor3
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 96244974956b9b2246c637a6569698dc, type: 2}
+      animName:
+      expression: 1
+    - ID: spectrumcolor4
+      category: 1
+      costume: {fileID: 0}
+      color: {fileID: 2100000, guid: 13cd58262046f6d3aafdbeed33a654cc, type: 2}
+      animName:
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+  - ID: defaultcordyslot
+    theGoods:
+    - ID: defaultcordy
+      category: 2
+      costume: {fileID: 0}
+      color: {fileID: 0}
+      animName: bye
+      expression: 1
+    isFree: 0
+    hiddenUnlessPurchased: 0
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

@@ -1,0 +1,507 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 405782}
+  - 114: {fileID: 11461526}
+  m_Layer: 0
+  m_Name: Cutscene_youGotGears
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &179954
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 454010}
+  m_Layer: 0
+  m_Name: FakeCordy
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &109266
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 419550}
+  m_Layer: 0
+  m_Name: FakeVolt
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &405782
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 454010}
+  - {fileID: 419550}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11461526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e884569ae21abf7bc7db6feaca9976a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  defaultEvents: []
+  dialogPrefab: {fileID: 403859, guid: 6b50d371e10c110a711a0b12f233f056, type: 2}
+  dialogParent: {fileID: 0}
+  dialogOffset: {x: -0.75, y: 0.5, z: 0}
+  dialogScale: {x: 1, y: 1, z: 1}
+  autoStart: 0
+  goToLevelAtEnd:
+  skipBtnPrefab: {fileID: 0}
+  beforeCutsceneWaitDuration: 0
+  afterCutsceneWaitDuration: 0
+  screens:
+  - name: START
+    appearTime: 0
+    timeout: 2
+    text:
+    cordyActions:
+      animName:
+      turnToFace: {fileID: 419550}
+      teleport: 0
+      teleportXPos: 0
+      facialExpression: ':|'
+    voltActions:
+      animName: flyToCordy
+      turnToFace: {fileID: 454010}
+      teleport: 0
+      teleportXPos: 0
+    transition:
+      rePopDialog: 0
+      doIris: 0
+      irisOutDuration: 0.4
+      irisWaitOnBlackScreenTime: 0.2
+      irisInDuration: 0.4
+    useCustomCameraAttribs: 1
+    customCameraAttribs:
+      lookAt: {x: 0.4, y: 0.75, z: 0}
+      position: {x: 0, y: 0, z: 4.5}
+      blendDuration: 2
+      target: {fileID: 0}
+      overrideLocation: {fileID: 0}
+      lockX: 0
+      lockY: 0
+      limitX:
+        limit: 0
+        min: 0
+        max: 0
+      limitY:
+        limit: 0
+        min: 0
+        max: 0
+      limitZ:
+        limit: 0
+        min: 0
+        max: 0
+      limitIsRelative: 0
+      positionEasing: {x: 1, y: 0.975, z: 1}
+      rotationEasing: 0.99
+      targetSpeedEasing: 0.9
+      predictionRate: 0.09
+      lookPredictionRate: {x: 0, y: 0}
+      lookPredictionMin: {x: -10, y: -10}
+      lookPredictionMax: {x: 10, y: 10}
+      lookPredictionEasing: 0.99
+      allowTilt: 1
+      ownerTransform: {fileID: 0}
+    onStartTarget: {fileID: 0}
+    onStartMessage:
+  - name: Good Job
+    appearTime: 0.5
+    timeout: 3
+    text: voltYouGotGears00
+    cordyActions:
+      animName:
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+      facialExpression: ':|'
+    voltActions:
+      animName: talkToCordy
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+    transition:
+      rePopDialog: 0
+      doIris: 0
+      irisOutDuration: 0.4
+      irisWaitOnBlackScreenTime: 0.2
+      irisInDuration: 0.4
+    useCustomCameraAttribs: 1
+    customCameraAttribs:
+      lookAt: {x: 0.4, y: 0.75, z: 0}
+      position: {x: 0, y: 0, z: 4.5}
+      blendDuration: 2
+      target: {fileID: 0}
+      overrideLocation: {fileID: 0}
+      lockX: 0
+      lockY: 0
+      limitX:
+        limit: 0
+        min: 0
+        max: 0
+      limitY:
+        limit: 0
+        min: 0
+        max: 0
+      limitZ:
+        limit: 0
+        min: 0
+        max: 0
+      limitIsRelative: 0
+      positionEasing: {x: 1, y: 0.975, z: 1}
+      rotationEasing: 0.99
+      targetSpeedEasing: 0.9
+      predictionRate: 0.09
+      lookPredictionRate: {x: 0, y: 0}
+      lookPredictionMin: {x: -10, y: -10}
+      lookPredictionMax: {x: 10, y: 10}
+      lookPredictionEasing: 0.99
+      allowTilt: 1
+      ownerTransform: {fileID: 0}
+    onStartTarget: {fileID: 0}
+    onStartMessage:
+  - name: Looks like
+    appearTime: 0.5
+    timeout: 3
+    text: voltYouGotGears01
+    cordyActions:
+      animName:
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+      facialExpression: ':|'
+    voltActions:
+      animName: talkToCordy
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+    transition:
+      rePopDialog: 0
+      doIris: 0
+      irisOutDuration: 0.4
+      irisWaitOnBlackScreenTime: 0.2
+      irisInDuration: 0.4
+    useCustomCameraAttribs: 1
+    customCameraAttribs:
+      lookAt: {x: 0.4, y: 0.75, z: 0}
+      position: {x: 0, y: 0, z: 4.5}
+      blendDuration: 2
+      target: {fileID: 0}
+      overrideLocation: {fileID: 0}
+      lockX: 0
+      lockY: 0
+      limitX:
+        limit: 0
+        min: 0
+        max: 0
+      limitY:
+        limit: 0
+        min: 0
+        max: 0
+      limitZ:
+        limit: 0
+        min: 0
+        max: 0
+      limitIsRelative: 0
+      positionEasing: {x: 1, y: 0.975, z: 1}
+      rotationEasing: 0.99
+      targetSpeedEasing: 0.9
+      predictionRate: 0.09
+      lookPredictionRate: {x: 0, y: 0}
+      lookPredictionMin: {x: -10, y: -10}
+      lookPredictionMax: {x: 10, y: 10}
+      lookPredictionEasing: 0.99
+      allowTilt: 1
+      ownerTransform: {fileID: 0}
+    onStartTarget: {fileID: 0}
+    onStartMessage:
+  - name: 'GO TO THE '
+    appearTime: 0.5
+    timeout: 3
+    text: voltYouGotGears02
+    cordyActions:
+      animName:
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+      facialExpression: ':)'
+    voltActions:
+      animName: excitingIdle
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+    transition:
+      rePopDialog: 0
+      doIris: 0
+      irisOutDuration: 0.4
+      irisWaitOnBlackScreenTime: 0.2
+      irisInDuration: 0.4
+    useCustomCameraAttribs: 1
+    customCameraAttribs:
+      lookAt: {x: 0.4, y: 0.75, z: 0}
+      position: {x: 0, y: 0, z: 4.5}
+      blendDuration: 2
+      target: {fileID: 0}
+      overrideLocation: {fileID: 0}
+      lockX: 0
+      lockY: 0
+      limitX:
+        limit: 0
+        min: 0
+        max: 0
+      limitY:
+        limit: 0
+        min: 0
+        max: 0
+      limitZ:
+        limit: 0
+        min: 0
+        max: 0
+      limitIsRelative: 0
+      positionEasing: {x: 1, y: 0.975, z: 1}
+      rotationEasing: 0.99
+      targetSpeedEasing: 0.9
+      predictionRate: 0.09
+      lookPredictionRate: {x: 0, y: 0}
+      lookPredictionMin: {x: -10, y: -10}
+      lookPredictionMax: {x: 10, y: 10}
+      lookPredictionEasing: 0.99
+      allowTilt: 1
+      ownerTransform: {fileID: 0}
+    onStartTarget: {fileID: 0}
+    onStartMessage:
+  - name: I think you
+    appearTime: 0.5
+    timeout: 3
+    text: voltYouGotGears03
+    cordyActions:
+      animName:
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+      facialExpression: ':)'
+    voltActions:
+      animName: excitingIdle
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+    transition:
+      rePopDialog: 0
+      doIris: 0
+      irisOutDuration: 0.4
+      irisWaitOnBlackScreenTime: 0.2
+      irisInDuration: 0.4
+    useCustomCameraAttribs: 1
+    customCameraAttribs:
+      lookAt: {x: 0.4, y: 0.75, z: 0}
+      position: {x: 0, y: 0, z: 4.5}
+      blendDuration: 2
+      target: {fileID: 0}
+      overrideLocation: {fileID: 0}
+      lockX: 0
+      lockY: 0
+      limitX:
+        limit: 0
+        min: 0
+        max: 0
+      limitY:
+        limit: 0
+        min: 0
+        max: 0
+      limitZ:
+        limit: 0
+        min: 0
+        max: 0
+      limitIsRelative: 0
+      positionEasing: {x: 1, y: 0.975, z: 1}
+      rotationEasing: 0.99
+      targetSpeedEasing: 0.9
+      predictionRate: 0.09
+      lookPredictionRate: {x: 0, y: 0}
+      lookPredictionMin: {x: -10, y: -10}
+      lookPredictionMax: {x: 10, y: 10}
+      lookPredictionEasing: 0.99
+      allowTilt: 1
+      ownerTransform: {fileID: 0}
+    onStartTarget: {fileID: 0}
+    onStartMessage:
+  - name: Go buy it
+    appearTime: 0.5
+    timeout: 3
+    text: voltYouGotGears04
+    cordyActions:
+      animName:
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+      facialExpression: ':)'
+    voltActions:
+      animName: excitingIdle
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+    transition:
+      rePopDialog: 0
+      doIris: 0
+      irisOutDuration: 0.4
+      irisWaitOnBlackScreenTime: 0.2
+      irisInDuration: 0.4
+    useCustomCameraAttribs: 1
+    customCameraAttribs:
+      lookAt: {x: 0.4, y: 0.75, z: 0}
+      position: {x: 0, y: 0, z: 4.5}
+      blendDuration: 2
+      target: {fileID: 0}
+      overrideLocation: {fileID: 0}
+      lockX: 0
+      lockY: 0
+      limitX:
+        limit: 0
+        min: 0
+        max: 0
+      limitY:
+        limit: 0
+        min: 0
+        max: 0
+      limitZ:
+        limit: 0
+        min: 0
+        max: 0
+      limitIsRelative: 0
+      positionEasing: {x: 1, y: 0.975, z: 1}
+      rotationEasing: 0.99
+      targetSpeedEasing: 0.9
+      predictionRate: 0.09
+      lookPredictionRate: {x: 0, y: 0}
+      lookPredictionMin: {x: -10, y: -10}
+      lookPredictionMax: {x: 10, y: 10}
+      lookPredictionEasing: 0.99
+      allowTilt: 1
+      ownerTransform: {fileID: 0}
+    onStartTarget: {fileID: 0}
+    onStartMessage:
+  - name: END
+    appearTime: 0
+    timeout: 0
+    text:
+    cordyActions:
+      animName: dance3
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+      facialExpression:
+    voltActions:
+      animName: flyFromCordy
+      turnToFace: {fileID: 0}
+      teleport: 0
+      teleportXPos: 0
+    transition:
+      rePopDialog: 0
+      doIris: 0
+      irisOutDuration: 0.4
+      irisWaitOnBlackScreenTime: 0.2
+      irisInDuration: 0.4
+    useCustomCameraAttribs: 1
+    customCameraAttribs:
+      lookAt: {x: 0, y: 1, z: 0}
+      position: {x: 0, y: 1, z: 8}
+      blendDuration: 2
+      target: {fileID: 0}
+      overrideLocation: {fileID: 0}
+      lockX: 1
+      lockY: 1
+      limitX:
+        limit: 0
+        min: 0
+        max: 0
+      limitY:
+        limit: 0
+        min: 0
+        max: 0
+      limitZ:
+        limit: 0
+        min: 0
+        max: 0
+      limitIsRelative: 0
+      positionEasing: {x: 1, y: 0.975, z: 1}
+      rotationEasing: 0.99
+      targetSpeedEasing: 0.9
+      predictionRate: 0.09
+      lookPredictionRate: {x: 0, y: 0}
+      lookPredictionMin: {x: -10, y: -10}
+      lookPredictionMax: {x: 10, y: 10}
+      lookPredictionEasing: 0.99
+      allowTilt: 1
+      ownerTransform: {fileID: 0}
+    onStartTarget: {fileID: 0}
+    onStartMessage:
+  irisPrefab: {fileID: 11409266, guid: ac6dc2cc3e973a6498fb41751d039b12, type: 2}
+  textFields: []
+--- !u!4 &454010
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 179954}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -1.4}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 405782}
+  m_RootOrder: 0
+--- !u!4 &419550
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 109266}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -1.4}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 405782}
+  m_RootOrder: 1
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

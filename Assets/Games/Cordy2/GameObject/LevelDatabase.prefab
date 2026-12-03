@@ -1,0 +1,713 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: LevelDatabase
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c04ea072448c320702a75216c96502cb, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  data:
+  - levelName: BlackScreen
+    nextLevel: PreOpening
+    prerequisite:
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 0
+    isFree: 1
+    levelFileName:
+  - levelName: PreOpening
+    nextLevel: Opening
+    prerequisite:
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 0
+    isFree: 1
+    levelFileName:
+  - levelName: Opening
+    nextLevel: level1-1
+    prerequisite:
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 0
+    isFree: 1
+    levelFileName:
+  - levelName: level1-1
+    nextLevel: level1-2
+    prerequisite:
+    goalSeconds: 180
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-2
+    nextLevel: level1-3
+    prerequisite: level1-1
+    goalSeconds: 90
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-3
+    nextLevel: level1-4
+    prerequisite: level1-2
+    goalSeconds: 100
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-4
+    nextLevel: level1-5
+    prerequisite: level1-3
+    goalSeconds: 60
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-5
+    nextLevel: level1-6
+    prerequisite: level1-4
+    goalSeconds: 120
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-6
+    nextLevel: level1-7
+    prerequisite: level1-5
+    goalSeconds: 90
+    starsRequired: 7
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-7
+    nextLevel: level1-8
+    prerequisite: level1-6
+    goalSeconds: 60
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-8
+    nextLevel: level1-9
+    prerequisite: level1-7
+    goalSeconds: 75
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-9
+    nextLevel: level1-10
+    prerequisite: level1-8
+    goalSeconds: 90
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/carnival/*
+  - levelName: level1-10
+    nextLevel: level2-1
+    prerequisite: level1-9
+    goalSeconds: 150
+    starsRequired: 15
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/carnival/*
+  - levelName: level2-1
+    nextLevel: level2-2
+    prerequisite: level1-10
+    goalSeconds: 90
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-2
+    nextLevel: level2-3
+    prerequisite: level2-1
+    goalSeconds: 75
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-3
+    nextLevel: level2-4
+    prerequisite: level2-2
+    goalSeconds: 60
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-4
+    nextLevel: level2-5
+    prerequisite: level2-3
+    goalSeconds: 105
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-5
+    nextLevel: level2-6
+    prerequisite: level2-4
+    goalSeconds: 75
+    starsRequired: 22
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-6
+    nextLevel: level2-7
+    prerequisite: level2-5
+    goalSeconds: 75
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-7
+    nextLevel: level2-8
+    prerequisite: level2-6
+    goalSeconds: 50
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-8
+    nextLevel: level2-9
+    prerequisite: level2-7
+    goalSeconds: 135
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-9
+    nextLevel: level2-10
+    prerequisite: level2-8
+    goalSeconds: 80
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level2-10
+    nextLevel: level3-1
+    prerequisite: level2-9
+    goalSeconds: 165
+    starsRequired: 31
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: level3-1
+    nextLevel: level3-2
+    prerequisite: level2-10
+    goalSeconds: 120
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-2
+    nextLevel: level3-3
+    prerequisite: level3-1
+    goalSeconds: 90
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-3
+    nextLevel: level3-4
+    prerequisite: level3-2
+    goalSeconds: 120
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-4
+    nextLevel: level3-5
+    prerequisite: level3-3
+    goalSeconds: 90
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-5
+    nextLevel: level3-6
+    prerequisite: level3-4
+    goalSeconds: 165
+    starsRequired: 38
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-6
+    nextLevel: level3-7
+    prerequisite: level3-5
+    goalSeconds: 195
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-7
+    nextLevel: level3-8
+    prerequisite: level3-6
+    goalSeconds: 100
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-8
+    nextLevel: level3-9
+    prerequisite: level3-7
+    goalSeconds: 120
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-9
+    nextLevel: level3-10
+    prerequisite: level3-8
+    goalSeconds: 105
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: level3-10
+    nextLevel: bonus1-1
+    prerequisite: level3-9
+    goalSeconds: 270
+    starsRequired: 47
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: bonus1-1
+    nextLevel: bonus1-2
+    prerequisite: level1-2
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 250
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: bonus1-2
+    nextLevel: challenge1-3
+    prerequisite: level1-4
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 250
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: challenge1-3
+    nextLevel: bonus1-4
+    prerequisite: bonus1-2
+    goalSeconds: 0
+    starsRequired: 6
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: bonus1-4
+    nextLevel: bonus1-5
+    prerequisite: level1-5
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 500
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 1
+    levelFileName: Build/levels/carnival/*
+  - levelName: bonus1-5
+    nextLevel:
+    prerequisite: level1-7
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 500
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/carnival/*
+  - levelName: bonus1-6
+    nextLevel:
+    prerequisite: level1-9
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 500
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/carnival/*
+  - levelName: challenge1-1
+    nextLevel:
+    prerequisite: bonus1-5
+    goalSeconds: 0
+    starsRequired: 12
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/carnival/*
+  - levelName: challenge1-2
+    nextLevel:
+    prerequisite: level1-8
+    goalSeconds: 0
+    starsRequired: 14
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/carnival/*
+  - levelName: challenge2-1
+    nextLevel:
+    prerequisite: level2-2
+    goalSeconds: 0
+    starsRequired: 20
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: challenge2-2
+    nextLevel:
+    prerequisite: level2-9
+    goalSeconds: 0
+    starsRequired: 30
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: bonus2-2
+    nextLevel:
+    prerequisite: challenge2-1
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 750
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: bonus2-3
+    nextLevel:
+    prerequisite: level2-4
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 750
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: bonus2-4
+    nextLevel:
+    prerequisite: level2-5
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 750
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: bonus2-5
+    nextLevel:
+    prerequisite: level2-7
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 750
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: bonus2-6
+    nextLevel:
+    prerequisite: level2-9
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 750
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/kungfu/*
+  - levelName: bonus3-1
+    nextLevel:
+    prerequisite: level3-1
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 1000
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: bonus3-2
+    nextLevel:
+    prerequisite: level3-3
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 1000
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: bonus3-3
+    nextLevel:
+    prerequisite: level3-5
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 1000
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: bonus3-4
+    nextLevel:
+    prerequisite: level3-6
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 1000
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: bonus3-5
+    nextLevel:
+    prerequisite: level3-9
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 1500
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: bonus3-6
+    nextLevel:
+    prerequisite: bonus3-5
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 1500
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: challenge3-1
+    nextLevel:
+    prerequisite: level3-2
+    goalSeconds: 0
+    starsRequired: 64
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: challenge3-2
+    nextLevel:
+    prerequisite: level3-7
+    goalSeconds: 0
+    starsRequired: 99
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 1
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: levelEnding
+    nextLevel:
+    prerequisite:
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 0
+    isFree: 0
+    levelFileName: Build/levels/steampunk/*
+  - levelName: DemoVideo1
+    nextLevel:
+    prerequisite:
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 0
+    isFree: 1
+    levelFileName: Build/levels/demo/*
+  - levelName: DemoVideo2
+    nextLevel:
+    prerequisite:
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 0
+    isFree: 1
+    levelFileName: Build/levels/demo/*
+  - levelName: DemoVideo3
+    nextLevel:
+    prerequisite:
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 0
+    isFree: 1
+    levelFileName: Build/levels/demo/*
+  - levelName: PreVideo
+    nextLevel:
+    prerequisite:
+    goalSeconds: 0
+    starsRequired: 0
+    gearCost: 0
+    includeInBuild: 1
+    isRegularLevel: 0
+    isFree: 1
+    levelFileName:
+  debugBuildOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags:
+    - DEVELOPMENT_BUILD
+  releaseBuildOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags: []
+  finalBuildOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags:
+    - FINAL_BUILD
+  androidMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags: []
+    manifest: AndroidMarketManifest.xml
+  verizonMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags: []
+    manifest: VerizonMarketManifest.xml
+  liteOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags: []
+  HDOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags: []
+  phoneOnlyOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags: []
+  unlimitedOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags: []
+  globalOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags: []
+  buildVersion: 11050
+  buildVersionCode: 0
+  buildVersionString:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

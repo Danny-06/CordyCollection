@@ -1,0 +1,1089 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47a8bc9f0abbf222eea1a16f36e26d0d, type: 3}
+  m_Name: global_common_s
+  m_EditorClassIdentifier:
+  Tracks:
+  - spawnablePrefabRef:
+      key: platform_x4_springs
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.02
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.0625
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.082812496
+      y: 0.11750001
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.07031251
+      y: 0.13875
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.082812496
+      y: 0.155
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key: collectibleGear
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.00047947466
+      y: 0.07072434
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.009854475
+      y: 0.07697434
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.019229475
+      y: 0.08322434
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.022354472
+      y: 0.09072433
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.032812502
+      y: 0.09444633
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 224.99983
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.016239703
+      y: 0.09719219
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 269.99976
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.049385376
+      y: 0.097192235
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: -0.0003437747
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.0203125
+      y: 0.098428845
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.009374977
+      y: 0.103821315
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 314.99973
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.056250025
+      y: 0.10382136
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 314.99973
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.0140625015
+      y: 0.10530384
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -1.8626452E-10
+      y: 0.10967884
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.016239628
+      y: 0.11045044
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: -0.0003437747
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.0493853
+      y: 0.110450484
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 269.99976
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.032812502
+      y: 0.11319634
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 224.99983
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.018025868
+      y: 0.117218606
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 59.99997
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.005625005
+      y: 0.12217885
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.0036044703
+      y: 0.12822434
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.0125
+      y: 0.13405387
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.0140625
+      y: 0.14155385
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.009375
+      y: 0.14842884
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.003125
+      y: 0.15405384
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.014687506
+      y: 0.15967885
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 89.99992
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.16382134
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 224.99983
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.016572798
+      y: 0.16656719
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 269.9998
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.016572881
+      y: 0.16656724
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: -0.0003557875
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.023437517
+      y: 0.17319633
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 314.99973
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.023437517
+      y: 0.17319636
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 314.99973
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: -0.016572881
+      y: 0.17982544
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: -0.0003557875
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.016572798
+      y: 0.1798255
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 269.9998
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.18257134
+      z: 0
+      xRot: -0
+      yRot: 180
+      zRot: 224.99983
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key: bumper_lvl01_boost
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.01
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05625
+      yRange: 0
+      xCount: 2
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0.032677226
+      y: 0.103750005
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 15.000002
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key: rotatingSegment_bumper_strip_x4
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.57
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0.2
+      xCount: 2
+      yCount: 4
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key: rotatingSegment_bumper_strip_x4
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.57
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0.13
+      xCount: 1
+      yCount: 3
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key: bumper_lvl01
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.17375
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key: bumper_lvl02
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.29999998
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 3
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.81
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 3
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key:
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.205
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key: hingePlatform_spring_x3
+        - key: hingePlatform_spring_x2
+        m_lsxRandomSubTrackerDataRef:
+        - key:
+        - key:
+        m_lsfChanceToSpawnAsRandom:
+        - 50
+        - 50
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.235
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key: hingePlatform_spring_x3
+        - key: hingePlatform_spring_x2
+        m_lsxRandomSubTrackerDataRef:
+        - key:
+        - key:
+        m_lsfChanceToSpawnAsRandom:
+        - 50
+        - 50
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.26500002
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key: hingePlatform_spring_x3
+        - key: hingePlatform_spring_x2
+        m_lsxRandomSubTrackerDataRef:
+        - key:
+        - key:
+        m_lsfChanceToSpawnAsRandom:
+        - 50
+        - 50
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.88
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key: hingePlatform_spring_x3
+        - key: hingePlatform_spring_x2
+        m_lsxRandomSubTrackerDataRef:
+        - key:
+        - key:
+        m_lsfChanceToSpawnAsRandom:
+        - 50
+        - 50
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.90999997
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key: hingePlatform_spring_x3
+        - key: hingePlatform_spring_x2
+        m_lsxRandomSubTrackerDataRef:
+        - key:
+        - key:
+        m_lsfChanceToSpawnAsRandom:
+        - 50
+        - 50
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.94
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key: hingePlatform_spring_x3
+        - key: hingePlatform_spring_x2
+        m_lsxRandomSubTrackerDataRef:
+        - key:
+        - key:
+        m_lsfChanceToSpawnAsRandom:
+        - 50
+        - 50
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.96999997
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key: hingePlatform_spring_x3
+        - key: hingePlatform_spring_x2
+        m_lsxRandomSubTrackerDataRef:
+        - key:
+        - key:
+        m_lsfChanceToSpawnAsRandom:
+        - 50
+        - 50
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.99
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.05
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key: hingePlatform_spring_x3
+        - key: hingePlatform_spring_x2
+        m_lsxRandomSubTrackerDataRef:
+        - key:
+        - key:
+        m_lsfChanceToSpawnAsRandom:
+        - 50
+        - 50
+    disabled: 0
+  - spawnablePrefabRef:
+      key:
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key: global_volt
+      x: 0
+      y: 0.925
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0.1
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  xScale: 40
+  yScale: 100
+  version: 0

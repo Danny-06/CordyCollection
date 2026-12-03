@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: s_prop_steampunkBoxYellow
+  m_Shader: {fileID: 4800000, guid: 41cb9c3e3097b146466e0fa4a33f969b, type: 3}
+  m_ShaderKeywords: []
+  m_CustomRenderQueue: -1
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: b8bdaebe5d91aa16f0b6ca8ec0bbd00f, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+    m_Floats:
+      data:
+        first:
+          name: _Rim
+        second: 5
+      data:
+        first:
+          name: _Fill
+        second: 3
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: 0.6716418, g: 0.6278284, b: 0.5463355, a: 1}

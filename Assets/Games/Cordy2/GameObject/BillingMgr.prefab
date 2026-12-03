@@ -1,0 +1,489 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  - 114: {fileID: 11405782}
+  m_Layer: 0
+  m_Name: BillingMgr
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 29.920898, y: 2334.6558, z: 38.720703}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 695829ffbe1daf297c83939103a1551a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  DBGBillingSupported: 1
+  DBGResponseDelayInSec: 1
+  DBGPurchaseStateChangeDelayInSec: 1
+  DBGResponseCode: 2
+  DBGPurchaseState: 8
+  DBGProductID: com.silvertree.cordy2.fullgame
+--- !u!114 &11405782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257cd01e13abbeb436055da291d8c147, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  bookName: Cordy2Text
+  sheetName: Items
+  DB:
+  - ID: defaultcordyslot
+    Price: -1
+    TitleEnglish: BASIC CORDY
+    DescriptionEnglish: NO FRILLS!
+    TitleJapanese: 標準CORDY
+    DescriptionJapanese: 無装備の状態です！
+    TitleKorean: CORDY 기본
+    DescriptionKorean: 꼭 필요한 것들이 들어 있습니다!
+    TitleChinese: 基础 CORDY
+    DescriptionChinese: 沒有多余的装饰！
+    TitleFrench: CORDY CLASSIQUE
+    DescriptionFrench: LA SIMPLICITÉ, UN MUST !
+    TitleGerman: BASIS-CORDY
+    DescriptionGerman: GANZ OHNE EXTRAS!
+    TitleItalian: CORDY BASE
+    DescriptionItalian: NIENTE FRONZOLI!
+    TitleSpanish: CORDY BÁSICO
+    DescriptionSpanish: ¡SIN LUJOS!
+  - ID: animalpack
+    Price: 299
+    TitleEnglish: ANIMAL PACK
+    DescriptionEnglish: 'LIONS, DOGS, AND FROGS, OH MY... '
+    TitleJapanese: 動物パック
+    DescriptionJapanese: ライオンに犬にカエルに・・・。とにかく盛りだくさん！
+    TitleKorean: 동물 팩
+    DescriptionKorean: 사자, 개, 개구리까지...
+    TitleChinese: 动物套装
+    DescriptionChinese: 狮子、狗和青蛙，噢，老天...
+    TitleFrench: PACK ANIMAUX
+    DescriptionFrench: LIONS, CHIENS, GRENOUILLES, MAIS…
+    TitleGerman: TIERPAKET
+    DescriptionGerman: LÖWEN, HUNDE, UND JETZT AUCH NOCH FRÖSCHE ...
+    TitleItalian: SET ANIMALI
+    DescriptionItalian: LEONI, CANI E RANE, OH CIELO...
+    TitleSpanish: PACK DE ANIMALES
+    DescriptionSpanish: LEONES, PERROS Y RANAS, MADRE MÍA...
+  - ID: waterpack
+    Price: 299
+    TitleEnglish: AQUA PACK
+    DescriptionEnglish: CORDY WILL NEVER DROWN WITH THESE!
+    TitleJapanese: 水中パック
+    DescriptionJapanese: これがあればCORDYが溺れることはないぞ！
+    TitleKorean: 수중 팩
+    DescriptionKorean: CORDY가 물에 빠질 염려가 없습니다!
+    TitleChinese: 水上套装
+    DescriptionChinese: CORDY 穿上这些服装绝不会淹死！
+    TitleFrench: PACK AQUATIQUE
+    DescriptionFrench: CORDY NE SE NOIERA JAMAIS AVEC ÇA !
+    TitleGerman: WASSERPAKET
+    DescriptionGerman: DAMIT WIRD CORDY NIEMALS UNTERGEHEN!
+    TitleItalian: SET ACQUA
+    DescriptionItalian: CORDY NON RISCHIA DI ANNEGARE CON QUESTI!
+    TitleSpanish: PACK ACUÁTICO
+    DescriptionSpanish: ¡CORDY NUNCA SE AHOGARÁ CON ELLOS!
+  - ID: xmaspack
+    Price: 0
+    TitleEnglish: HOLIDAY PACK
+    DescriptionEnglish: SHOW SOME HOLIDAY CHEER!
+    TitleJapanese: クリスマスパック
+    DescriptionJapanese: メリークリスマス!
+    TitleKorean:
+    DescriptionKorean:
+    TitleChinese:
+    DescriptionChinese:
+    TitleFrench:
+    DescriptionFrench:
+    TitleGerman:
+    DescriptionGerman:
+    TitleItalian:
+    DescriptionItalian:
+    TitleSpanish:
+    DescriptionSpanish:
+  - ID: fighterpack
+    Price: 499
+    TitleEnglish: ATTACK PACK
+    DescriptionEnglish: BE READY FOR ANY ADVENTURE!
+    TitleJapanese: 攻撃パック
+    DescriptionJapanese: どんな冒険にも出かけられるよ！
+    TitleKorean: 공격 팩
+    DescriptionKorean: 어떤 모험이든 준비 완료!
+    TitleChinese: 攻击套装
+    DescriptionChinese: 准备开始任何冒险！
+    TitleFrench: PACK D'ATTAQUE
+    DescriptionFrench: POUR FAIRE FACE DANS TOUTES LES AVENTURES !
+    TitleGerman: ANGRIFFSPAKET
+    DescriptionGerman: SEI BEREIT FÜR JEDES ABENTEUER!
+    TitleItalian: SET ATTACCO
+    DescriptionItalian: PRONTO PER QUALSIASI AVVENTURA!
+    TitleSpanish: PACK DE ATAQUE
+    DescriptionSpanish: ¡PREPÁRATE PARA CUALQUIER TIPO DE AVENTURA!
+  - ID: footballpack
+    Price: 199
+    TitleEnglish: CONCUSSION PACK
+    DescriptionEnglish: RUN HEADLONG AT EVERY CHALLENGE
+    TitleJapanese: 脳震盪パック
+    DescriptionJapanese: どんなチャレンジにも頭から体当たり！
+    TitleKorean: 충격 팩
+    DescriptionKorean: 모든 도전에서 앞서 가세요.
+    TitleChinese: 震荡套装
+    DescriptionChinese: 勇往直前，迎接每个挑战
+    TitleFrench: PACK COMMOTION
+    DescriptionFrench: FONCEZ LA TÊTE LA PREMIÈRE !
+    TitleGerman: KOPFNUSSPAKET
+    DescriptionGerman: MIT DEM KOPF VORAUS IN JEDEN KAMPF!
+    TitleItalian: SET TRAUMA
+    DescriptionItalian: GETTATI A CAPOFITTO IN OGNI SFIDA
+    TitleSpanish: PACK DE CONTUSIÓN
+    DescriptionSpanish: ¡LÁNZATE DERECHO A CUALQUIER DESAFIÓ!
+  - ID: wisepack
+    Price: 499
+    TitleEnglish: WISE PACK
+    DescriptionEnglish: FLY AS HIGH AS USUAL!
+    TitleJapanese: 賢者パック
+    DescriptionJapanese: さらに高く飛べるよ！
+    TitleKorean: 지혜 팩
+    DescriptionKorean: 평소처럼 높이 날아 보세요!
+    TitleChinese: 智慧套装
+    DescriptionChinese: 像平常一样高飞！
+    TitleFrench: PACK DE SAGESSE
+    DescriptionFrench: VOLEZ AUSSI HAUT QUE D'HABITUDE !
+    TitleGerman: WISSENSPAKET
+    DescriptionGerman: FLIEG SO HOCH WIE IMMER!
+    TitleItalian: SET SAGGEZZA
+    DescriptionItalian: VOLTA ALTO COME AL SOLITO!
+    TitleSpanish: PACK DE SABIO
+    DescriptionSpanish: ¡VUELA TAN ALTO COMO SIEMPRE!
+  - ID: cappack
+    Price: 199
+    TitleEnglish: VARIETY HAT PACK
+    DescriptionEnglish: EVERYTHING YOU DIDN'T KNOW YOU WANTED!
+    TitleJapanese: イロイロ帽子パック
+    DescriptionJapanese: 今まで知らなかった自分の好みが発見できそう！
+    TitleKorean: 다양한 모자 팩
+    DescriptionKorean: 갖고 싶던 모든 모자가 다 들어 있습니다!
+    TitleChinese: 多变帽套装
+    DescriptionChinese: 意外惊喜，以备不时之需！
+    TitleFrench: PACK MIXTE
+    DescriptionFrench: TOUT CE QUE VOUS VOULIEZ SANS LE SAVOIR !
+    TitleGerman: GEMISCHTES HUTPAKET
+    DescriptionGerman: ALLES, WAS DU IMMER HABEN WOLLTEST!
+    TitleItalian: SET CAPPELLI VARI
+    DescriptionItalian: TUTTO QUELLO CHE NON SAPEVI DI VOLERE!
+    TitleSpanish: PACK DE SOMBREROS VARIADOS
+    DescriptionSpanish: ¡TODO LO QUE NO SABÍAS QUE QUERÍAS!
+  - ID: pointypack
+    Price: 199
+    TitleEnglish: POINTY HAT PACK
+    DescriptionEnglish: GIVE YOUR ENEMIES A REASON TO HESITATE!
+    TitleJapanese: とんがり帽パック
+    DescriptionJapanese: これで敵が躊躇するはず！
+    TitleKorean: 뾰족한 모자 팩
+    DescriptionKorean: 적들이 주춤거릴 만큼 뾰족합니다!
+    TitleChinese: 尖帽套装
+    DescriptionChinese: 给你的敌人一个犹豫的理由！
+    TitleFrench: PACK CHAPEAU POINTU
+    DescriptionFrench: DONNEZ À VOS ENNEMIS UNE RAISON D'HÉSITER !
+    TitleGerman: GEPUNKTETES HUTPAKET
+    DescriptionGerman: DEINE FEINDE WERDEN IN ANGST ERSTARREN!
+    TitleItalian: SET CAPPELLI A PUNTA
+    DescriptionItalian: DAI AI TUOI NEMICI UNA RAGIONE PER ESITARE!
+    TitleSpanish: PACK DE SOMBREROS PUNTIAGUDOS
+    DescriptionSpanish: ¡HAZ QUE TUS ENEMIGOS SE LO PIENSEN!
+  - ID: gurupack
+    Price: 299
+    TitleEnglish: GURU PACK
+    DescriptionEnglish: YOU'LL FIT RIGHT IN ATOP THE MOUNTAIN!
+    TitleJapanese: 仙人パック
+    DescriptionJapanese: 山の頂上に居ても全然おかしくない！
+    TitleKorean: 수도승 팩
+    DescriptionKorean: 산꼭대기에서 도를 닦기에 좋은 팩입니다!
+    TitleChinese: 大师套装
+    DescriptionChinese: 你穿着这些在山顶最合适！
+    TitleFrench: PACK GOUROU
+    DescriptionFrench: JE VOUS VOIS BIEN AU SOMMET D'UNE MONTAGNE !
+    TitleGerman: GURUPAKET
+    DescriptionGerman: MODISCH SCHICK AM GIPFEL DES BERGES!
+    TitleItalian: SET GURU
+    DescriptionItalian: PERFETTO PER LA CIMA DELLA MONTAGNA!
+    TitleSpanish: PACK DE GURÚ
+    DescriptionSpanish: ¡LA CIMA DE LA MONTAÑA ES TU HÁBITAT NATURAL!
+  - ID: blackandwhitecolors
+    Price: 199
+    TitleEnglish: YIN/YANG PACK
+    DescriptionEnglish: ENJOY ANTIPODAL ATTIRE!
+    TitleJapanese: 陰陽パック
+    DescriptionJapanese: 対極的な服装が楽しめます！
+    TitleKorean: 음양 팩
+    DescriptionKorean: 음양의 조화를 느껴보세요!
+    TitleChinese: 阴阳套装
+    DescriptionChinese: 享受正反相对的服装！
+    TitleFrench: PACK YIN ET YANG
+    DescriptionFrench: LES OPPOSÉS S'ATTIRENT !
+    TitleGerman: YING-UND-YANGPAKET
+    DescriptionGerman: GENIESSE DIESE ANTIPODISCHE MODE!
+    TitleItalian: SET YIN/YANG
+    DescriptionItalian: SFOGGIA UNA TENUTA CONTRASTANTE!
+    TitleSpanish: PACK DE YIN/YANG
+    DescriptionSpanish: ¡DISFRUTA DE LAS VESTIMENTAS DE LAS ANTÍPODAS!
+  - ID: partycolors
+    Price: 99
+    TitleEnglish: PARTY PACK
+    DescriptionEnglish: BE THE LIFE OF THE PARTY!
+    TitleJapanese: パーティーパック
+    DescriptionJapanese: パーティーの中心的存在になろう！
+    TitleKorean: 파티 팩
+    DescriptionKorean: 파티의 주인공이 되세요!
+    TitleChinese: 派对套装
+    DescriptionChinese: 享受派对生活！
+    TitleFrench: PACK FIESTA
+    DescriptionFrench: POUR METTRE UNE AMBIANCE DU TONNERRE !
+    TitleGerman: PARTYPAKET
+    DescriptionGerman: DEIN LEBEN IST EINE PARTY!
+    TitleItalian: SET FESTA
+    DescriptionItalian: DIVENTA IL MOTORE DELLA FESTA!
+    TitleSpanish: PACK DE FIESTA
+    DescriptionSpanish: ¡CONVIÉRTETE EN EL ALMA DE LA FIESTA!
+  - ID: uniquecolors
+    Price: 99
+    TitleEnglish: UNIQUE PACK
+    DescriptionEnglish: SHOW OFF YOUR UNIQUE PERSONALITY!
+    TitleJapanese: ユニークパック
+    DescriptionJapanese: 自分の個性を見せびらかそう！
+    TitleKorean: 개성 팩
+    DescriptionKorean: 자신만의 개성을 마음껏 펼치세요!
+    TitleChinese: 独特套装
+    DescriptionChinese: 展现你独特的个性！
+    TitleFrench: PACK UNIQUE
+    DescriptionFrench: MONTREZ VOTRE PERSONNALITÉ HORS DU COMMUN !
+    TitleGerman: EINZIGARTIGKEITSPAKET
+    DescriptionGerman: ZEIG DEINE INDIVIDUALITÄT!
+    TitleItalian: SET UNICO
+    DescriptionItalian: DIMOSTRA LA TUA PERSONALITÀ UNICA!
+    TitleSpanish: PACK EXCLUSIVO
+    DescriptionSpanish: ¡DEMUESTRA TU GRAN PERSONALIDAD!
+  - ID: coolcolors
+    Price: 199
+    TitleEnglish: COOL PACK
+    DescriptionEnglish: CHILL OUT!
+    TitleJapanese: クールパック
+    DescriptionJapanese: 気楽に行こうぜ！
+    TitleKorean: 쿨 팩
+    DescriptionKorean: 너무 쿨합니다!
+    TitleChinese: 酷尚套装
+    DescriptionChinese: 放轻松！
+    TitleFrench: PACK COOL
+    DescriptionFrench: RELAX !
+    TitleGerman: COOLNESSPAKET
+    DescriptionGerman: ENTSPANN DICH!
+    TitleItalian: SET RINFRESCANTE
+    DescriptionItalian: RILASSATI!
+    TitleSpanish: PACK GUAY
+    DescriptionSpanish: ¡RELÁJATE!
+  - ID: primecolors
+    Price: 99
+    TitleEnglish: PRIME PACK
+    DescriptionEnglish: GET READY FOR PRIME TIME!
+    TitleJapanese: ゴールデンパック
+    DescriptionJapanese: ゴールデンタイムが始まるよ！
+    TitleKorean: 프라임 팩
+    DescriptionKorean: 최고의 순간을 준비하세요!
+    TitleChinese: 主套装
+    DescriptionChinese: 准备享受黄金时间！
+    TitleFrench: PACK PRIMAIRE
+    DescriptionFrench: DIGNE D'UNE STAR !
+    TitleGerman: BESTES PAKET
+    DescriptionGerman: MACH DICH FÜR DIE BESTE ZEIT FERTIG!
+    TitleItalian: SET DI ECCELLENZA
+    DescriptionItalian: PREPARATI PER IL TUO NUMEROSO PUBBLICO!
+    TitleSpanish: PACK DESTACADO
+    DescriptionSpanish: ¡PREPÁRATE PARA EL HORARIO DE MÁXIMA AUDIENCIA!
+  - ID: greencolors
+    Price: 199
+    TitleEnglish: GREEN PACK
+    DescriptionEnglish: GO GREEN
+    TitleJapanese: 環境保護パック
+    DescriptionJapanese: 環境を保護しよう！
+    TitleKorean: 초록 팩
+    DescriptionKorean: 친환경적입니다.
+    TitleChinese: 绿色套装
+    DescriptionChinese: 绿色主义
+    TitleFrench: PACK VERT
+    DescriptionFrench: DEVENEZ VERT !
+    TitleGerman: GRÜNES PAKET
+    DescriptionGerman: GANZ IN GRÜN!
+    TitleItalian: SET VERDE
+    DescriptionItalian: VERDE SPERANZA
+    TitleSpanish: PACK VERDE
+    DescriptionSpanish: HAZTE ECOLOGISTA
+  - ID: badguycolors
+    Price: 299
+    TitleEnglish: BOOGIE SUITS
+    DescriptionEnglish: IF YOU CAN'T BEAT 'EM, JOIN 'EM!
+    TitleJapanese: ブギースーツ
+    DescriptionJapanese: 勝ち目のないときは、相手側に加わろう！
+    TitleKorean: BOOGIE 옷
+    DescriptionKorean: 물리칠 수 없다면 같은 편이 되세요!
+    TitleChinese: BOOGIE 套装
+    DescriptionChinese: 如果你无法打败他们，就加入他们吧！
+    TitleFrench: PACK BOOGIES
+    DescriptionFrench: DÉTRUISEZ-LES PUIS IMITEZ-LES !
+    TitleGerman: BOOGIEANZÜGE
+    DescriptionGerman: MAN MUSS AUCH MAL FRIEDEN SCHLIESSEN!
+    TitleItalian: COMPLETO BOOGIE
+    DescriptionItalian: SE NON PUOI VINCERLI, FATTELI AMICI!
+    TitleSpanish: TRAJES DE BOOGIE
+    DescriptionSpanish: ¡SI NO PUEDES VENCERLOS, ÚNETE A ELLOS!
+  - ID: purplecolors
+    Price: 299
+    TitleEnglish: DEEP PURPLEXION
+    DescriptionEnglish: BAFFLINGLY PURPLE!
+    TitleJapanese: 困惑の紫
+    DescriptionJapanese: もの凄い紫色！
+    TitleKorean: 딥 퍼플렉션
+    DescriptionKorean: 놀라울 정도로 보라색입니다!
+    TitleChinese: 深层迷惑套装
+    DescriptionChinese: 变幻莫测的紫色！
+    TitleFrench: À BRÛLE-POURPOINT
+    DescriptionFrench: SURPRENANT DE POURPRE !
+    TitleGerman: LILA LAUNE
+    DescriptionGerman: EINFACH NUR LILA!
+    TitleItalian: SET PROFONDO VIOLA
+    DescriptionItalian: UN VIOLA SCONCERTANTE!
+    TitleSpanish: PURPURACIÓN PROFUNDA
+    DescriptionSpanish: ¡PÚRPURA DESCONCERTANTE!
+  - ID: spectrumcolors
+    Price: 399
+    TitleEnglish: SPECTRUM PACK
+    DescriptionEnglish: EMPLOY A WIDE PALETTE!
+    TitleJapanese: スペクトルパック
+    DescriptionJapanese: 豊かな色彩を使おう！
+    TitleKorean: 스펙트럼 팩
+    DescriptionKorean: 다양한 색상을 즐기세요!
+    TitleChinese: 光谱套装
+    DescriptionChinese: 使用一个宽大的调色板！
+    TitleFrench: PACK SPECTRE
+    DescriptionFrench: AYEZ TOUTE UNE PALETTE DE CHOIX !
+    TitleGerman: REGENBOGENPAKET
+    DescriptionGerman: DIE GANZE PALETTE DER FARBEN!
+    TitleItalian: SET CALEIDOSCOPIO
+    DescriptionItalian: USA L'INTERA TAVOLOZZA DEI COLORI!
+    TitleSpanish: PACK DE ESPECTRO
+    DescriptionSpanish: ¡USA UNA VARIADA PALETA DE COLORES!
+  - ID: metalcolors
+    Price: 399
+    TitleEnglish: METAL PACK
+    DescriptionEnglish: SHINY GOODNESS!
+    TitleJapanese: 金属パック
+    DescriptionJapanese: ピカピカ！
+    TitleKorean: 메탈 팩
+    DescriptionKorean: 반짝반짝합니다!
+    TitleChinese: 金属套装
+    DescriptionChinese: 闪闪发亮！
+    TitleFrench: PACK MÉTALLIQUE
+    DescriptionFrench: ET QUE ÇA BRILLE !
+    TitleGerman: METALLPAKET
+    DescriptionGerman: GLÄNZENDE SCHÖNHEIT!
+    TitleItalian: SET METALLICO
+    DescriptionItalian: UNA VIRTÙ SCINTILLANTE
+    TitleSpanish: PACK DE METAL
+    DescriptionSpanish: ¡BONDAD BRILLANTE!
+  - ID: vegetablecolors
+    Price: 199
+    TitleEnglish: VEGETABLE PACK
+    DescriptionEnglish: FIBROUS!
+    TitleJapanese: 野菜パック
+    DescriptionJapanese: 繊維たっぷり！
+    TitleKorean: 채소 팩
+    DescriptionKorean: 섬유질이 풍부합니다!
+    TitleChinese: 蔬菜套装
+    DescriptionChinese: 纤维多营养！
+    TitleFrench: PACK LÉGUMES
+    DescriptionFrench: PLEIN DE FIBRES !
+    TitleGerman: GEMÜSEPAKET
+    DescriptionGerman: GANZ SCHÖN FASERIG!
+    TitleItalian: SET VEGETALE
+    DescriptionItalian: RICCO DI FIBRE!
+    TitleSpanish: PACK DE VERDURAS
+    DescriptionSpanish: ¡FIBROSO!
+  - ID: hotcolors
+    Price: 399
+    TitleEnglish: HOT PACK
+    DescriptionEnglish: BLIND YOUR FOES!
+    TitleJapanese: 熱パック
+    DescriptionJapanese: 敵の目をくらませよう！
+    TitleKorean: 핫 팩
+    DescriptionKorean: 불꽃으로 적의 눈을 가리세요!
+    TitleChinese: 热色套装
+    DescriptionChinese: 亮瞎敌人的眼睛！
+    TitleFrench: PACK SEXY
+    DescriptionFrench: METTEZ-EN PLEIN LA VUE À VOS ENNEMIS !
+    TitleGerman: HEISSES PAKET
+    DescriptionGerman: BLENDE DEINE FEINDE!
+    TitleItalian: SET BOLLENTE
+    DescriptionItalian: ABBAGLIA I TUOI NEMICI!
+    TitleSpanish: PACK CALIENTE
+    DescriptionSpanish: ¡CIEGA A TUS ENEMIGOS!
+  assetMap: []
+  savedData:
+    previousFullGame: 0
+    likeUsOnFacebook: 0
+    hasPurchasedAnything: 0
+    timesPurchased: 0
+    moneySpent: 0
+    equippedCostumeID:
+    equippedCostumeSubID:
+    equippedColorID:
+    equippedColorSubID:
+    purchases: []
+  savedGearData:
+    sync_gearCount:
+      synced: 0
+      current: 0
+    sync_lifetimeGearCount:
+      synced: 0
+      current: 0
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

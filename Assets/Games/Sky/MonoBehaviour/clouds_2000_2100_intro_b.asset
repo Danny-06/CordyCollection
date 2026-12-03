@@ -1,0 +1,297 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47a8bc9f0abbf222eea1a16f36e26d0d, type: 3}
+  m_Name: clouds_2000_2100_intro_b
+  m_EditorClassIdentifier:
+  Tracks:
+  - spawnablePrefabRef:
+      key: platformSlope_01
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.08
+      z: 0
+      xRot: -0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key: LevelStart_3000
+    Bars:
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.08
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key:
+    Bars:
+    - prefabRef:
+        key: bumper_startArrows_SnapToMiddle
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.11
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key: collectibleGearPattern06_trackerdata
+      x: 0
+      y: 0.29
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key:
+        - key:
+        - key:
+        m_lsxRandomSubTrackerDataRef:
+        - key: gear_inner_ring_01
+        - key: gear_inner_ring_02
+        - key: gear_inner_ring_03
+        m_lsfChanceToSpawnAsRandom:
+        - 35
+        - 35
+        - 30
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key: collectibleGearPattern06_trackerdata
+      x: 0
+      y: 0.39
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key:
+        - key:
+        - key:
+        m_lsxRandomSubTrackerDataRef:
+        - key: gear_inner_ring_04
+        - key: gear_inner_ring_05
+        - key: gear_inner_ring_06
+        m_lsfChanceToSpawnAsRandom:
+        - 35
+        - 35
+        - 30
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key: collectibleGearPattern06_trackerdata
+      x: 0
+      y: 0.49
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key:
+        - key:
+        - key:
+        m_lsxRandomSubTrackerDataRef:
+        - key: gear_inner_ring_04
+        - key: gear_inner_ring_05
+        - key: gear_inner_ring_06
+        m_lsfChanceToSpawnAsRandom:
+        - 35
+        - 35
+        - 30
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key: collectibleGearPattern06_trackerdata
+      x: 0
+      y: 0.59499997
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef:
+        - key:
+        - key:
+        - key:
+        m_lsxRandomSubTrackerDataRef:
+        - key: gear_inner_ring_04
+        - key: gear_inner_ring_05
+        - key: gear_inner_ring_06
+        m_lsfChanceToSpawnAsRandom:
+        - 35
+        - 35
+        - 30
+    - prefabRef:
+        key:
+      subTrackerDataRef:
+        key: collectibleGearPattern04_trackerdata
+      x: 0
+      y: 0.71999997
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 90
+      xRange: 0.0375
+      yRange: 0
+      xCount: 3
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key: bumper_lvl02
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.83
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.09375
+      yRange: 0
+      xCount: 6
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key: bumper_lvl02
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.87
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0.09375
+      yRange: 0
+      xCount: 6
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  - spawnablePrefabRef:
+      key:
+    Bars:
+    - prefabRef:
+        key: CameraRegionSpawnable20
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.24999994
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    - prefabRef:
+        key: CameraRegionSpawnable20_pop
+      subTrackerDataRef:
+        key:
+      x: 0
+      y: 0.78
+      z: 0
+      xRot: 0
+      yRot: 0
+      zRot: 0
+      xRange: 0
+      yRange: 0
+      xCount: 1
+      yCount: 1
+      difficultyOptions: 0
+      randomPrefab:
+        m_lsxRandomPrefabRef: []
+        m_lsxRandomSubTrackerDataRef: []
+        m_lsfChanceToSpawnAsRandom: []
+    disabled: 0
+  xScale: 40
+  yScale: 100
+  version: 0

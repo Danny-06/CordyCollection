@@ -1,0 +1,482 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: IconChart
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff7cf76d957cd3d1acbc6804da69b2f5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  icons:
+  - texture: {fileID: 2800000, guid: e202fdfc57e6eb48b2f492204db1ba33, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.75, y: 1.75, z: 1.75}
+    childIcons: []
+    controlUIButton: 1
+    spaceWidth: 6
+    nameOverride: 'left'
+  - texture: {fileID: 2800000, guid: 51de0dd397d5ba776c89b46e6146dccc, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.75, y: 1.75, z: 1.75}
+    childIcons: []
+    controlUIButton: 2
+    spaceWidth: 6
+    nameOverride: 'right'
+  - texture: {fileID: 2800000, guid: f6547290c65804c55288ffbd09705dd8, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.75, y: 1.75, z: 1.75}
+    childIcons: []
+    controlUIButton: 3
+    spaceWidth: 6
+    nameOverride: 'jump'
+  - texture: {fileID: 2800000, guid: 1bb5cbab9a082e20366b7c57ef2c7ecf, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.5, y: 1.5, z: 1.5}
+    childIcons: []
+    controlUIButton: 3
+    spaceWidth: 6
+    nameOverride: 'volt'
+  - texture: {fileID: 2800000, guid: 686455bd929dbd9b9b842021f5d21d91, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.75, y: 1.75, z: 1.75}
+    childIcons: []
+    controlUIButton: 7
+    spaceWidth: 6
+    nameOverride: 'cord'
+  - texture: {fileID: 2800000, guid: 7bcdb71e69ad15c659041b49c0f99dc3, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.75, y: 1.75, z: 1.75}
+    childIcons: []
+    controlUIButton: 7
+    spaceWidth: 6
+    nameOverride: 'boost'
+  - texture: {fileID: 2800000, guid: 4d284575918f1ea3422d88ea97e3059d, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.75, y: 1.75, z: 1.75}
+    childIcons: []
+    controlUIButton: 7
+    spaceWidth: 6
+    nameOverride: 'smash'
+  - texture: {fileID: 2800000, guid: 29d1e29653f0769c5b76ff8c3af059df, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.75, y: 1.75, z: 1.75}
+    childIcons: []
+    controlUIButton: 7
+    spaceWidth: 6
+    nameOverride: 'hint'
+  - texture: {fileID: 2800000, guid: 2436614fff27d53e28ba3d0e2dc6f959, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: ff1164f25c66d7cd1f14b888fc50ecc1, type: 2}
+    material: {fileID: 2100000, guid: 1bb71db37175bbc8d8d2c5e8915a6f9d, type: 2}
+    offset: {x: 0.0799999982, y: 0.100000001, z: 0}
+    rotation: {x: 0, y: 180, z: 0}
+    scale: {x: 1.89999998, y: 1.89999998, z: 1.89999998}
+    childIcons:
+    - texture: {fileID: 2800000, guid: 93da5305bc08e5ff982e93f9a74a9be2, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 616ac5c246e4d13da3b203f44c6447dc, type: 2}
+      material: {fileID: 2100000, guid: e86f28ac5c8cdd632df821aca3d91228, type: 2}
+      offset: {x: -0.0799999982, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'zap'
+  - texture: {fileID: 2800000, guid: ee6723b79bb58b1c638f77957711b73b, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: c984ca7640e2eb7789df42a88cb4387e, type: 2}
+    material: {fileID: 2100000, guid: 00362792fc2c725dbb3adb63b92f644e, type: 2}
+    offset: {x: -0.25, y: 0.5, z: 0}
+    rotation: {x: 0, y: 180, z: 0}
+    scale: {x: 2.25, y: 2.25, z: 2.25}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 4
+    nameOverride: 'gearicon'
+  - texture: {fileID: 2800000, guid: 6c2f29013c00393055c46c7fcbc65578, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 0b842f6e73ddc57b89e6e98c3c0a3d50, type: 2}
+    material: {fileID: 2100000, guid: 777ec72a5f954dbdd010b7ee70e7ad1c, type: 2}
+    offset: {x: 0, y: 0.150000006, z: 0.100000001}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.29999995, y: 1.29999995, z: 1}
+    childIcons:
+    - texture: {fileID: 2800000, guid: cceb1d5bc54e6d7e24dda3be848ff722, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 26a7c600508e06b498bace544f9434eb, type: 2}
+      material: {fileID: 2100000, guid: 99c40f3cb6c2a34e8706152efa45be5d, type: 2}
+      offset: {x: 0, y: 0, z: -0.150000006}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'swingring'
+  - texture: {fileID: 2800000, guid: 6c2f29013c00393055c46c7fcbc65578, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 0b842f6e73ddc57b89e6e98c3c0a3d50, type: 2}
+    material: {fileID: 2100000, guid: ad13ceeefb921b9de97bcbdd01cbe4bc, type: 2}
+    offset: {x: -0.159999996, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.29999995, y: 1.29999995, z: 1}
+    childIcons:
+    - texture: {fileID: 2800000, guid: 6c2f29013c00393055c46c7fcbc65578, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 69c892187dd0d792e6f541ea625a8fa5, type: 2}
+      material: {fileID: 2100000, guid: ad13ceeefb921b9de97bcbdd01cbe4bc, type: 2}
+      offset: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'teleporter'
+  - texture: {fileID: 2800000, guid: c09ac892a91439ff54a428576c7fd0ca, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 68275849fc9c81e8282a09a52fd88b58, type: 2}
+    material: {fileID: 2100000, guid: 3f59bd5982304c71b3b600b812b9534e, type: 2}
+    offset: {x: 0, y: -0.5, z: 0}
+    rotation: {x: 0, y: 180, z: 0}
+    scale: {x: 1, y: 1, z: 1}
+    childIcons:
+    - texture: {fileID: 2800000, guid: c09ac892a91439ff54a428576c7fd0ca, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 7f7cf34bf3c805bb3632d71f81c0e917, type: 2}
+      material: {fileID: 2100000, guid: 3f59bd5982304c71b3b600b812b9534e, type: 2}
+      offset: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: c09ac892a91439ff54a428576c7fd0ca, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 42a9b61f27fea8ef38c9421de41f3449, type: 2}
+      material: {fileID: 2100000, guid: 3f59bd5982304c71b3b600b812b9534e, type: 2}
+      offset: {x: 0.400000006, y: -1, z: 0}
+      rotation: {x: 0, y: -15, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: c09ac892a91439ff54a428576c7fd0ca, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 6efa9dc8089eb28cc2ac2189b94e634b, type: 2}
+      material: {fileID: 2100000, guid: 3f59bd5982304c71b3b600b812b9534e, type: 2}
+      offset: {x: -0.400000006, y: -1, z: 0}
+      rotation: {x: 0, y: 15, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    controlUIButton: 0
+    spaceWidth: 8
+    nameOverride: 'springbot'
+  - texture: {fileID: 2800000, guid: bac8191b0a69e8b1d22fd29f1dd6b564, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: fb24e6d61df6909fc1d608c9ac5c8802, type: 2}
+    material: {fileID: 2100000, guid: 1458e9eae33af493856857574812de00, type: 2}
+    offset: {x: 0, y: 0, z: 0}
+    rotation: {x: 4.53999996, y: 0, z: 0.810000002}
+    scale: {x: 1.5, y: 1.5, z: 1.5}
+    childIcons:
+    - texture: {fileID: 2800000, guid: bac8191b0a69e8b1d22fd29f1dd6b564, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: b22098577acce94d55813db0ef07861a, type: 2}
+      material: {fileID: 2100000, guid: 1458e9eae33af493856857574812de00, type: 2}
+      offset: {x: -0.550000012, y: 0.100000001, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 1.20000005, y: 1.20000005, z: 1.20000005}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: bac8191b0a69e8b1d22fd29f1dd6b564, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: ce2005315a1361aeb54dec46cd9df49b, type: 2}
+      material: {fileID: 2100000, guid: 1458e9eae33af493856857574812de00, type: 2}
+      offset: {x: 0.550000012, y: 0.100000001, z: 0}
+      rotation: {x: 0, y: -15, z: 0}
+      scale: {x: 1.20000005, y: 1.20000005, z: 1.20000005}
+      childIcons: []
+      controlUIButton: 0
+    controlUIButton: 0
+    spaceWidth: 8
+    nameOverride: 'magnetblurb'
+  - texture: {fileID: 2800000, guid: 88da7a31d3bf996406c4f4307e80ebdf, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: cffaf6b620c944ab0793e12847e6a632, type: 2}
+    material: {fileID: 2100000, guid: 14babf6165c03712394415d68b96da70, type: 2}
+    offset: {x: 0, y: 0, z: 0}
+    rotation: {x: 4.53999996, y: 180, z: 0.810000002}
+    scale: {x: 1.70000005, y: 1.70000005, z: 1.70000005}
+    childIcons:
+    - texture: {fileID: 2800000, guid: 88da7a31d3bf996406c4f4307e80ebdf, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 861d7468b044aeca60f7360b768acee0, type: 2}
+      material: {fileID: 2100000, guid: 14babf6165c03712394415d68b96da70, type: 2}
+      offset: {x: -0.200000003, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 1.29999995, y: 1.29999995, z: 1.29999995}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: 88da7a31d3bf996406c4f4307e80ebdf, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 6618e4a88dd13fa7b19d29f3d13fa08f, type: 2}
+      material: {fileID: 2100000, guid: 14babf6165c03712394415d68b96da70, type: 2}
+      offset: {x: 0.200000003, y: 0, z: 0}
+      rotation: {x: 0, y: -15, z: 0}
+      scale: {x: 1.29999995, y: 1.29999995, z: 1.29999995}
+      childIcons: []
+      controlUIButton: 0
+    controlUIButton: 0
+    spaceWidth: 8
+    nameOverride: 'voltblurb'
+  - texture: {fileID: 2800000, guid: 2b4081eef2705cf7af942d3a62c77f1e, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 8819bca5326b86911dd6c9cb3a3c182a, type: 2}
+    material: {fileID: 2100000, guid: bc66bf1844bbf1c00d375ad4eb5445f9, type: 2}
+    offset: {x: 0, y: 0, z: 0}
+    rotation: {x: 4.53999996, y: 0, z: 0.810000002}
+    scale: {x: 1.5, y: 1.5, z: 1.5}
+    childIcons:
+    - texture: {fileID: 2800000, guid: 2b4081eef2705cf7af942d3a62c77f1e, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 326a65e5667252423fb8034fd3888d27, type: 2}
+      material: {fileID: 2100000, guid: bc66bf1844bbf1c00d375ad4eb5445f9, type: 2}
+      offset: {x: -0.699999988, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 1.20000005, y: 1.20000005, z: 1.20000005}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: 2b4081eef2705cf7af942d3a62c77f1e, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 1161493eb242e4aa89c0424fd516ebd8, type: 2}
+      material: {fileID: 2100000, guid: bc66bf1844bbf1c00d375ad4eb5445f9, type: 2}
+      offset: {x: -1.10000002, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 1.10000002, y: 1.10000002, z: 1.10000002}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: 2b4081eef2705cf7af942d3a62c77f1e, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 862361cb4ae5f354dc9665dcdb6af4b4, type: 2}
+      material: {fileID: 2100000, guid: bc66bf1844bbf1c00d375ad4eb5445f9, type: 2}
+      offset: {x: 0.699999988, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 1.10000002, y: 1.10000002, z: 1.10000002}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: 2b4081eef2705cf7af942d3a62c77f1e, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 2079debd5237db9b850e16583b6f55c0, type: 2}
+      material: {fileID: 2100000, guid: bc66bf1844bbf1c00d375ad4eb5445f9, type: 2}
+      offset: {x: 1.10000002, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 1.20000005, y: 1.20000005, z: 1.20000005}
+      childIcons: []
+      controlUIButton: 0
+    controlUIButton: 0
+    spaceWidth: 8
+    nameOverride: 'smashblurb'
+  - texture: {fileID: 2800000, guid: c09ac892a91439ff54a428576c7fd0ca, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 68275849fc9c81e8282a09a52fd88b58, type: 2}
+    material: {fileID: 2100000, guid: 3f59bd5982304c71b3b600b812b9534e, type: 2}
+    offset: {x: 0, y: 0.5, z: 0}
+    rotation: {x: 0, y: 180, z: 0}
+    scale: {x: 1, y: 1, z: 1}
+    childIcons:
+    - texture: {fileID: 2800000, guid: c09ac892a91439ff54a428576c7fd0ca, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 7f7cf34bf3c805bb3632d71f81c0e917, type: 2}
+      material: {fileID: 2100000, guid: 3f59bd5982304c71b3b600b812b9534e, type: 2}
+      offset: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: c09ac892a91439ff54a428576c7fd0ca, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 42a9b61f27fea8ef38c9421de41f3449, type: 2}
+      material: {fileID: 2100000, guid: 3f59bd5982304c71b3b600b812b9534e, type: 2}
+      offset: {x: 0.400000006, y: -1, z: 0}
+      rotation: {x: 0, y: -15, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    - texture: {fileID: 2800000, guid: c09ac892a91439ff54a428576c7fd0ca, type: 3}
+      textureOnGoogleTV: {fileID: 0}
+      mesh: {fileID: 4300000, guid: 6efa9dc8089eb28cc2ac2189b94e634b, type: 2}
+      material: {fileID: 2100000, guid: 3f59bd5982304c71b3b600b812b9534e, type: 2}
+      offset: {x: -0.400000006, y: -1, z: 0}
+      rotation: {x: 0, y: 15, z: 0}
+      scale: {x: 0.899999976, y: 0.899999976, z: 0.899999976}
+      childIcons: []
+      controlUIButton: 0
+    controlUIButton: 0
+    spaceWidth: 8
+    nameOverride: 'springbot_2'
+  - texture: {fileID: 2800000, guid: 392e7571c12be4d54ad038f25a8ec5ff, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: -0.125, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 2, y: 2, z: 2}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'cordy'
+  - texture: {fileID: 2800000, guid: 24c8be0159b54a515c8aaae5ab2860b2, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: -0.125, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 2, y: 2, z: 2}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'bully'
+  - texture: {fileID: 2800000, guid: b6ec22c327c0ceacae0ef65582f222af, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: c0dec2802205057aa7e24d3e0392e040, type: 2}
+    material: {fileID: 2100000, guid: ac2ee1fc65a68b057ede1e5c621bb90f, type: 2}
+    offset: {x: -0.125, y: -2.125, z: 0.5}
+    rotation: {x: 0, y: 180, z: 0}
+    scale: {x: 0.574999988, y: 0.574999988, z: 0.412499994}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'star'
+  - texture: {fileID: 2800000, guid: cad725c55e02ae85a2fb5306608df50a, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: 0, y: 0.150000006, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.75, y: 1.75, z: 1.75}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'note'
+  - texture: {fileID: 2800000, guid: 5b976d7680ab6d4e958a803a0418030f, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    offset: {x: -0.125, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.5, y: 1.5, z: 1.5}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 8
+    nameOverride: 'greenbox'
+  - texture: {fileID: 2800000, guid: 3a9384a592586e55a642d3e6104000e4, type: 3}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 34664bd625c1702d0d2279cc57fd6e62, type: 2}
+    material: {fileID: 2100000, guid: bb5d28a37a5cdff201d24b41fbfa6915, type: 2}
+    offset: {x: -0.125, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 1.125, y: 1.125, z: 1.125}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 8
+    nameOverride: 'spawnpoint'
+  - texture: {fileID: 0}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 0724fe0998bf53ba8497c5f923bb4c41, type: 2}
+    material: {fileID: 2100000, guid: 8ff941a8b89ece6e50231cf891bb2336, type: 2}
+    offset: {x: 0, y: 0.25, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 2.375, y: 2.375, z: 2.375}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'redbomb'
+  - texture: {fileID: 0}
+    textureOnGoogleTV: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 0724fe0998bf53ba8497c5f923bb4c41, type: 2}
+    material: {fileID: 2100000, guid: 98d88c078b84911f20548a738aab7473, type: 2}
+    offset: {x: 0, y: 0.25, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 2.375, y: 2.375, z: 2.375}
+    childIcons: []
+    controlUIButton: 0
+    spaceWidth: 6
+    nameOverride: 'purplebomb'
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

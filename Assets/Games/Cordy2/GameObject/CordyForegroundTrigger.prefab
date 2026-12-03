@@ -1,0 +1,269 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  - 65: {fileID: 6505782}
+  m_Layer: 9
+  m_Name: CordyForegroundTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77e93f025d87531f41c7cc6db19665cb, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  defaultEvents: []
+  oneShot: 0
+  doEnter: 1
+  doExit: 1
+  tagFilter: Player
+  ignoreTagFilter: Debris
+  Root: {fileID: 0}
+  modifiers:
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: 6647a446d280ca69677b5065b12440e1, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 0
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: bc9e368b8730f751b65f94cfb36716cf, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: 0d304bd0cc17c82bc6112ea07b965c4f, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 0
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 3eaa05ff75a71883b8cd6b44ac4b7385, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: d8ce84c8dbb40306851855c0e15b59c9, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 0
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 25e0b11a914420a64be54bcb57cf9c8f, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: 5e1675d1b789b6936fcf34ba49ceac16, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 0
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 41c42e41fd4b5d87af78e7c068554db3, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: c7b04371400cb3f57858f2786c8811c6, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 0
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 9d77e3500a9da869b0d07f9e56d2a39c, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: cdc327642f30e939d2ce85cb27167bb8, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 1
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 3dc13589be67027f942c40b7686356b6, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: 39248d25cb167ba536ba5ae315c2b503, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 1
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 5d814fb4ff871a5451c1a5ad603308cf, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: 82e207ec01039af6c14043edb00d0fe6, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 1
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 29bef672de15471a4a0b26a6e18365be, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: a1da6f6366046682c966071e5d527788, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 1
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 953e5faa1890c8c4c6afc1a5ede21c52, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: 9e5350b2e62d1ca3d3d7541418867569, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 1
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: fbd34878cc93006be2a7c01bce2948b9, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: a5cf0209b7537212d956970fffb5fc75, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 1
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 729b8ec47d0c070a47ad31feaa482308, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: 7982e6243d9eca3540f6e01d5a8e9d37, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 1
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 462fe10c3c933af7e0c1e317689622c3, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+  - requirements:
+      materialIs: {fileID: 0}
+      materialIsNot: {fileID: 0}
+      shaderIs: {fileID: 4800000, guid: a75de53f34e926e64cb89a0c36aef77d, type: 3}
+      shaderIsNot: {fileID: 0}
+      hasProperty:
+      doesNotHaveProperty:
+      mainTextureIs: {fileID: 0}
+    cloneMaterial: 1
+    newMaterial: {fileID: 0}
+    newShader: {fileID: 4800000, guid: 053cd8b03ccd1406ec92af2a7dc9577e, type: 3}
+    textureMods: []
+    floatMods: []
+    colorMods: []
+    vectorMods: []
+--- !u!65 &6505782
+BoxCollider:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

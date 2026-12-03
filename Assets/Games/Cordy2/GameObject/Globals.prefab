@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: Globals
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed7fabd8487ee74120a0ffa413536388, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  xzPlaneMesh: {fileID: 4300000, guid: 6993ec9a91bf04fb978df5a0ccd43d97, type: 2}
+  xyPlaneMesh: {fileID: 4300000, guid: 3ca0451091e51bad2ee46feade5352cc, type: 2}
+  xyFlashPlaneMesh: {fileID: 4300000, guid: ebdc8aab38d4392c9e0d9f75d1b91bcc, type: 2}
+  xyHalfPlaneMesh: {fileID: 4300000, guid: 7a510078b5415716958c2881df294944, type: 2}
+  screenSpaceIconShader: {fileID: 4800000, guid: a8c55d5c8bcfdd989b51d9879f95751a, type: 3}
+  worldSpaceIconShader: {fileID: 4800000, guid: 23dfe4f8e7c5e450e1ff13b0df5a9552, type: 3}
+  collectibleGearReward: {fileID: 11405782, guid: 87ea8e9dd00309170a2318550761c6c6, type: 2}
+  collectibleGearRewardBig: {fileID: 11405782, guid: ca34f344f731896ba2c5475ef81ea2fd, type: 2}
+  collectibleGearRewardHuge: {fileID: 11405782, guid: b2500f66b7294607b44344f7c4a691e4, type: 2}
+  collectibleGearRewardGigantic: {fileID: 11405782, guid: 3924b4233504babe2841add8b0dc8dc0, type: 2}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

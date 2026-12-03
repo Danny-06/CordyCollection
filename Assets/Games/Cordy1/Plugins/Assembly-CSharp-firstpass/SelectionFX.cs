@@ -1,0 +1,458 @@
+using System.Collections;
+using UnityEngine;
+
+public class SelectionFX : MonoBehaviour
+{
+	public enum State
+	{
+		Gone = 0,
+		Moving = 1,
+		Idle = 2
+	}
+
+	private const int kTrackAppear = 0;
+
+	private const int kTrackPulse = 1;
+
+	private const int kTrackLoop = 2;
+
+	private const int kTrackVanish = 3;
+
+	private Anim mAnim;
+
+	private Transform mMover;
+
+	private State mState;
+
+	private Vector3 mMoverTarget;
+
+	private Vector3 mScaleTarget;
+
+	private Vector3 mMoverCurrent;
+
+	private Vector3 mScaleCurrent;
+
+	private Sprite mSpriteTarget;
+
+	private SpriteBatch mSpriteTargetBatch;
+
+	private AnimLayer mCursor;
+
+	private Sprite bracketdownright;
+
+	private Sprite bracketdownleft;
+
+	private Sprite bracketupright;
+
+	private Sprite bracketupleft;
+
+	private CoroutineHandle appearSequence;
+
+	private CoroutineHandle disappearSequence;
+
+	private CoroutineHandle movingSequence;
+
+	private bool mAllowLoop = true;
+
+	private CoroutineHandle mActiveMenuSequence;
+
+	private SelectableButtonInfo[] curInfos;
+
+	private int mTempDisableCount;
+
+	private bool mWasVisible;
+
+	public State state
+	{
+		get
+		{
+			return mState;
+		}
+	}
+
+	public static SelectionFX Create(Transform parent, Anim prefab)
+	{
+		GameObject gameObject = new GameObject("mover");
+		Transform transform = gameObject.transform;
+		transform.parent = parent;
+		transform.localPosition = Vector3.zero;
+		transform.localRotation = Quaternion.identity;
+		transform.localScale = Vector3.one;
+		Anim anim = SceneHelper.Duplicate(prefab);
+		Transform transform2 = anim.transform;
+		transform2.parent = transform;
+		transform2.localPosition = Vector3.zero;
+		transform2.localRotation = Quaternion.identity;
+		transform2.localScale = Vector3.one;
+		SelectionFX selectionFX = anim.gameObject.AddComponent<SelectionFX>();
+		selectionFX.Initialize(transform, anim);
+		return selectionFX;
+	}
+
+	public void Initialize(Transform mover, Anim anim)
+	{
+		mMover = mover;
+		mAnim = anim;
+		mState = State.Gone;
+		anim.EnableRendering(false);
+		mCursor = anim["cursor"];
+		bracketdownright = mCursor.FindSprite("bracketdownright");
+		bracketdownleft = mCursor.FindSprite("bracketdownleft");
+		bracketupright = mCursor.FindSprite("bracketupright");
+		bracketupleft = mCursor.FindSprite("bracketupleft");
+		mScaleCurrent = Vector3.one;
+		mMoverCurrent = mMover.localPosition;
+	}
+
+	public void MoveTo(Sprite sprite)
+	{
+		if (sprite != null && sprite.visible)
+		{
+			Vector3 center = sprite.Center;
+			Vector3 topRight = sprite.TopRight;
+			Vector3 vector = ((!mAllowLoop) ? new Vector3(20f, 20f, 0f) : new Vector3(32f, 16f, 0f));
+			MoveTo(center, topRight - center + vector);
+			mSpriteTarget = sprite;
+			if (mSpriteTargetBatch != sprite.Batch)
+			{
+				mSpriteTargetBatch = sprite.Batch;
+				mAnim.Batch.SetCanvasSize((int)mSpriteTargetBatch.canvasWidth, (int)mSpriteTargetBatch.canvasHeight);
+			}
+			Color modColor = Color.white;
+			if (sprite.IsTiny)
+			{
+				modColor = new Color(1f, 1f, 1f, 0f);
+			}
+			else
+			{
+				modColor.a = sprite.animColor.a;
+			}
+			bracketdownright.modColor = modColor;
+			bracketdownleft.modColor = modColor;
+			bracketupright.modColor = modColor;
+			bracketupleft.modColor = modColor;
+		}
+		else
+		{
+			Hide();
+		}
+	}
+
+	public void MoveTo(Vector3 position, Vector3 size)
+	{
+		mScaleTarget = size;
+		mMoverTarget = position;
+		mSpriteTarget = null;
+		if (mState == State.Gone)
+		{
+			mMoverCurrent = mMoverTarget;
+			mScaleCurrent = Vector3.zero;
+		}
+		else if ((mMoverCurrent - mMoverTarget).sqrMagnitude < 0.1f && (mScaleCurrent - mScaleTarget).sqrMagnitude < 0.1f)
+		{
+			return;
+		}
+		ChangeState(State.Moving);
+	}
+
+	public void Hide()
+	{
+		ChangeState(State.Gone);
+	}
+
+	public void Show()
+	{
+		ChangeState(State.Idle);
+	}
+
+	public Sprite GetCurrentTarget()
+	{
+		return mSpriteTarget;
+	}
+
+	public void SetAllowLoop(bool allow)
+	{
+		mAllowLoop = allow;
+	}
+
+	public void ActivateMenuSelection(SelectableButtonInfo[] info, SelectableButtonInfo initial = null)
+	{
+		DeactivateMenuSelection();
+		if (info != null && info.Length != 0 && SelectionUI.Inst.IsNeededForMenus)
+		{
+			UpdateMgr.Inst.StartSequence(ref mActiveMenuSequence, null, DoMenuSelection(info, initial), SequenceType.RealTime, true);
+		}
+	}
+
+	public void DeactivateMenuSelection()
+	{
+		UpdateMgr.Inst.StopSequence(mActiveMenuSequence);
+		mActiveMenuSequence = null;
+		Hide();
+		curInfos = null;
+	}
+
+	private IEnumerator DoMenuSelection(SelectableButtonInfo[] infos, SelectableButtonInfo initial)
+	{
+		curInfos = infos;
+		foreach (SelectableButtonInfo info in infos)
+		{
+			if (info.collisionSprite == null && info.layer != null)
+			{
+				info.collisionSprite = info.layer.GetFirstVisibleSprite(info.excludeSprite);
+			}
+		}
+		bool slideWasOpen = true;
+		SelectableButtonInfo activeInfo = ((initial == null) ? infos[0] : initial);
+		OnBeginSelected(activeInfo);
+		float hPrev = GameInput.GetAxisRaw("Horizontal");
+		float vPrev = GameInput.GetAxisRaw("Vertical");
+		while (true)
+		{
+			SelectableButtonInfo prev = activeInfo;
+			float h = GameInput.GetAxisRaw("Horizontal");
+			float v = GameInput.GetAxisRaw("Vertical");
+			bool leftPressed = h < -0.15f && hPrev >= -0.15f;
+			bool rightPressed = h > 0.15f && hPrev <= 0.15f;
+			bool upPressed = v > 0.15f && vPrev <= 0.15f;
+			bool downPressed = v < -0.15f && vPrev >= -0.15f;
+			hPrev = h;
+			vPrev = v;
+			bool slideIsOpen = UpdateMgr.Inst.ConfirmedHasNavigationKeyboard;
+			if ((leftPressed || rightPressed || upPressed || downPressed) && slideIsOpen && slideWasOpen)
+			{
+				foreach (SelectableButtonInfo info2 in infos)
+				{
+					if (info2.collisionSprite == null && info2.layer != null)
+					{
+						info2.collisionSprite = info2.layer.GetFirstVisibleSprite(info2.excludeSprite);
+					}
+				}
+				activeInfo = FindClosestInDirection(activeInfo, leftPressed, rightPressed, upPressed, downPressed);
+				if (prev != activeInfo)
+				{
+					OnEndSelected(prev);
+					OnBeginSelected(activeInfo);
+				}
+			}
+			if (slideIsOpen != slideWasOpen)
+			{
+				if (slideIsOpen)
+				{
+					Show();
+					OnBeginSelected(activeInfo);
+				}
+				else
+				{
+					Hide();
+					OnEndSelected(activeInfo);
+				}
+				slideWasOpen = slideIsOpen;
+			}
+			if (slideIsOpen)
+			{
+				MoveTo(activeInfo.collisionSprite);
+				if ((GameInput.GetKeyDown(KeyCode.Return) || GameInput.GetKeyDown((KeyCode)10) || GameInput.GetKeyDown(KeyCode.Space) || GameInput.GetKeyDown(KeyCode.Alpha1) || GameInput.GetKeyDown(KeyCode.JoystickButton0)) && activeInfo.collisionSprite != null && !activeInfo.collisionSprite.IsTiny && activeInfo.collisionSprite.animColor.a > 0.19f)
+				{
+					mCursor.OverlayPlay(1);
+					if (activeInfo.onClicked != null)
+					{
+						OnEndSelected(activeInfo);
+						OnBeginSelected(activeInfo);
+						activeInfo.onClicked();
+					}
+				}
+			}
+			yield return null;
+		}
+	}
+
+	private void OnBeginSelected(SelectableButtonInfo info)
+	{
+		if (info != null && !info.selected)
+		{
+			info.selected = true;
+		}
+	}
+
+	private void OnEndSelected(SelectableButtonInfo info)
+	{
+		if (info != null && info.selected)
+		{
+			info.selected = false;
+		}
+	}
+
+	private bool IsSelectable(SelectableButtonInfo info)
+	{
+		if (info == null)
+		{
+			return false;
+		}
+		if (info.layer != null && !info.layer.IsRenderingenabled())
+		{
+			return false;
+		}
+		return info.collisionSprite != null && info.collisionSprite.visible && !info.collisionSprite.IsTiny;
+	}
+
+	private SelectableButtonInfo FindClosestInDirection(SelectableButtonInfo from, bool left, bool right, bool up, bool down)
+	{
+		if (from == null)
+		{
+			return null;
+		}
+		if (left && IsSelectable(from.left))
+		{
+			return from.left;
+		}
+		if (right && IsSelectable(from.right))
+		{
+			return from.right;
+		}
+		if (up && IsSelectable(from.up))
+		{
+			return from.up;
+		}
+		if (down && IsSelectable(from.down))
+		{
+			return from.down;
+		}
+		if (left && IsSelectable(from.left2))
+		{
+			return from.left2;
+		}
+		if (right && IsSelectable(from.right2))
+		{
+			return from.right2;
+		}
+		if (up && IsSelectable(from.up2))
+		{
+			return from.up2;
+		}
+		if (down && IsSelectable(from.down2))
+		{
+			return from.down2;
+		}
+		return from;
+	}
+
+	private void ChangeState(State to)
+	{
+		State state = mState;
+		if (state == to)
+		{
+			return;
+		}
+		mState = to;
+		if (state == State.Gone)
+		{
+			if (disappearSequence != null)
+			{
+				UpdateMgr.Inst.StopSequence(disappearSequence);
+				disappearSequence = null;
+			}
+			if (appearSequence == null || appearSequence.IsDone)
+			{
+				appearSequence = UpdateMgr.Inst.StartSequence(null, DoAppear(), SequenceType.RealTime, true);
+			}
+		}
+		if (to == State.Gone)
+		{
+			if (appearSequence != null)
+			{
+				UpdateMgr.Inst.StopSequence(appearSequence);
+				appearSequence = null;
+			}
+			if (disappearSequence == null || disappearSequence.IsDone)
+			{
+				disappearSequence = UpdateMgr.Inst.StartSequence(null, DoDisappear(), SequenceType.RealTime, true);
+			}
+		}
+		if (to == State.Moving && (movingSequence == null || movingSequence.IsDone))
+		{
+			movingSequence = UpdateMgr.Inst.StartSequence(null, DoMoving(), SequenceType.RealTime, true);
+		}
+	}
+
+	private IEnumerator DoMoving()
+	{
+		do
+		{
+			float deltaTime = RealTime.DeltaTime;
+			mMoverCurrent = Ease.Towards(mMoverCurrent, mMoverTarget, 0.99999f, deltaTime);
+			mScaleCurrent = Ease.Towards(mScaleCurrent, mScaleTarget, 0.99999f, deltaTime);
+			mMover.localPosition = mMoverCurrent;
+			bracketdownright.Root.localPosition = new Vector3(mScaleCurrent.x, 0f - mScaleCurrent.y, 0f);
+			bracketdownleft.Root.localPosition = new Vector3(0f - mScaleCurrent.x, 0f - mScaleCurrent.y, 0f);
+			bracketupright.Root.localPosition = new Vector3(mScaleCurrent.x, mScaleCurrent.y, 0f);
+			bracketupleft.Root.localPosition = new Vector3(0f - mScaleCurrent.x, mScaleCurrent.y, 0f);
+			yield return null;
+			MoveTo(mSpriteTarget);
+		}
+		while (!((mMoverCurrent - mMoverTarget).sqrMagnitude < 0.1f) || !((mScaleCurrent - mScaleTarget).sqrMagnitude < 0.1f));
+		if (mState == State.Moving)
+		{
+			ChangeState(State.Idle);
+		}
+	}
+
+	private IEnumerator DoAppear()
+	{
+		mAnim.EnableRendering(true);
+		mAnim.PlayTrack(0, 1f, LoopType.Clamp);
+		while (!mAnim.AtEnd)
+		{
+			yield return null;
+		}
+		if (mAllowLoop)
+		{
+			mAnim.PlayTrack(2, 1f, LoopType.Loop);
+		}
+	}
+
+	private IEnumerator DoDisappear()
+	{
+		if (curInfos != null)
+		{
+			SelectableButtonInfo[] array = curInfos;
+			foreach (SelectableButtonInfo info in array)
+			{
+				OnEndSelected(info);
+			}
+		}
+		mSpriteTarget = null;
+		mAnim.PlayTrack(3, 1f, LoopType.Clamp);
+		while (!mAnim.AtEnd)
+		{
+			yield return null;
+		}
+		mAnim.EnableRendering(false);
+		if (movingSequence != null)
+		{
+			UpdateMgr.Inst.StopSequence(movingSequence);
+			movingSequence = null;
+		}
+	}
+
+	public void TempEnableRendering(bool enable)
+	{
+		if (!enable)
+		{
+			mTempDisableCount++;
+			if (mTempDisableCount == 1)
+			{
+				mWasVisible = mAnim.IsRenderingEnabled();
+				mAnim.EnableRendering(false);
+			}
+		}
+		else
+		{
+			mTempDisableCount--;
+			if (mTempDisableCount == 0 && !mAnim.IsRenderingEnabled())
+			{
+				mAnim.EnableRendering(mWasVisible);
+			}
+		}
+	}
+}

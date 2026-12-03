@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: s_prop_singlePlanetSmall
+  m_Shader: {fileID: 4800000, guid: 3b0c93c5feecf388c50b3c30b13bb77d, type: 3}
+  m_ShaderKeywords: []
+  m_CustomRenderQueue: -1
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: 01244c474c91ed73f3eef53f27393d73, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+    m_Floats:
+      data:
+        first:
+          name: _Rim
+        second: 2
+      data:
+        first:
+          name: _Fill
+        second: 0.5
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: 0.4009802, g: 0.56943387, b: 0.6716418, a: 1}
+      data:
+        first:
+          name: _RimColor
+        second: {r: 0.34751612, g: 0.73456955, b: 0.89552236, a: 1}

@@ -1,0 +1,8 @@
+<!-- The games find methods and fields by name at runtime (signals, save data), and the collection shell
+     reads and restores their static fields when a game is left, so none of their code may be stripped. -->
+<linker>
+  <assembly fullname="CordySkyGame" preserve="all"/>
+  <assembly fullname="Cordy1Game" preserve="all"/>
+  <assembly fullname="Cordy2Game" preserve="all"/>
+  <assembly fullname="CordyCollection" preserve="all"/>
+</linker>

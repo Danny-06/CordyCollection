@@ -1,0 +1,108 @@
+using System;
+using UnityEngine;
+
+public class Instantiator : ReloadableMonoBehaviour
+{
+	[Serializable]
+	public class SpawnInfo
+	{
+		public string name;
+
+		public Transform prefab;
+
+		public Vector3 localPosition;
+
+		public Quaternion localRotation = Quaternion.identity;
+
+		public Vector3 localScale = Vector3.one;
+
+		public SpawnInfo[] children;
+	}
+
+	public SpawnInfo[] children;
+
+	public bool deleteSelf;
+
+	public bool childrenInheritLayer;
+
+	public bool spreadOverMultipleFrames;
+
+	private int gradualSpawnCount;
+
+	private Transform Spawn(SpawnInfo info, Transform parent)
+	{
+		Transform transform = ((!(info.prefab != null)) ? new GameObject().transform : SceneHelper.Duplicate(info.prefab));
+		transform.parent = parent;
+		transform.localPosition = info.localPosition;
+		transform.localRotation = info.localRotation;
+		transform.localScale = info.localScale;
+		if (info.name.Length != 0)
+		{
+			transform.gameObject.name = info.name;
+		}
+		else if (info.prefab != null)
+		{
+			transform.gameObject.name = info.prefab.gameObject.name;
+		}
+		if (childrenInheritLayer)
+		{
+			transform.gameObject.layer = base.gameObject.layer;
+		}
+		SpawnInfo[] array = info.children;
+		foreach (SpawnInfo info2 in array)
+		{
+			Spawn(info2, transform);
+		}
+		return transform;
+	}
+
+	public void SpawnAllOneShot()
+	{
+		Transform transform = base.transform;
+		SpawnInfo[] array = children;
+		foreach (SpawnInfo info in array)
+		{
+			Transform transform2 = Spawn(info, transform);
+			if (deleteSelf)
+			{
+				transform2.parent = transform.parent;
+			}
+		}
+		children = null;
+		UnityEngine.Object obj = ((!deleteSelf) ? ((UnityEngine.Object)this) : ((UnityEngine.Object)base.gameObject));
+		UnityEngine.Object.Destroy(obj);
+	}
+
+	private void Awake()
+	{
+		if (!spreadOverMultipleFrames)
+		{
+			SpawnAllOneShot();
+		}
+	}
+
+	private void Update()
+	{
+		if (children == null)
+		{
+			return;
+		}
+		if (gradualSpawnCount < children.Length)
+		{
+			Transform transform = base.transform;
+			SpawnInfo info = children[gradualSpawnCount];
+			Transform transform2 = Spawn(info, transform);
+			if (deleteSelf)
+			{
+				transform2.parent = transform.parent;
+			}
+			gradualSpawnCount++;
+		}
+		else
+		{
+			children = null;
+			UnityEngine.Object obj = ((!deleteSelf) ? ((UnityEngine.Object)this) : ((UnityEngine.Object)base.gameObject));
+			UnityEngine.Object.Destroy(obj);
+		}
+	}
+}

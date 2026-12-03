@@ -1,0 +1,8427 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: Chinese
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9d85be66532cc44dc41b53778e9447c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  fontSize: 44
+  ascent: 47.222656
+  glyphs:
+  - letter: ' '
+    u0: 0.17480469
+    u1: 0.17529297
+    v0: 0.053710938
+    v1: 0.0546875
+    pixelOffsetX: 0
+    pixelOffsetY: 0
+    pixelWidth: 1
+    pixelHeight: 1
+    actualWidth: 12.348145
+  - letter: '!'
+    u0: 0.57958984
+    u1: 0.58691406
+    v0: 0.34179688
+    v1: 0.37890625
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 15
+    pixelHeight: 38
+    actualWidth: 12.67578
+  - letter: '"'
+    u0: 0.44628906
+    u1: 0.45703125
+    v0: 0.89453125
+    v1: 0.9121094
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 22
+    pixelHeight: 18
+    actualWidth: 17.724606
+  - letter: '#'
+    u0: 0.39404297
+    u1: 0.4116211
+    v0: 0.7207031
+    v1: 0.7597656
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 36
+    pixelHeight: 40
+    actualWidth: 32.18359
+  - letter: $
+    u0: 0.54003906
+    u1: 0.5527344
+    v0: 0.48535156
+    v1: 0.52441406
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 26
+    pixelHeight: 40
+    actualWidth: 22.02148
+  - letter: '%'
+    u0: 0.30810547
+    u1: 0.32861328
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 42
+    pixelHeight: 37
+    actualWidth: 36.394527
+  - letter: '&'
+    u0: 0.038085938
+    u1: 0.055664062
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 36
+    pixelHeight: 38
+    actualWidth: 31.64648
+  - letter: ''''
+    u0: 0.9916992
+    u1: 0.99853516
+    v0: 0.6513672
+    v1: 0.6699219
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 14
+    pixelHeight: 19
+    actualWidth: 10.505858
+  - letter: (
+    u0: 0.58691406
+    u1: 0.59765625
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 8
+    pixelOffsetY: 7
+    pixelWidth: 22
+    pixelHeight: 48
+    actualWidth: 18.025387
+  - letter: )
+    u0: 0.15625
+    u1: 0.16699219
+    v0: 0.05078125
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 22
+    pixelHeight: 48
+    actualWidth: 18.025387
+  - letter: '*'
+    u0: 0.35742188
+    u1: 0.3696289
+    v0: 0.89453125
+    v1: 0.9189453
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 25
+    pixelHeight: 25
+    actualWidth: 19.207027
+  - letter: +
+    u0: 0.34326172
+    u1: 0.3564453
+    v0: 0.89453125
+    v1: 0.92089844
+    pixelOffsetX: 6
+    pixelOffsetY: 16
+    pixelWidth: 27
+    pixelHeight: 27
+    actualWidth: 21.441402
+  - letter: ','
+    u0: 0.3955078
+    u1: 0.40478516
+    v0: 0.89453125
+    v1: 0.91503906
+    pixelOffsetX: 5
+    pixelOffsetY: 30
+    pixelWidth: 19
+    pixelHeight: 21
+    actualWidth: 12.718749
+  - letter: '-'
+    u0: 0.9213867
+    u1: 0.9326172
+    v0: 0.89453125
+    v1: 0.91015625
+    pixelOffsetX: 7
+    pixelOffsetY: 21
+    pixelWidth: 23
+    pixelHeight: 16
+    actualWidth: 19.249996
+  - letter: .
+    u0: 0.9121094
+    u1: 0.92041016
+    v0: 0.89453125
+    v1: 0.9111328
+    pixelOffsetX: 7
+    pixelOffsetY: 29
+    pixelWidth: 17
+    pixelHeight: 17
+    actualWidth: 12.718749
+  - letter: /
+    u0: 0.9819336
+    u1: 0.9921875
+    v0: 0.57910156
+    v1: 0.61816406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 21
+    pixelHeight: 40
+    actualWidth: 14.996093
+  - letter: 0
+    u0: 0.56347656
+    u1: 0.57958984
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 7
+    pixelOffsetY: 12
+    pixelWidth: 33
+    pixelHeight: 34
+    actualWidth: 28.55273
+  - letter: 1
+    u0: 0.5864258
+    u1: 0.5957031
+    v0: 0.89160156
+    v1: 0.9248047
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 19
+    pixelHeight: 34
+    actualWidth: 14.58789
+  - letter: 2
+    u0: 0.64404297
+    u1: 0.6582031
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 29
+    pixelHeight: 34
+    actualWidth: 23.43945
+  - letter: 3
+    u0: 0.6738281
+    u1: 0.6875
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 28
+    pixelHeight: 34
+    actualWidth: 22.06445
+  - letter: 4
+    u0: 0.48388672
+    u1: 0.49902344
+    v0: 0.8564453
+    v1: 0.890625
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 31
+    pixelHeight: 35
+    actualWidth: 25.007809
+  - letter: 5
+    u0: 0.5439453
+    u1: 0.5576172
+    v0: 0.89160156
+    v1: 0.9248047
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 28
+    pixelHeight: 34
+    actualWidth: 22.880856
+  - letter: 6
+    u0: 0.62841797
+    u1: 0.6430664
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 7
+    pixelOffsetY: 12
+    pixelWidth: 30
+    pixelHeight: 34
+    actualWidth: 25.1582
+  - letter: 7
+    u0: 0.55859375
+    u1: 0.57177734
+    v0: 0.89160156
+    v1: 0.9248047
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 27
+    pixelHeight: 34
+    actualWidth: 21.656246
+  - letter: 8
+    u0: 0.6591797
+    u1: 0.67285156
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 28
+    pixelHeight: 34
+    actualWidth: 22.257809
+  - letter: 9
+    u0: 0.61279297
+    u1: 0.6274414
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 7
+    pixelOffsetY: 12
+    pixelWidth: 30
+    pixelHeight: 34
+    actualWidth: 25.609371
+  - letter: ':'
+    u0: 0.6845703
+    u1: 0.69189453
+    v0: 0.89160156
+    v1: 0.9169922
+    pixelOffsetX: 7
+    pixelOffsetY: 20
+    pixelWidth: 15
+    pixelHeight: 26
+    actualWidth: 11.279296
+  - letter: ;
+    u0: 0.5966797
+    u1: 0.60546875
+    v0: 0.89160156
+    v1: 0.921875
+    pixelOffsetX: 4
+    pixelOffsetY: 20
+    pixelWidth: 18
+    pixelHeight: 31
+    actualWidth: 11.279296
+  - letter: '<'
+    u0: 0.61865234
+    u1: 0.6298828
+    v0: 0.89160156
+    v1: 0.92089844
+    pixelOffsetX: 7
+    pixelOffsetY: 15
+    pixelWidth: 23
+    pixelHeight: 30
+    actualWidth: 18.175777
+  - letter: =
+    u0: 0.40576172
+    u1: 0.41845703
+    v0: 0.89453125
+    v1: 0.9140625
+    pixelOffsetX: 7
+    pixelOffsetY: 19
+    pixelWidth: 26
+    pixelHeight: 20
+    actualWidth: 21.849606
+  - letter: '>'
+    u0: 0.6064453
+    u1: 0.6176758
+    v0: 0.89160156
+    v1: 0.92089844
+    pixelOffsetX: 6
+    pixelOffsetY: 15
+    pixelWidth: 23
+    pixelHeight: 30
+    actualWidth: 18.175777
+  - letter: '?'
+    u0: 0.25878906
+    u1: 0.2709961
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 25
+    pixelHeight: 38
+    actualWidth: 19.12109
+  - letter: '@'
+    u0: 0.07519531
+    u1: 0.092285156
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 35
+    pixelHeight: 38
+    actualWidth: 31.130856
+  - letter: A
+    u0: 0
+    u1: 0.018554688
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 38
+    pixelHeight: 38
+    actualWidth: 31.453121
+  - letter: B
+    u0: 0.111328125
+    u1: 0.12792969
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 34
+    pixelHeight: 38
+    actualWidth: 28.960934
+  - letter: C
+    u0: 0.12890625
+    u1: 0.14550781
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 34
+    pixelHeight: 38
+    actualWidth: 28.230465
+  - letter: D
+    u0: 0.09326172
+    u1: 0.11035156
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 35
+    pixelHeight: 38
+    actualWidth: 32.312496
+  - letter: E
+    u0: 0.41748047
+    u1: 0.4321289
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 30
+    pixelHeight: 37
+    actualWidth: 25.609371
+  - letter: F
+    u0: 0.19726562
+    u1: 0.21191406
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 30
+    pixelHeight: 38
+    actualWidth: 25.480465
+  - letter: G
+    u0: 0.01953125
+    u1: 0.037109375
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 36
+    pixelHeight: 38
+    actualWidth: 32.22656
+  - letter: H
+    u0: 0.056640625
+    u1: 0.07421875
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 36
+    pixelHeight: 38
+    actualWidth: 33.773434
+  - letter: I
+    u0: 0.4482422
+    u1: 0.45654297
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 17
+    pixelHeight: 37
+    actualWidth: 13.492187
+  - letter: J
+    u0: 0.55810547
+    u1: 0.5678711
+    v0: 0.4375
+    v1: 0.47851562
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 20
+    pixelHeight: 42
+    actualWidth: 15.27539
+  - letter: K
+    u0: 0.36572266
+    u1: 0.38232422
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 34
+    pixelHeight: 37
+    actualWidth: 29.77734
+  - letter: L
+    u0: 0.43310547
+    u1: 0.44726562
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 29
+    pixelHeight: 37
+    actualWidth: 24.792965
+  - letter: M
+    u0: 0.9243164
+    u1: 0.9433594
+    v0: 0.85546875
+    v1: 0.8925781
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 39
+    pixelHeight: 38
+    actualWidth: 37.10351
+  - letter: N
+    u0: 0.32958984
+    u1: 0.34716797
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 36
+    pixelHeight: 37
+    actualWidth: 33.730465
+  - letter: O
+    u0: 0.94433594
+    u1: 0.9628906
+    v0: 0.85546875
+    v1: 0.8925781
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 38
+    pixelHeight: 38
+    actualWidth: 34.031246
+  - letter: P
+    u0: 0.14648438
+    u1: 0.16308594
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 34
+    pixelHeight: 38
+    actualWidth: 29.541012
+  - letter: Q
+    u0: 0.71777344
+    u1: 0.7363281
+    v0: 0.85546875
+    v1: 0.89746094
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 38
+    pixelHeight: 43
+    actualWidth: 34.031246
+  - letter: R
+    u0: 0.1640625
+    u1: 0.18017578
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 33
+    pixelHeight: 38
+    actualWidth: 28.874996
+  - letter: S
+    u0: 0.98046875
+    u1: 0.9921875
+    v0: 0.81152344
+    v1: 0.8496094
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 24
+    pixelHeight: 39
+    actualWidth: 18.755856
+  - letter: T
+    u0: 0.21289062
+    u1: 0.22753906
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 30
+    pixelHeight: 38
+    actualWidth: 23.912106
+  - letter: U
+    u0: 0.38330078
+    u1: 0.39990234
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 34
+    pixelHeight: 37
+    actualWidth: 30.787106
+  - letter: V
+    u0: 0.4663086
+    u1: 0.48291016
+    v0: 0.8564453
+    v1: 0.89160156
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 34
+    pixelHeight: 36
+    actualWidth: 29.58398
+  - letter: W
+    u0: 0.2841797
+    u1: 0.3071289
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 37
+    actualWidth: 42.560543
+  - letter: X
+    u0: 0.4008789
+    u1: 0.4165039
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 32
+    pixelHeight: 37
+    actualWidth: 27.929684
+  - letter: Y
+    u0: 0.34814453
+    u1: 0.3647461
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 34
+    pixelHeight: 37
+    actualWidth: 28.144527
+  - letter: Z
+    u0: 0.24365234
+    u1: 0.2578125
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 29
+    pixelHeight: 38
+    actualWidth: 24.4707
+  - letter: '['
+    u0: 0.98535156
+    u1: 0.99609375
+    v0: 0.43652344
+    v1: 0.4814453
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 22
+    pixelHeight: 46
+    actualWidth: 18.541012
+  - letter: \
+    u0: 0.98876953
+    u1: 0.99853516
+    v0: 0.48339844
+    v1: 0.52246094
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 20
+    pixelHeight: 40
+    actualWidth: 14.996093
+  - letter: ']'
+    u0: 0.9868164
+    u1: 0.9975586
+    v0: 0.29296875
+    v1: 0.33789062
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 22
+    pixelHeight: 46
+    actualWidth: 18.541012
+  - letter: ^
+    u0: 0.3798828
+    u1: 0.39453125
+    v0: 0.89453125
+    v1: 0.9169922
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 30
+    pixelHeight: 23
+    actualWidth: 23.611324
+  - letter: _
+    u0: 0
+    u1: 0.013671875
+    v0: 0.8955078
+    v1: 0.9082031
+    pixelOffsetX: 5
+    pixelOffsetY: 41
+    pixelWidth: 28
+    pixelHeight: 13
+    actualWidth: 20.882809
+  - letter: '`'
+    u0: 0.93359375
+    u1: 0.94384766
+    v0: 0.89453125
+    v1: 0.91015625
+    pixelOffsetX: 6
+    pixelOffsetY: 6
+    pixelWidth: 21
+    pixelHeight: 16
+    actualWidth: 16.779295
+  - letter: a
+    u0: 0.98046875
+    u1: 0.99560547
+    v0: 0.89160156
+    v1: 0.9199219
+    pixelOffsetX: 6
+    pixelOffsetY: 17
+    pixelWidth: 31
+    pixelHeight: 29
+    actualWidth: 26.640621
+  - letter: b
+    u0: 0.18115234
+    u1: 0.19628906
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 31
+    pixelHeight: 38
+    actualWidth: 26.68359
+  - letter: c
+    u0: 0.52978516
+    u1: 0.5419922
+    v0: 0.8925781
+    v1: 0.92089844
+    pixelOffsetX: 6
+    pixelOffsetY: 17
+    pixelWidth: 25
+    pixelHeight: 29
+    actualWidth: 18.863277
+  - letter: d
+    u0: 0.3774414
+    u1: 0.3930664
+    v0: 0.76660156
+    v1: 0.8046875
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 32
+    pixelHeight: 39
+    actualWidth: 26.726559
+  - letter: e
+    u0: 0.49951172
+    u1: 0.5136719
+    v0: 0.8925781
+    v1: 0.92089844
+    pixelOffsetX: 6
+    pixelOffsetY: 17
+    pixelWidth: 29
+    pixelHeight: 29
+    actualWidth: 22.70898
+  - letter: f
+    u0: 0.98046875
+    u1: 0.99121094
+    v0: 0.8515625
+    v1: 0.88964844
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 22
+    pixelHeight: 39
+    actualWidth: 16.005857
+  - letter: g
+    u0: 0.59716797
+    u1: 0.6118164
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 6
+    pixelOffsetY: 17
+    pixelWidth: 30
+    pixelHeight: 34
+    actualWidth: 25.867184
+  - letter: h
+    u0: 0.22851562
+    u1: 0.24267578
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 29
+    pixelHeight: 38
+    actualWidth: 25.695309
+  - letter: i
+    u0: 0.45751953
+    u1: 0.46533203
+    v0: 0.8564453
+    v1: 0.8925781
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 16
+    pixelHeight: 37
+    actualWidth: 12.460937
+  - letter: j
+    u0: 0.9897461
+    u1: 0.99853516
+    v0: 0.19628906
+    v1: 0.23730469
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 18
+    pixelHeight: 42
+    actualWidth: 12.589843
+  - letter: k
+    u0: 0.9638672
+    u1: 0.9794922
+    v0: 0.85546875
+    v1: 0.8925781
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 32
+    pixelHeight: 38
+    actualWidth: 27.242184
+  - letter: l
+    u0: 0.43701172
+    u1: 0.44482422
+    v0: 0.099609375
+    v1: 0.13671875
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 16
+    pixelHeight: 38
+    actualWidth: 12.095702
+  - letter: m
+    u0: 0.64208984
+    u1: 0.66308594
+    v0: 0.89160156
+    v1: 0.9199219
+    pixelOffsetX: 7
+    pixelOffsetY: 17
+    pixelWidth: 43
+    pixelHeight: 29
+    actualWidth: 39.574215
+  - letter: n
+    u0: 0.51464844
+    u1: 0.5288086
+    v0: 0.8925781
+    v1: 0.92089844
+    pixelOffsetX: 7
+    pixelOffsetY: 17
+    pixelWidth: 29
+    pixelHeight: 29
+    actualWidth: 25.695309
+  - letter: o
+    u0: 0.48388672
+    u1: 0.49853516
+    v0: 0.8925781
+    v1: 0.92089844
+    pixelOffsetX: 6
+    pixelOffsetY: 17
+    pixelWidth: 30
+    pixelHeight: 29
+    actualWidth: 23.955074
+  - letter: p
+    u0: 0.5805664
+    u1: 0.5961914
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 7
+    pixelOffsetY: 18
+    pixelWidth: 32
+    pixelHeight: 34
+    actualWidth: 27.285152
+  - letter: q
+    u0: 0.5
+    u1: 0.5151367
+    v0: 0.8564453
+    v1: 0.890625
+    pixelOffsetX: 6
+    pixelOffsetY: 17
+    pixelWidth: 31
+    pixelHeight: 35
+    actualWidth: 26.812496
+  - letter: r
+    u0: 0.4663086
+    u1: 0.47705078
+    v0: 0.8935547
+    v1: 0.921875
+    pixelOffsetX: 7
+    pixelOffsetY: 17
+    pixelWidth: 22
+    pixelHeight: 29
+    actualWidth: 17.251951
+  - letter: s
+    u0: 0.6308594
+    u1: 0.6411133
+    v0: 0.89160156
+    v1: 0.92089844
+    pixelOffsetX: 6
+    pixelOffsetY: 16
+    pixelWidth: 21
+    pixelHeight: 30
+    actualWidth: 16.134764
+  - letter: t
+    u0: 0.5317383
+    u1: 0.54296875
+    v0: 0.8564453
+    v1: 0.890625
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 23
+    pixelHeight: 35
+    actualWidth: 17.123045
+  - letter: u
+    u0: 0.2841797
+    u1: 0.29882812
+    v0: 0.89453125
+    v1: 0.921875
+    pixelOffsetX: 7
+    pixelOffsetY: 18
+    pixelWidth: 30
+    pixelHeight: 28
+    actualWidth: 26.425777
+  - letter: v
+    u0: 0.2998047
+    u1: 0.31347656
+    v0: 0.89453125
+    v1: 0.921875
+    pixelOffsetX: 7
+    pixelOffsetY: 18
+    pixelWidth: 28
+    pixelHeight: 28
+    actualWidth: 24.298824
+  - letter: w
+    u0: 0.6640625
+    u1: 0.68359375
+    v0: 0.89160156
+    v1: 0.9199219
+    pixelOffsetX: 6
+    pixelOffsetY: 17
+    pixelWidth: 40
+    pixelHeight: 29
+    actualWidth: 34.28906
+  - letter: x
+    u0: 0.31445312
+    u1: 0.328125
+    v0: 0.89453125
+    v1: 0.921875
+    pixelOffsetX: 6
+    pixelOffsetY: 18
+    pixelWidth: 28
+    pixelHeight: 28
+    actualWidth: 22.150387
+  - letter: y
+    u0: 0.5161133
+    u1: 0.5307617
+    v0: 0.8564453
+    v1: 0.890625
+    pixelOffsetX: 6
+    pixelOffsetY: 18
+    pixelWidth: 30
+    pixelHeight: 35
+    actualWidth: 24.384762
+  - letter: z
+    u0: 0.32910156
+    u1: 0.34228516
+    v0: 0.89453125
+    v1: 0.921875
+    pixelOffsetX: 7
+    pixelOffsetY: 18
+    pixelWidth: 27
+    pixelHeight: 28
+    actualWidth: 21.205074
+  - letter: '{'
+    u0: 0.38916016
+    u1: 0.39990234
+    v0: 0.24609375
+    v1: 0.29101562
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 22
+    pixelHeight: 46
+    actualWidth: 17.724606
+  - letter: |
+    u0: 0.16796875
+    u1: 0.17382812
+    v0: 0.05078125
+    v1: 0.09082031
+    pixelOffsetX: 10
+    pixelOffsetY: 8
+    pixelWidth: 12
+    pixelHeight: 41
+    actualWidth: 14.093749
+  - letter: '}'
+    u0: 0.42333984
+    u1: 0.43408203
+    v0: 0.1484375
+    v1: 0.19335938
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 22
+    pixelHeight: 46
+    actualWidth: 17.724606
+  - letter: ~
+    u0: 0.4296875
+    u1: 0.4453125
+    v0: 0.89453125
+    v1: 0.91308594
+    pixelOffsetX: 5
+    pixelOffsetY: 19
+    pixelWidth: 32
+    pixelHeight: 19
+    actualWidth: 24.4707
+  - letter: €
+    u0: 0.5727539
+    u1: 0.5854492
+    v0: 0.89160156
+    v1: 0.9248047
+    pixelOffsetX: 7
+    pixelOffsetY: 12
+    pixelWidth: 26
+    pixelHeight: 34
+    actualWidth: 23.160152
+  - letter: ¥
+    u0: 0.5439453
+    u1: 0.5625
+    v0: 0.8564453
+    v1: 0.88964844
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 38
+    pixelHeight: 34
+    actualWidth: 32.076168
+  - letter: ’
+    u0: 0.37060547
+    u1: 0.37890625
+    v0: 0.89453125
+    v1: 0.91796875
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 17
+    pixelHeight: 24
+    actualWidth: 12.546874
+  - letter: ₩
+    u0: 0.87890625
+    u1: 0.9033203
+    v0: 0.85546875
+    v1: 0.8925781
+    pixelOffsetX: 5
+    pixelOffsetY: 7
+    pixelWidth: 50
+    pixelHeight: 38
+    actualWidth: 43.62044
+  - letter: 双
+    u0: 0.66748047
+    u1: 0.69189453
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 跳
+    u0: 0.5625
+    u1: 0.58691406
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 者
+    u0: 0.51464844
+    u1: 0.5390625
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 狂
+    u0: 0.74121094
+    u1: 0.76464844
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 跃
+    u0: 0.6791992
+    u1: 0.70410156
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 大
+    u0: 0.8833008
+    u1: 0.9082031
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 师
+    u0: 0.4482422
+    u1: 0.47021484
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 墙
+    u0: 0.048828125
+    u1: 0.072265625
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 壁
+    u0: 0.8955078
+    u1: 0.9194336
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 行
+    u0: 0.5727539
+    u1: 0.5966797
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 飞
+    u0: 0.8881836
+    u1: 0.91064453
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 9
+    pixelOffsetY: 12
+    pixelWidth: 46
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 之
+    u0: 0.35058594
+    u1: 0.37451172
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 友
+    u0: 0.9165039
+    u1: 0.94189453
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 怀
+    u0: 0.4892578
+    u1: 0.5136719
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 特
+    u0: 0.5498047
+    u1: 0.57373047
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 兄
+    u0: 0.12451172
+    u1: 0.1484375
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 弟
+    u0: 0.7973633
+    u1: 0.8203125
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 定
+    u0: 0.70214844
+    u1: 0.7270508
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 时
+    u0: 0.09082031
+    u1: 0.11230469
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 10
+    pixelOffsetY: 9
+    pixelWidth: 44
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 弹
+    u0: 0.23730469
+    u1: 0.25976562
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 射
+    u0: 0.64746094
+    u1: 0.6713867
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 器
+    u0: 0.49121094
+    u1: 0.5161133
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 齿
+    u0: 0.9760742
+    u1: 0.9980469
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 轮
+    u0: 0.8901367
+    u1: 0.91552734
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 收
+    u0: 0.72802734
+    u1: 0.7529297
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 集
+    u0: 0.6254883
+    u1: 0.6513672
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 53
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 获
+    u0: 0.8671875
+    u1: 0.89160156
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 得
+    u0: 0.92822266
+    u1: 0.95214844
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 完
+    u0: 0.79003906
+    u1: 0.81347656
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 成
+    u0: 0
+    u1: 0.024902344
+    v0: 0
+    v1: 0.048828125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 50
+    actualWidth: 45.296223
+  - letter: 富
+    u0: 0.11328125
+    u1: 0.13476562
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 44
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 翁
+    u0: 0.6533203
+    u1: 0.67822266
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 快
+    u0: 0.7109375
+    u1: 0.7363281
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 速
+    u0: 0.5239258
+    u1: 0.5488281
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 无
+    u0: 0
+    u1: 0.0234375
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 7
+    pixelOffsetY: 12
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 可
+    u0: 0.21777344
+    u1: 0.24072266
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 匹
+    u0: 0.4765625
+    u1: 0.49804688
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 44
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 敌
+    u0: 0.5756836
+    u1: 0.60058594
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 名
+    u0: 0.21386719
+    u1: 0.23632812
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 声
+    u0: 0.25146484
+    u1: 0.27539062
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 显
+    u0: 0.7861328
+    u1: 0.80859375
+    v0: 0.85546875
+    v1: 0.8964844
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 46
+    pixelHeight: 42
+    actualWidth: 45.296223
+  - letter: 赫
+    u0: 0.3100586
+    u1: 0.33447266
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 全
+    u0: 0.7050781
+    u1: 0.73046875
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 星
+    u0: 0.024414062
+    u1: 0.047851562
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 机
+    u0: 0.43701172
+    u1: 0.46142578
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 人
+    u0: 0.28466797
+    u1: 0.3095703
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 至
+    u0: 0.76220703
+    u1: 0.78515625
+    v0: 0.85546875
+    v1: 0.8964844
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 42
+    actualWidth: 45.296223
+  - letter: 上
+    u0: 0.24169922
+    u1: 0.26464844
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: ！
+    u0: 0.5703125
+    u1: 0.57666016
+    v0: 0.38964844
+    v1: 0.4267578
+    pixelOffsetX: 25
+    pixelOffsetY: 15
+    pixelWidth: 13
+    pixelHeight: 38
+    actualWidth: 45.296223
+  - letter: 摇
+    u0: 0.5546875
+    u1: 0.5786133
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 摆
+    u0: 0.12695312
+    u1: 0.15136719
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 提
+    u0: 0.23388672
+    u1: 0.25878906
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 示
+    u0: 0.51708984
+    u1: 0.5419922
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 加
+    u0: 0.6777344
+    u1: 0.7006836
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 谜
+    u0: 0
+    u1: 0.0234375
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 题
+    u0: 0.8198242
+    u1: 0.8442383
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 美
+    u0: 0.81640625
+    u1: 0.8417969
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 主
+    u0: 0.55371094
+    u1: 0.57666016
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 义
+    u0: 0.9350586
+    u1: 0.95996094
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 粉
+    u0: 0.9433594
+    u1: 0.96777344
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 碎
+    u0: 0.43847656
+    u1: 0.46289062
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 破
+    u0: 0
+    u1: 0.025390625
+    v0: 0.05078125
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 坏
+    u0: 0.099609375
+    u1: 0.123535156
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 球
+    u0: 0.8417969
+    u1: 0.86621094
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 找
+    u0: 0.7026367
+    u1: 0.7270508
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 到
+    u0: 0.7661133
+    u1: 0.7885742
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 直
+    u0: 0.7192383
+    u1: 0.7416992
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 升
+    u0: 0.9121094
+    u1: 0.9355469
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 王
+    u0: 0.8310547
+    u1: 0.8540039
+    v0: 0.85546875
+    v1: 0.8955078
+    pixelOffsetX: 8
+    pixelOffsetY: 12
+    pixelWidth: 47
+    pixelHeight: 41
+    actualWidth: 45.296223
+  - letter: 法
+    u0: 0.96875
+    u1: 0.99316406
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 触
+    u0: 0.77441406
+    u1: 0.7988281
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 摸
+    u0: 0.7636719
+    u1: 0.7890625
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 跺
+    u0: 0
+    u1: 0.025390625
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 52
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 脚
+    u0: 0.048339844
+    u1: 0.07128906
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 杀
+    u0: 0.12646484
+    u1: 0.15039062
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 蜂
+    u0: 0.51660156
+    u1: 0.5415039
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 7
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 被
+    u0: 0.076171875
+    u1: 0.10058594
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 小
+    u0: 0.5
+    u1: 0.5239258
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 心
+    u0: 0
+    u1: 0.023925781
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 第
+    u0: 0.86328125
+    u1: 0.88671875
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 一
+    u0: 0.041503906
+    u1: 0.064453125
+    v0: 0.8955078
+    v1: 0.90527344
+    pixelOffsetX: 8
+    pixelOffsetY: 27
+    pixelWidth: 47
+    pixelHeight: 10
+    actualWidth: 45.296223
+  - letter: 次
+    u0: 0.51171875
+    u1: 0.5361328
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 用
+    u0: 0
+    u1: 0.021972656
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 45
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 在
+    u0: 0.12451172
+    u1: 0.1484375
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 走
+    u0: 0.9448242
+    u1: 0.9692383
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 和
+    u0: 0.6015625
+    u1: 0.6245117
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 起
+    u0: 0.07861328
+    u1: 0.103515625
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 秒
+    u0: 0.67626953
+    u1: 0.7011719
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 钟
+    u0: 0.96484375
+    u1: 0.98779297
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 碰
+    u0: 0.72802734
+    u1: 0.7524414
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 簧
+    u0: 0.051757812
+    u1: 0.076171875
+    v0: 0
+    v1: 0.048828125
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 50
+    pixelHeight: 50
+    actualWidth: 45.296223
+  - letter: 或
+    u0: 0.30126953
+    u1: 0.3251953
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 以
+    u0: 0.20117188
+    u1: 0.22509766
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 更
+    u0: 0.6166992
+    u1: 0.6411133
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 高
+    u0: 0.47509766
+    u1: 0.4970703
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 45
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: （
+    u0: 0.9897461
+    u1: 0.99853516
+    v0: 0.09863281
+    v1: 0.14355469
+    pixelOffsetX: 23
+    pixelOffsetY: 12
+    pixelWidth: 18
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 倍
+    u0: 0.27392578
+    u1: 0.29785156
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: ）
+    u0: 0.5878906
+    u1: 0.59716797
+    v0: 0.2939453
+    v1: 0.3388672
+    pixelOffsetX: 22
+    pixelOffsetY: 12
+    pixelWidth: 19
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 个
+    u0: 0.6245117
+    u1: 0.64941406
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 内
+    u0: 0.26660156
+    u1: 0.2866211
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 11
+    pixelOffsetY: 9
+    pixelWidth: 41
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 关
+    u0: 0.4116211
+    u1: 0.43603516
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 卡
+    u0: 0.21875
+    u1: 0.24169922
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 不
+    u0: 0.026367188
+    u1: 0.05126953
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 51
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 丢
+    u0: 0.7895508
+    u1: 0.8120117
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 失
+    u0: 0.28564453
+    u1: 0.31054688
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 任
+    u0: 0.5214844
+    u1: 0.5449219
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 何
+    u0: 0.6791992
+    u1: 0.703125
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 中
+    u0: 0.32958984
+    u1: 0.34960938
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 11
+    pixelOffsetY: 9
+    pixelWidth: 41
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 所
+    u0: 0.8251953
+    u1: 0.8496094
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 有
+    u0: 0.32617188
+    u1: 0.34960938
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 尝
+    u0: 0.5629883
+    u1: 0.58496094
+    v0: 0.53222656
+    v1: 0.578125
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 试
+    u0: 0.5776367
+    u1: 0.60058594
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 帮
+    u0: 0.4638672
+    u1: 0.48828125
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 助
+    u0: 0.048828125
+    u1: 0.072265625
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 修
+    u0: 0.57910156
+    u1: 0.6044922
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 理
+    u0: 0.32861328
+    u1: 0.35205078
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 船
+    u0: 0.10253906
+    u1: 0.12695312
+    v0: 0
+    v1: 0.048828125
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 50
+    actualWidth: 45.296223
+  - letter: 观
+    u0: 0.7944336
+    u1: 0.81884766
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 5
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 看
+    u0: 0.57470703
+    u1: 0.5986328
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 奖
+    u0: 0.9692383
+    u1: 0.9946289
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 励
+    u0: 0.96533203
+    u1: 0.98876953
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 烂
+    u0: 0.6772461
+    u1: 0.70166016
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 方
+    u0: 0.46240234
+    u1: 0.48535156
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 块
+    u0: 0.20800781
+    u1: 0.23291016
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 摧
+    u0: 0.07470703
+    u1: 0.09863281
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 毁
+    u0: 0.78271484
+    u1: 0.8076172
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 玩
+    u0: 0.17626953
+    u1: 0.20019531
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 的
+    u0: 0.5205078
+    u1: 0.5419922
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 10
+    pixelOffsetY: 8
+    pixelWidth: 44
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 同
+    u0: 0.5878906
+    u1: 0.6088867
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 43
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 而
+    u0: 0.43017578
+    u1: 0.45263672
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 46
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 地
+    u0: 0.37548828
+    u1: 0.39941406
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 面
+    u0: 0.19384766
+    u1: 0.21679688
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 打
+    u0: 0.69873047
+    u1: 0.72216797
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 死
+    u0: 0.76904297
+    u1: 0.79345703
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 蜜
+    u0: 0.9194336
+    u1: 0.94384766
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 倒
+    u0: 0.21582031
+    u1: 0.23876953
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 基
+    u0: 0.59472656
+    u1: 0.6196289
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 础
+    u0: 0.41015625
+    u1: 0.43310547
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 动
+    u0: 0.49414062
+    u1: 0.5161133
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 物
+    u0: 0.37353516
+    u1: 0.39746094
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 套
+    u0: 0.6459961
+    u1: 0.67089844
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 装
+    u0: 0
+    u1: 0.025390625
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 水
+    u0: 0.10449219
+    u1: 0.12939453
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 攻
+    u0: 0.36132812
+    u1: 0.38623047
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 击
+    u0: 0.022949219
+    u1: 0.044921875
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 震
+    u0: 0.15527344
+    u1: 0.18017578
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 荡
+    u0: 0.8930664
+    u1: 0.9160156
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 智
+    u0: 0.58203125
+    u1: 0.60498047
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 慧
+    u0: 0.05078125
+    u1: 0.07519531
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 多
+    u0: 0.15283203
+    u1: 0.17578125
+    v0: 0
+    v1: 0.048828125
+    pixelOffsetX: 8
+    pixelOffsetY: 7
+    pixelWidth: 47
+    pixelHeight: 50
+    actualWidth: 45.296223
+  - letter: 变
+    u0: 0.77978516
+    u1: 0.8046875
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 帽
+    u0: 0.953125
+    u1: 0.97509766
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 尖
+    u0: 0.7055664
+    u1: 0.73095703
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 阴
+    u0: 0.22363281
+    u1: 0.24414062
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 42
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 阳
+    u0: 0.1796875
+    u1: 0.2006836
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 10
+    pixelOffsetY: 9
+    pixelWidth: 43
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 派
+    u0: 0.103515625
+    u1: 0.12841797
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 对
+    u0: 0
+    u1: 0.023925781
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 独
+    u0: 0.25976562
+    u1: 0.28466797
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 酷
+    u0: 0.38623047
+    u1: 0.4091797
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 尚
+    u0: 0.97802734
+    u1: 0.99853516
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 11
+    pixelOffsetY: 9
+    pixelWidth: 42
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 绿
+    u0: 0.33642578
+    u1: 0.36132812
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 色
+    u0: 0.38476562
+    u1: 0.4091797
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 深
+    u0: 0.026367188
+    u1: 0.051757812
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 层
+    u0: 0.29736328
+    u1: 0.32080078
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 48
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 迷
+    u0: 0.86376953
+    u1: 0.88916016
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 惑
+    u0: 0.42333984
+    u1: 0.44726562
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 光
+    u0: 0.27929688
+    u1: 0.30371094
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 谱
+    u0: 0.7734375
+    u1: 0.7963867
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 金
+    u0: 0.31054688
+    u1: 0.33544922
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 属
+    u0: 0.6489258
+    u1: 0.6713867
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 蔬
+    u0: 0.69091797
+    u1: 0.71533203
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 菜
+    u0: 0.7578125
+    u1: 0.7832031
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 热
+    u0: 0.3046875
+    u1: 0.32910156
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 沒
+    u0: 0.07763672
+    u1: 0.10253906
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 余
+    u0: 0.6582031
+    u1: 0.68359375
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 饰
+    u0: 0.37353516
+    u1: 0.39746094
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 狮
+    u0: 0.8876953
+    u1: 0.9111328
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 子
+    u0: 0.53759766
+    u1: 0.5605469
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 、
+    u0: 0.4194336
+    u1: 0.42871094
+    v0: 0.89453125
+    v1: 0.9140625
+    pixelOffsetX: 8
+    pixelOffsetY: 36
+    pixelWidth: 19
+    pixelHeight: 20
+    actualWidth: 45.296223
+  - letter: 狗
+    u0: 0.8432617
+    u1: 0.8666992
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 青
+    u0: 0.24267578
+    u1: 0.265625
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 蛙
+    u0: 0.1743164
+    u1: 0.19824219
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: ，
+    u0: 0.4580078
+    u1: 0.46484375
+    v0: 0.89453125
+    v1: 0.9111328
+    pixelOffsetX: 7
+    pixelOffsetY: 41
+    pixelWidth: 14
+    pixelHeight: 17
+    actualWidth: 45.296223
+  - letter: 噢
+    u0: 0.14941406
+    u1: 0.17333984
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 老
+    u0: 0.54052734
+    u1: 0.5649414
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 天
+    u0: 0.56884766
+    u1: 0.59375
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 穿
+    u0: 0.66796875
+    u1: 0.69140625
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 这
+    u0: 0.051757812
+    u1: 0.076660156
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 些
+    u0: 0.024902344
+    u1: 0.048828125
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 服
+    u0: 0.3623047
+    u1: 0.38671875
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 绝
+    u0: 0.87060547
+    u1: 0.89453125
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 会
+    u0: 0.28222656
+    u1: 0.3076172
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 淹
+    u0: 0.8691406
+    u1: 0.89453125
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 准
+    u0: 0.69677734
+    u1: 0.72021484
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 备
+    u0: 0.33398438
+    u1: 0.35839844
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 开
+    u0: 0.09765625
+    u1: 0.12109375
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 5
+    pixelOffsetY: 11
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 始
+    u0: 0.6201172
+    u1: 0.64501953
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 冒
+    u0: 0.6748047
+    u1: 0.6948242
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 11
+    pixelOffsetY: 11
+    pixelWidth: 41
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 险
+    u0: 0.4248047
+    u1: 0.44726562
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 10
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 勇
+    u0: 0.40527344
+    u1: 0.42773438
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 往
+    u0: 0.3486328
+    u1: 0.3725586
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 前
+    u0: 0.33496094
+    u1: 0.35742188
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 迎
+    u0: 0.83447266
+    u1: 0.859375
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 接
+    u0: 0.7402344
+    u1: 0.76464844
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 每
+    u0: 0.6923828
+    u1: 0.7158203
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 挑
+    u0: 0.5048828
+    u1: 0.5288086
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 战
+    u0: 0.45214844
+    u1: 0.4741211
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 10
+    pixelOffsetY: 8
+    pixelWidth: 45
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 像
+    u0: 0.84277344
+    u1: 0.86816406
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 平
+    u0: 0.609375
+    u1: 0.6323242
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 常
+    u0: 0.51708984
+    u1: 0.5390625
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 样
+    u0: 0.52978516
+    u1: 0.55371094
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 意
+    u0: 0.2758789
+    u1: 0.2998047
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 外
+    u0: 0.31152344
+    u1: 0.33642578
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 惊
+    u0: 0.9667969
+    u1: 0.9916992
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 喜
+    u0: 0.095703125
+    u1: 0.118652344
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 需
+    u0: 0.17089844
+    u1: 0.19384766
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 给
+    u0: 0.5385742
+    u1: 0.5629883
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 7
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 你
+    u0: 0.66552734
+    u1: 0.6899414
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 犹
+    u0: 0.49804688
+    u1: 0.52197266
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 豫
+    u0: 0.12939453
+    u1: 0.15429688
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 由
+    u0: 0.9770508
+    u1: 0.9970703
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 11
+    pixelOffsetY: 10
+    pixelWidth: 41
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 着
+    u0: 0.80371094
+    u1: 0.8276367
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 山
+    u0: 0.6538086
+    u1: 0.6738281
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 11
+    pixelOffsetY: 10
+    pixelWidth: 41
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 顶
+    u0: 0.19921875
+    u1: 0.22314453
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 最
+    u0: 0.64941406
+    u1: 0.67333984
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 合
+    u0: 0.7319336
+    u1: 0.7573242
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 适
+    u0: 0.63183594
+    u1: 0.65722656
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 享
+    u0: 0.82128906
+    u1: 0.8442383
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 受
+    u0: 0.099609375
+    u1: 0.123535156
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 正
+    u0: 0.7446289
+    u1: 0.7675781
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 反
+    u0: 0.5913086
+    u1: 0.61572266
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 相
+    u0: 0.3383789
+    u1: 0.36132812
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 生
+    u0: 0.07324219
+    u1: 0.09667969
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 活
+    u0: 0.7211914
+    u1: 0.7446289
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 展
+    u0: 0.67871094
+    u1: 0.70410156
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 52
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 现
+    u0: 0.46435547
+    u1: 0.48876953
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 5
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 性
+    u0: 0
+    u1: 0.0234375
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 放
+    u0: 0.86035156
+    u1: 0.8852539
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 轻
+    u0: 0.85498047
+    u1: 0.87939453
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 松
+    u0: 0.1821289
+    u1: 0.20703125
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 黄
+    u0: 0.32373047
+    u1: 0.34765625
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 间
+    u0: 0.30859375
+    u1: 0.32861328
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 10
+    pixelOffsetY: 9
+    pixelWidth: 41
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 如
+    u0: 0.3076172
+    u1: 0.33007812
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 果
+    u0: 0.46533203
+    u1: 0.49023438
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 败
+    u0: 0.6542969
+    u1: 0.67822266
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 他
+    u0: 0.23242188
+    u1: 0.25683594
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 们
+    u0: 0.390625
+    u1: 0.41357422
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 就
+    u0: 0.05078125
+    u1: 0.07519531
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 入
+    u0: 0.74365234
+    u1: 0.7680664
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 吧
+    u0: 0.6958008
+    u1: 0.71972656
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 幻
+    u0: 0.9067383
+    u1: 0.9291992
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 莫
+    u0: 0.29882812
+    u1: 0.3227539
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 测
+    u0: 0.5859375
+    u1: 0.60791016
+    v0: 0.53222656
+    v1: 0.578125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 紫
+    u0: 0.75390625
+    u1: 0.7788086
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 使
+    u0: 0.8955078
+    u1: 0.92089844
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 宽
+    u0: 0.5102539
+    u1: 0.5332031
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 调
+    u0: 0.54296875
+    u1: 0.5644531
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 44
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 板
+    u0: 0.15527344
+    u1: 0.18017578
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 闪
+    u0: 0.28759766
+    u1: 0.3076172
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 11
+    pixelOffsetY: 9
+    pixelWidth: 41
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 发
+    u0: 0.23291016
+    u1: 0.2578125
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 亮
+    u0: 0.953125
+    u1: 0.9770508
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 纤
+    u0: 0.5996094
+    u1: 0.62353516
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 维
+    u0: 0.43847656
+    u1: 0.46142578
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 营
+    u0: 0.6254883
+    u1: 0.6479492
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 养
+    u0: 0.60546875
+    u1: 0.6308594
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 瞎
+    u0: 0.6723633
+    u1: 0.6948242
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 眼
+    u0: 0.3256836
+    u1: 0.34960938
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 睛
+    u0: 0.8598633
+    u1: 0.8823242
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 按
+    u0: 0.22851562
+    u1: 0.2529297
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 下
+    u0: 0.7207031
+    u1: 0.74365234
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 8
+    pixelOffsetY: 12
+    pixelWidth: 47
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 连
+    u0: 0.20703125
+    u1: 0.2319336
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 钮
+    u0: 0.22998047
+    u1: 0.25390625
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 传
+    u0: 0.12011719
+    u1: 0.1430664
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 送
+    u0: 0.23291016
+    u1: 0.2578125
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 。
+    u0: 0.87890625
+    u1: 0.8881836
+    v0: 0.89453125
+    v1: 0.9121094
+    pixelOffsetX: 8
+    pixelOffsetY: 37
+    pixelWidth: 19
+    pixelHeight: 18
+    actualWidth: 45.296223
+  - letter: 电
+    u0: 0.88964844
+    u1: 0.9111328
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 12
+    pixelOffsetY: 9
+    pixelWidth: 44
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 量
+    u0: 0.1459961
+    u1: 0.16894531
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 我
+    u0: 0.7290039
+    u1: 0.7529297
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 为
+    u0: 0.6308594
+    u1: 0.6508789
+    v0: 0.53222656
+    v1: 0.578125
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 41
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 充
+    u0: 0.1015625
+    u1: 0.12597656
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 尽
+    u0: 0.6928711
+    u1: 0.71728516
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 力
+    u0: 0.84472656
+    u1: 0.86621094
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 44
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 您
+    u0: 0
+    u1: 0.024902344
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 好
+    u0: 0.3486328
+    u1: 0.3725586
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 能
+    u0: 0.7163086
+    u1: 0.74072266
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 做
+    u0: 0.671875
+    u1: 0.69677734
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 什
+    u0: 0.79248047
+    u1: 0.81689453
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 么
+    u0: 0.19482422
+    u1: 0.21777344
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: ？
+    u0: 0.27197266
+    u1: 0.28320312
+    v0: 0.8564453
+    v1: 0.8935547
+    pixelOffsetX: 20
+    pixelOffsetY: 15
+    pixelWidth: 23
+    pixelHeight: 38
+    actualWidth: 45.296223
+  - letter: 嗯
+    u0: 0.7685547
+    u1: 0.7915039
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 嘿
+    u0: 0.07324219
+    u1: 0.09667969
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 9
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 那
+    u0: 0.024902344
+    u1: 0.048828125
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 了
+    u0: 0.49902344
+    u1: 0.5205078
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 44
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 想
+    u0: 0.25097656
+    u1: 0.27490234
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 明
+    u0: 0.13574219
+    u1: 0.15673828
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 43
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 要
+    u0: 0.3701172
+    u1: 0.3930664
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 再
+    u0: 0.12207031
+    u1: 0.14501953
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 去
+    u0: 0.072265625
+    u1: 0.095214844
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 欢
+    u0: 0.103515625
+    u1: 0.12841797
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 来
+    u0: 0.65234375
+    u1: 0.67822266
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 53
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 站
+    u0: 0.96728516
+    u1: 0.99072266
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 请
+    u0: 0.8364258
+    u1: 0.8588867
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 将
+    u0: 0.28320312
+    u1: 0.3076172
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 插
+    u0: 0.15234375
+    u1: 0.17675781
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 头
+    u0: 0.19042969
+    u1: 0.21289062
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 座
+    u0: 0.48779297
+    u1: 0.51220703
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 此
+    u0: 0.84521484
+    u1: 0.8696289
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 足
+    u0: 0.41259766
+    u1: 0.4375
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 是
+    u0: 0.025390625
+    u1: 0.049804688
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 管
+    u0: 0.09765625
+    u1: 0.12109375
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 真
+    u0: 0.1303711
+    u1: 0.15527344
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 太
+    u0: 0
+    u1: 0.024902344
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 让
+    u0: 0.38330078
+    u1: 0.40576172
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 压
+    u0: 0.35302734
+    u1: 0.37646484
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 扫
+    u0: 0.7426758
+    u1: 0.7651367
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 描
+    u0: 0.57958984
+    u1: 0.6035156
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 区
+    u0: 0.5214844
+    u1: 0.54296875
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 44
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 没
+    u0: 0.9609375
+    u1: 0.98583984
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 命
+    u0: 0.47314453
+    u1: 0.49902344
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 53
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 左
+    u0: 0.22607422
+    u1: 0.25
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 右
+    u0: 0.36621094
+    u1: 0.38964844
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 向
+    u0: 0.5654297
+    u1: 0.5859375
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 10
+    pixelOffsetY: 8
+    pixelWidth: 42
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 移
+    u0: 0.54248047
+    u1: 0.5673828
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 并
+    u0: 0.97558594
+    u1: 0.99853516
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 查
+    u0: 0.078125
+    u1: 0.103027344
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 情
+    u0: 0
+    u1: 0.023925781
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 况
+    u0: 0.97021484
+    u1: 0.9941406
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 艘
+    u0: 0.5
+    u1: 0.5253906
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 蓝
+    u0: 0.31298828
+    u1: 0.33544922
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 红
+    u0: 0.265625
+    u1: 0.28857422
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 黑
+    u0: 0.84521484
+    u1: 0.86865234
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 品
+    u0: 0.5439453
+    u1: 0.5649414
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 43
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 米
+    u0: 0.07763672
+    u1: 0.10253906
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 白
+    u0: 0.39257812
+    u1: 0.4116211
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 12
+    pixelOffsetY: 9
+    pixelWidth: 39
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 哦
+    u0: 0.071777344
+    u1: 0.09472656
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 段
+    u0: 0.17773438
+    u1: 0.20214844
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 世
+    u0: 0.65722656
+    u1: 0.6801758
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 界
+    u0: 0.5986328
+    u1: 0.6245117
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 5
+    pixelOffsetY: 10
+    pixelWidth: 53
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 本
+    u0: 0.9428711
+    u1: 0.9682617
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 事
+    u0: 0.41455078
+    u1: 0.4375
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 阻
+    u0: 0.68115234
+    u1: 0.70410156
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 9
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 止
+    u0: 0.84033203
+    u1: 0.86328125
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 宇
+    u0: 0.48632812
+    u1: 0.50927734
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 宙
+    u0: 0.068359375
+    u1: 0.08984375
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 10
+    pixelOffsetY: 9
+    pixelWidth: 44
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 强
+    u0: 0.30419922
+    u1: 0.32763672
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 12
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 英
+    u0: 0.6845703
+    u1: 0.70996094
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 雄
+    u0: 0.54785156
+    u1: 0.57177734
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 拯
+    u0: 0.07763672
+    u1: 0.10253906
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 救
+    u0: 0.41308594
+    u1: 0.43798828
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 错
+    u0: 0.12207031
+    u1: 0.14550781
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 字
+    u0: 0.12207031
+    u1: 0.14550781
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 叫
+    u0: 0.4819336
+    u1: 0.5048828
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 哔
+    u0: 0.82177734
+    u1: 0.84375
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 10
+    pixelOffsetY: 10
+    pixelWidth: 45
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 各
+    u0: 0.81103516
+    u1: 0.8364258
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 处
+    u0: 0.15527344
+    u1: 0.18017578
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 寻
+    u0: 0.28955078
+    u1: 0.31201172
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 46
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 报
+    u0: 0.61328125
+    u1: 0.6376953
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 答
+    u0: 0.5986328
+    u1: 0.62353516
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 吗
+    u0: 0.56591797
+    u1: 0.58691406
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 43
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 棒
+    u0: 0.15625
+    u1: 0.18115234
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 拿
+    u0: 0.44628906
+    u1: 0.47216797
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 53
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 它
+    u0: 0.9121094
+    u1: 0.93310547
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 10
+    pixelOffsetY: 9
+    pixelWidth: 43
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 跟
+    u0: 0.83691406
+    u1: 0.8623047
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 52
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 安
+    u0: 0.16796875
+    u1: 0.19091797
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 刚
+    u0: 0.24511719
+    u1: 0.265625
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 10
+    pixelOffsetY: 9
+    pixelWidth: 42
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 才
+    u0: 0.3310547
+    u1: 0.35351562
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 重
+    u0: 0.43408203
+    u1: 0.45703125
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 还
+    u0: 0.7182617
+    u1: 0.7426758
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 赖
+    u0: 0.8178711
+    u1: 0.84228516
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 里
+    u0: 0.9350586
+    u1: 0.95703125
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 45
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 都
+    u0: 0
+    u1: 0.024414062
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 说
+    u0: 0.8676758
+    u1: 0.8911133
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 很
+    u0: 0.203125
+    u1: 0.22851562
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 教
+    u0: 0.30859375
+    u1: 0.33398438
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 漂
+    u0: 0.7788086
+    u1: 0.80322266
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 新
+    u0: 0.10449219
+    u1: 0.12939453
+    v0: 0.05078125
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 作
+    u0: 0.099609375
+    u1: 0.123535156
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 朋
+    u0: 0.39404297
+    u1: 0.4169922
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 谢
+    u0: 0.6298828
+    u1: 0.65283203
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 达
+    u0: 0.921875
+    u1: 0.9472656
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 位
+    u0: 0.20166016
+    u1: 0.22558594
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 置
+    u0: 0.26660156
+    u1: 0.28955078
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 释
+    u0: 0.14941406
+    u1: 0.17333984
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 两
+    u0: 0.3461914
+    u1: 0.36914062
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 干
+    u0: 0.35986328
+    u1: 0.38232422
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 46
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 彻
+    u0: 0.4482422
+    u1: 0.4716797
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 底
+    u0: 0.38623047
+    u1: 0.41064453
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 设
+    u0: 0.4501953
+    u1: 0.4741211
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 检
+    u0: 0.5371094
+    u1: 0.56152344
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 只
+    u0: 0.2548828
+    u1: 0.2788086
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 7
+    pixelOffsetY: 12
+    pixelWidth: 49
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 拆
+    u0: 0.7788086
+    u1: 0.8027344
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 除
+    u0: 0.7944336
+    u1: 0.8178711
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 10
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 炸
+    u0: 0.9609375
+    u1: 0.984375
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 带
+    u0: 0.8129883
+    u1: 0.8354492
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 回
+    u0: 0.6958008
+    u1: 0.7167969
+    v0: 0.85546875
+    v1: 0.89746094
+    pixelOffsetX: 10
+    pixelOffsetY: 12
+    pixelWidth: 43
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 断
+    u0: 0
+    u1: 0.022949219
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 揭
+    u0: 0.60595703
+    u1: 0.62890625
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 刺
+    u0: 0.09765625
+    u1: 0.12109375
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 痛
+    u0: 0.6191406
+    u1: 0.6425781
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 注
+    u0: 0.4970703
+    u1: 0.5205078
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 门
+    u0: 0.37158203
+    u1: 0.39160156
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 11
+    pixelOffsetY: 9
+    pixelWidth: 41
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 等
+    u0: 0.1743164
+    u1: 0.19824219
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 巨
+    u0: 0.63183594
+    u1: 0.65283203
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 11
+    pixelOffsetY: 11
+    pixelWidth: 43
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 口
+    u0: 0.9042969
+    u1: 0.92333984
+    v0: 0.85546875
+    v1: 0.8925781
+    pixelOffsetX: 12
+    pixelOffsetY: 14
+    pixelWidth: 39
+    pixelHeight: 38
+    actualWidth: 45.296223
+  - letter: 越
+    u0: 0.25585938
+    u1: 0.28125
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 住
+    u0: 0.9506836
+    u1: 0.9746094
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 7
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 屏
+    u0: 0.70410156
+    u1: 0.72802734
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 幕
+    u0: 0.83740234
+    u1: 0.86279297
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 然
+    u0: 0.5498047
+    u1: 0.57470703
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 后
+    u0: 0.6435547
+    u1: 0.6669922
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 手
+    u0: 0.8833008
+    u1: 0.9057617
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 9
+    pixelOffsetY: 10
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 便
+    u0: 0.9482422
+    u1: 0.9736328
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 滑
+    u0: 0.45507812
+    u1: 0.4790039
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 翔
+    u0: 0.35839844
+    u1: 0.38085938
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 威
+    u0: 0.38720703
+    u1: 0.41210938
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 继
+    u0: 0.9453125
+    u1: 0.9692383
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 续
+    u0: 0.07861328
+    u1: 0.103515625
+    v0: 0.05078125
+    v1: 0.09765625
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 另
+    u0: 0.8671875
+    u1: 0.8886719
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 44
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 侧
+    u0: 0.096191406
+    u1: 0.119140625
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 空
+    u0: 0.7285156
+    u1: 0.75097656
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 四
+    u0: 0.8095703
+    u1: 0.8300781
+    v0: 0.85546875
+    v1: 0.8964844
+    pixelOffsetX: 11
+    pixelOffsetY: 12
+    pixelWidth: 42
+    pixelHeight: 42
+    actualWidth: 45.296223
+  - letter: 从
+    u0: 0.18115234
+    u1: 0.20605469
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 房
+    u0: 0.047851562
+    u1: 0.07080078
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 拜
+    u0: 0.024902344
+    u1: 0.048828125
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 托
+    u0: 0.93652344
+    u1: 0.95996094
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 抓
+    u0: 0.6274414
+    u1: 0.65234375
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 过
+    u0: 0.8041992
+    u1: 0.8286133
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 保
+    u0: 0.44628906
+    u1: 0.4711914
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 护
+    u0: 0.94091797
+    u1: 0.9638672
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 跑
+    u0: 0.8925781
+    u1: 0.9169922
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 吸
+    u0: 0.24853516
+    u1: 0.27197266
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 48
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 花
+    u0: 0.82958984
+    u1: 0.8540039
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 磁
+    u0: 0.5131836
+    u1: 0.53759766
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 增
+    u0: 0.62060547
+    u1: 0.6455078
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 度
+    u0: 0.85058594
+    u1: 0.875
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 隐
+    u0: 0.54003906
+    u1: 0.5620117
+    v0: 0.53222656
+    v1: 0.578125
+    pixelOffsetX: 11
+    pixelOffsetY: 8
+    pixelWidth: 45
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 藏
+    u0: 0.49804688
+    u1: 0.5229492
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 街
+    u0: 0.42333984
+    u1: 0.44726562
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 道
+    u0: 0.5683594
+    u1: 0.5932617
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 及
+    u0: 0.43896484
+    u1: 0.46435547
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 52
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 路
+    u0: 0.17675781
+    u1: 0.20214844
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 52
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 进
+    u0: 0.88916016
+    u1: 0.9140625
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 步
+    u0: 0.7963867
+    u1: 0.8198242
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 产
+    u0: 0.6723633
+    u1: 0.6958008
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 呀
+    u0: 0.7519531
+    u1: 0.77441406
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 46
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 解
+    u0: 0.12792969
+    u1: 0.15185547
+    v0: 0
+    v1: 0.048828125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 50
+    actualWidth: 45.296223
+  - letter: 记
+    u0: 0.6958008
+    u1: 0.7182617
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 已
+    u0: 0.9580078
+    u1: 0.9794922
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 12
+    pixelOffsetY: 11
+    pixelWidth: 44
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 经
+    u0: 0.40039062
+    u1: 0.4243164
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 化
+    u0: 0.051757812
+    u1: 0.076660156
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 与
+    u0: 0.70166016
+    u1: 0.7246094
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 边
+    u0: 0.4897461
+    u1: 0.51416016
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 翻
+    u0: 0.2241211
+    u1: 0.24804688
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 转
+    u0: 0.1953125
+    u1: 0.21875
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 把
+    u0: 0.20703125
+    u1: 0.23144531
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 首
+    u0: 0.14404297
+    u1: 0.16699219
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 8
+    pixelOffsetY: 7
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 先
+    u0: 0.43554688
+    u1: 0.45996094
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 域
+    u0: 0.46484375
+    u1: 0.4897461
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 验
+    u0: 0.12939453
+    u1: 0.15429688
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 技
+    u0: 0.46240234
+    u1: 0.4868164
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 候
+    u0: 0.20703125
+    u1: 0.2319336
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 场
+    u0: 0.91845703
+    u1: 0.94189453
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 5
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 比
+    u0: 0.56591797
+    u1: 0.59033203
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 赛
+    u0: 0.5942383
+    u1: 0.6191406
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 赢
+    u0: 0.7998047
+    u1: 0.82421875
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: …
+    u0: 0.9448242
+    u1: 0.9658203
+    v0: 0.89453125
+    v1: 0.90722656
+    pixelOffsetX: 10
+    pixelOffsetY: 27
+    pixelWidth: 43
+    pixelHeight: 13
+    actualWidth: 45.310543
+  - letter: 啊
+    u0: 0.5854492
+    u1: 0.60839844
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 海
+    u0: 0.4482422
+    u1: 0.47216797
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 龟
+    u0: 0.30078125
+    u1: 0.32470703
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 慢
+    u0: 0.8574219
+    u1: 0.8823242
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 也
+    u0: 0.049804688
+    u1: 0.07373047
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 许
+    u0: 0.5341797
+    u1: 0.5571289
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 见
+    u0: 0.18017578
+    u1: 0.20410156
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 5
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 附
+    u0: 0.38183594
+    u1: 0.40429688
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 近
+    u0: 0.765625
+    u1: 0.79003906
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 非
+    u0: 0.5703125
+    u1: 0.59375
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 厉
+    u0: 0.32177734
+    u1: 0.34521484
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 48
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 害
+    u0: 0.72558594
+    u1: 0.74853516
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 哇
+    u0: 0.7753906
+    u1: 0.79785156
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 哪
+    u0: 0.8208008
+    u1: 0.8442383
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 终
+    u0: 0.375
+    u1: 0.3984375
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 于
+    u0: 0.9116211
+    u1: 0.93408203
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 8
+    pixelOffsetY: 12
+    pixelWidth: 46
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 启
+    u0: 0.17675781
+    u1: 0.2006836
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 程
+    u0: 0.3803711
+    u1: 0.40429688
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 出
+    u0: 0.20166016
+    u1: 0.22265625
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 11
+    pixelOffsetY: 10
+    pixelWidth: 43
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 兴
+    u0: 0.59472656
+    u1: 0.61816406
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 伙
+    u0: 0.33496094
+    u1: 0.36035156
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 计
+    u0: 0.16699219
+    u1: 0.18945312
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 狡
+    u0: 0.9638672
+    u1: 0.98876953
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 猾
+    u0: 0.14941406
+    u1: 0.17333984
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 爆
+    u0: 0.86865234
+    u1: 0.8930664
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 信
+    u0: 0.56396484
+    u1: 0.5883789
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 够
+    u0: 0.77001953
+    u1: 0.79345703
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 5
+    pixelOffsetY: 7
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 取
+    u0: 0.64208984
+    u1: 0.6665039
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 耶
+    u0: 0.52490234
+    u1: 0.5488281
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 件
+    u0: 0.40527344
+    u1: 0.42919922
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: ：
+    u0: 0.9916992
+    u1: 0.9980469
+    v0: 0.6201172
+    v1: 0.64941406
+    pixelOffsetX: 25
+    pixelOffsetY: 23
+    pixelWidth: 13
+    pixelHeight: 30
+    actualWidth: 45.296223
+  - letter: 稀
+    u0: 0.3984375
+    u1: 0.42236328
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 哗
+    u0: 0.3779297
+    u1: 0.40039062
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 啦
+    u0: 0.7475586
+    u1: 0.7709961
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 哎
+    u0: 0.24902344
+    u1: 0.27294922
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: —
+    u0: 0.0146484375
+    u1: 0.040527344
+    v0: 0.8955078
+    v1: 0.90625
+    pixelOffsetX: 5
+    pixelOffsetY: 32
+    pixelWidth: 53
+    pixelHeight: 11
+    actualWidth: 45.310543
+  - letter: 谐
+    u0: 0.14648438
+    u1: 0.16992188
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 港
+    u0: 0.7910156
+    u1: 0.8154297
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 湾
+    u0: 0.41308594
+    u1: 0.4375
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 傅
+    u0: 0.07324219
+    u1: 0.09667969
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 拳
+    u0: 0.5527344
+    u1: 0.578125
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 士
+    u0: 0.81640625
+    u1: 0.83935547
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 统
+    u0: 0.5229492
+    u1: 0.546875
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 治
+    u0: 0.8432617
+    u1: 0.8676758
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 片
+    u0: 0.9169922
+    u1: 0.9399414
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 土
+    u0: 0.79248047
+    u1: 0.8154297
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 祝
+    u0: 0.1303711
+    u1: 0.15527344
+    v0: 0.05078125
+    v1: 0.09765625
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 运
+    u0: 0.026367188
+    u1: 0.051757812
+    v0: 0.05078125
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 耽
+    u0: 0.1743164
+    u1: 0.19824219
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 搁
+    u0: 0.29052734
+    u1: 0.31347656
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 久
+    u0: 0.49072266
+    u1: 0.515625
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 学
+    u0: 0.024414062
+    u1: 0.04736328
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 知
+    u0: 0.42871094
+    u1: 0.45117188
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 识
+    u0: 0.54589844
+    u1: 0.56933594
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 复
+    u0: 0.6503906
+    u1: 0.67529297
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 制
+    u0: 0.119628906
+    u1: 0.14257812
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 雕
+    u0: 0.97021484
+    u1: 0.9941406
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 布
+    u0: 0.24902344
+    u1: 0.27294922
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 普
+    u0: 0.39941406
+    u1: 0.42236328
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 8
+    pixelOffsetY: 7
+    pixelWidth: 47
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 浴
+    u0: 0.6015625
+    u1: 0.62646484
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 室
+    u0: 0.6333008
+    u1: 0.65625
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 锁
+    u0: 0
+    u1: 0.024902344
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 屋
+    u0: 0.77197266
+    u1: 0.79541016
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 办
+    u0: 0.12451172
+    u1: 0.1484375
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 庙
+    u0: 0.9165039
+    u1: 0.9399414
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 崖
+    u0: 0.14648438
+    u1: 0.16992188
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 建
+    u0: 0.9121094
+    u1: 0.9370117
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 悬
+    u0: 0.7373047
+    u1: 0.76123047
+    v0: 0.85546875
+    v1: 0.8964844
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 42
+    actualWidth: 45.296223
+  - letter: 训
+    u0: 0.42333984
+    u1: 0.4453125
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 45
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 练
+    u0: 0.41015625
+    u1: 0.4345703
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 堂
+    u0: 0.44189453
+    u1: 0.46484375
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 敢
+    u0: 0.74902344
+    u1: 0.7734375
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 资
+    u0: 0.6401367
+    u1: 0.6645508
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 格
+    u0: 0.9091797
+    u1: 0.93408203
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 神
+    u0: 0.31445312
+    u1: 0.33740234
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 殿
+    u0: 0.025878906
+    u1: 0.05078125
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 考
+    u0: 0.30859375
+    u1: 0.3330078
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 清
+    u0: 0.47314453
+    u1: 0.4970703
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 掉
+    u0: 0.7167969
+    u1: 0.7402344
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 但
+    u0: 0.59765625
+    u1: 0.62158203
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 7
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 剩
+    u0: 0.89404297
+    u1: 0.91748047
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 龙
+    u0: 0.3984375
+    u1: 0.42236328
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 塔
+    u0: 0.86328125
+    u1: 0.8881836
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 佳
+    u0: 0.21972656
+    u1: 0.24316406
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 搭
+    u0: 0.95654297
+    u1: 0.98095703
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 档
+    u0: 0.42529297
+    u1: 0.44921875
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 哈
+    u0: 0.8286133
+    u1: 0.85253906
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 洞
+    u0: 0.55810547
+    u1: 0.5810547
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 穴
+    u0: 0.359375
+    u1: 0.38378906
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 堡
+    u0: 0.33740234
+    u1: 0.3623047
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 7
+    pixelOffsetY: 7
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 垒
+    u0: 0.41796875
+    u1: 0.44091797
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 箱
+    u0: 0.8535156
+    u1: 0.8774414
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 嗨
+    u0: 0.31152344
+    u1: 0.33398438
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 点
+    u0: 0.6894531
+    u1: 0.7138672
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 燃
+    u0: 0.36083984
+    u1: 0.3852539
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 烟
+    u0: 0.84521484
+    u1: 0.86816406
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 伤
+    u0: 0.34179688
+    u1: 0.36523438
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 当
+    u0: 0.35058594
+    u1: 0.37060547
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 11
+    pixelOffsetY: 9
+    pixelWidth: 41
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 台
+    u0: 0.07470703
+    u1: 0.09863281
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 指
+    u0: 0.62939453
+    u1: 0.6533203
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 危
+    u0: 0.87597656
+    u1: 0.89990234
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 引
+    u0: 0.9560547
+    u1: 0.9760742
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 9
+    pixelOffsetY: 10
+    pixelWidth: 41
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 导
+    u0: 0.33642578
+    u1: 0.35888672
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 46
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 哒
+    u0: 0.2241211
+    u1: 0.2475586
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 9
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 嘟
+    u0: 0.9301758
+    u1: 0.95214844
+    v0: 0.67285156
+    v1: 0.71777344
+    pixelOffsetX: 10
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 应
+    u0: 0.26367188
+    u1: 0.2866211
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 该
+    u0: 0.28759766
+    u1: 0.31054688
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 工
+    u0: 0.85498047
+    u1: 0.8779297
+    v0: 0.85546875
+    v1: 0.8935547
+    pixelOffsetX: 8
+    pixelOffsetY: 13
+    pixelWidth: 47
+    pixelHeight: 39
+    actualWidth: 45.296223
+  - letter: 厂
+    u0: 0.048828125
+    u1: 0.072265625
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 因
+    u0: 0.93408203
+    u1: 0.9550781
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 43
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 部
+    u0: 0.6743164
+    u1: 0.6977539
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 东
+    u0: 0.47509766
+    u1: 0.49902344
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 西
+    u0: 0.40673828
+    u1: 0.42919922
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 46
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 啲
+    u0: 0.15771484
+    u1: 0.17871094
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 10
+    pixelOffsetY: 8
+    pixelWidth: 43
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 陷
+    u0: 0.4711914
+    u1: 0.49316406
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 45
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 阱
+    u0: 0.2841797
+    u1: 0.30664062
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 总
+    u0: 0.07470703
+    u1: 0.09863281
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 乐
+    u0: 0.3876953
+    u1: 0.41210938
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 胜
+    u0: 0.89404297
+    u1: 0.91845703
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 呃
+    u0: 0.4897461
+    u1: 0.5126953
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 9
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 怎
+    u0: 0.5878906
+    u1: 0.6123047
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 丝
+    u0: 0.7988281
+    u1: 0.8208008
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 45
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 损
+    u0: 0.93115234
+    u1: 0.9555664
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 呢
+    u0: 0.47265625
+    u1: 0.49609375
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 系
+    u0: 0.1015625
+    u1: 0.12548828
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 遇
+    u0: 0.28466797
+    u1: 0.30908203
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 又
+    u0: 0.91503906
+    u1: 0.9399414
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 横
+    u0: 0
+    u1: 0.024414062
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 霸
+    u0: 0.2607422
+    u1: 0.28320312
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 戰
+    u0: 0.29882812
+    u1: 0.3227539
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: "\n"
+    u0: 0.17480469
+    u1: 0.17529297
+    v0: 0.05078125
+    v1: 0.051757812
+    pixelOffsetX: 0
+    pixelOffsetY: 0
+    pixelWidth: 1
+    pixelHeight: 1
+    actualWidth: -0.014323354
+  - letter: 搶
+    u0: 0.75683594
+    u1: 0.7817383
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 來
+    u0: 0.65185547
+    u1: 0.6777344
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 53
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 擊
+    u0: 0.6640625
+    u1: 0.68847656
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 敗
+    u0: 0.7373047
+    u1: 0.7626953
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 极
+    u0: 0.7314453
+    u1: 0.75683594
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 5
+    pixelOffsetY: 10
+    pixelWidth: 52
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 捉
+    u0: 0.6386719
+    u1: 0.66308594
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 妙
+    u0: 0.6977539
+    u1: 0.72265625
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 旅
+    u0: 0.7416992
+    u1: 0.7661133
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 年
+    u0: 0.29296875
+    u1: 0.31640625
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 春
+    u0: 0.78466797
+    u1: 0.8100586
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 听
+    u0: 0.9428711
+    u1: 0.9663086
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 9
+    pixelOffsetY: 10
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 劲
+    u0: 0.024414062
+    u1: 0.047851562
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 扔
+    u0: 0.6245117
+    u1: 0.6484375
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 几
+    u0: 0.12939453
+    u1: 0.1538086
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 50
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 残
+    u0: 0.7236328
+    u1: 0.7480469
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 离
+    u0: 0.6088867
+    u1: 0.6298828
+    v0: 0.53222656
+    v1: 0.578125
+    pixelOffsetX: 10
+    pixelOffsetY: 9
+    pixelWidth: 43
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 侦
+    u0: 0.2763672
+    u1: 0.30029297
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 察
+    u0: 0.36328125
+    u1: 0.3881836
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 稍
+    u0: 0.83154297
+    u1: 0.8564453
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 赶
+    u0: 0.2241211
+    u1: 0.24804688
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 千
+    u0: 0.3623047
+    u1: 0.3852539
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 万
+    u0: 0.20507812
+    u1: 0.2290039
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 12
+    pixelWidth: 49
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 补
+    u0: 0.81640625
+    u1: 0.8408203
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 冰
+    u0: 0.103515625
+    u1: 0.12841797
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 蒸
+    u0: 0.25878906
+    u1: 0.2836914
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 汽
+    u0: 0.9379883
+    u1: 0.9628906
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 努
+    u0: 0.025878906
+    u1: 0.05078125
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 秘
+    u0: 0.48632812
+    u1: 0.5107422
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 密
+    u0: 0.9057617
+    u1: 0.9301758
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 楼
+    u0: 0.7583008
+    u1: 0.7836914
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 梯
+    u0: 0.6225586
+    u1: 0.6464844
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 奔
+    u0: 0.7050781
+    u1: 0.72998047
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 赌
+    u0: 0.75390625
+    u1: 0.77783203
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 永
+    u0: 0.22949219
+    u1: 0.2548828
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 5
+    pixelOffsetY: 7
+    pixelWidth: 52
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 远
+    u0: 0.076171875
+    u1: 0.10058594
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 其
+    u0: 0.27392578
+    u1: 0.29785156
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 宝
+    u0: 0.45361328
+    u1: 0.47558594
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 45
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 贵
+    u0: 0.2685547
+    u1: 0.2919922
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 感
+    u0: 0.025390625
+    u1: 0.049804688
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 儿
+    u0: 0.5151367
+    u1: 0.5395508
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 必
+    u0: 0.75341797
+    u1: 0.77783203
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 须
+    u0: 0.80566406
+    u1: 0.8305664
+    v0: 0.29296875
+    v1: 0.3388672
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 未
+    u0: 0.25878906
+    u1: 0.2836914
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 改
+    u0: 0.9008789
+    u1: 0.9248047
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 切
+    u0: 0.52978516
+    u1: 0.5527344
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 弱
+    u0: 0.5136719
+    u1: 0.5366211
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 商
+    u0: 0.765625
+    u1: 0.7890625
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 店
+    u0: 0.92578125
+    u1: 0.94970703
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 条
+    u0: 0.91796875
+    u1: 0.9423828
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 捷
+    u0: 0.47216797
+    u1: 0.4970703
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 径
+    u0: 0.6791992
+    u1: 0.70458984
+    v0: 0.24511719
+    v1: 0.29101562
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 52
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 确
+    u0: 0
+    u1: 0.0234375
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 通
+    u0: 0.051757812
+    u1: 0.076660156
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 豪
+    u0: 0.19921875
+    u1: 0.22314453
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 功
+    u0: 0.8691406
+    u1: 0.89208984
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 盾
+    u0: 0.35546875
+    u1: 0.37939453
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 牌
+    u0: 0.2265625
+    u1: 0.25048828
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 肆
+    u0: 0.8696289
+    u1: 0.8930664
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 聪
+    u0: 0.25390625
+    u1: 0.2783203
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 遍
+    u0: 0.18115234
+    u1: 0.20605469
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 醒
+    u0: 0.4658203
+    u1: 0.48876953
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 告
+    u0: 0.5058594
+    u1: 0.5288086
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 诉
+    u0: 0.4013672
+    u1: 0.42382812
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 环
+    u0: 0.104003906
+    u1: 0.12841797
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 避
+    u0: 0.76708984
+    u1: 0.7915039
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 造
+    u0: 0.052734375
+    u1: 0.07763672
+    v0: 0.05078125
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 卸
+    u0: 0.74560547
+    u1: 0.76904297
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 脑
+    u0: 0.94091797
+    u1: 0.96435547
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 筋
+    u0: 0.35058594
+    u1: 0.37402344
+    v0: 0.049804688
+    v1: 0.09765625
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 遭
+    u0: 0.6044922
+    u1: 0.62841797
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 顿
+    u0: 0.87841797
+    u1: 0.90234375
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 误
+    u0: 0.15136719
+    u1: 0.17529297
+    v0: 0.5800781
+    v1: 0.625
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 49
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 嘉
+    u0: 0.9746094
+    u1: 0.99853516
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 华
+    u0: 0.024414062
+    u1: 0.047851562
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 市
+    u0: 0.4580078
+    u1: 0.48095703
+    v0: 0.6269531
+    v1: 0.671875
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 低
+    u0: 0.6147461
+    u1: 0.63916016
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 差
+    u0: 0.81884766
+    u1: 0.84228516
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 7
+    pixelOffsetY: 7
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 满
+    u0: 0.72314453
+    u1: 0.74658203
+    v0: 0.62597656
+    v1: 0.67089844
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 实
+    u0: 0.049804688
+    u1: 0.07373047
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 纪
+    u0: 0.27294922
+    u1: 0.29638672
+    v0: 0.7207031
+    v1: 0.76464844
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 录
+    u0: 0.15478516
+    u1: 0.17919922
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 7
+    pixelOffsetY: 11
+    pixelWidth: 50
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 整
+    u0: 0.41259766
+    u1: 0.43798828
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 游
+    u0: 0.47998047
+    u1: 0.50390625
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 戏
+    u0: 0.9033203
+    u1: 0.9272461
+    v0: 0.38867188
+    v1: 0.4345703
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 顆
+    u0: 0.94091797
+    u1: 0.9658203
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 6
+    pixelOffsetY: 10
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 原
+    u0: 0.54296875
+    u1: 0.5678711
+    v0: 0.6738281
+    v1: 0.71777344
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: ​
+    u0: 0.17480469
+    u1: 0.17529297
+    v0: 0.056640625
+    v1: 0.057617188
+    pixelOffsetX: 0
+    pixelOffsetY: 0
+    pixelWidth: 1
+    pixelHeight: 1
+    actualWidth: -0.014323354
+  - letter: 否
+    u0: 0.052246094
+    u1: 0.07714844
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 51
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 息
+    u0: 0.203125
+    u1: 0.22753906
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 退
+    u0: 0.5263672
+    u1: 0.5517578
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 希
+    u0: 0.049804688
+    u1: 0.07373047
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 望
+    u0: 0.56152344
+    u1: 0.58447266
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 消
+    u0: 0.33007812
+    u1: 0.3544922
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 返
+    u0: 0.79003906
+    u1: 0.8154297
+    v0: 0.049804688
+    v1: 0.09667969
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 标
+    u0: 0.65185547
+    u1: 0.67626953
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 音
+    u0: 0.6538086
+    u1: 0.6767578
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 控
+    u0: 0.43017578
+    u1: 0.45410156
+    v0: 0.34179688
+    v1: 0.3876953
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 形
+    u0: 0.8388672
+    u1: 0.8623047
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 8
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 画
+    u0: 0.16992188
+    u1: 0.1928711
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 47
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 質
+    u0: 0.052734375
+    u1: 0.07763672
+    v0: 0.24609375
+    v1: 0.2919922
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 简
+    u0: 0.17089844
+    u1: 0.19433594
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 精
+    u0: 0.19921875
+    u1: 0.22314453
+    v0: 0.38964844
+    v1: 0.43554688
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 49
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 细
+    u0: 0.7050781
+    u1: 0.72753906
+    v0: 0.765625
+    v1: 0.8095703
+    pixelOffsetX: 7
+    pixelOffsetY: 10
+    pixelWidth: 46
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 自
+    u0: 0.40527344
+    u1: 0.421875
+    v0: 0.19726562
+    v1: 0.24316406
+    pixelOffsetX: 15
+    pixelOffsetY: 8
+    pixelWidth: 34
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 购
+    u0: 0.2397461
+    u1: 0.2626953
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 买
+    u0: 0.92041016
+    u1: 0.94433594
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 6
+    pixelOffsetY: 11
+    pixelWidth: 49
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 载
+    u0: 0.8144531
+    u1: 0.8378906
+    v0: 0.43652344
+    v1: 0.48242188
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 键
+    u0: 0.71484375
+    u1: 0.7392578
+    v0: 0.3408203
+    v1: 0.38671875
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 选
+    u0: 0.8105469
+    u1: 0.8359375
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 择
+    u0: 0.7841797
+    u1: 0.8095703
+    v0: 0.53222656
+    v1: 0.57714844
+    pixelOffsetX: 5
+    pixelOffsetY: 9
+    pixelWidth: 52
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 免
+    u0: 0.80859375
+    u1: 0.8334961
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 5
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 费
+    u0: 0.023925781
+    u1: 0.046875
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 版
+    u0: 0.025878906
+    u1: 0.05078125
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 9
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 暂
+    u0: 0.3173828
+    u1: 0.3408203
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 停
+    u0: 0.19189453
+    u1: 0.21484375
+    v0: 0.19726562
+    v1: 0.24414062
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 47
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 单
+    u0: 0.14355469
+    u1: 0.16601562
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 帐
+    u0: 0.7495117
+    u1: 0.77246094
+    v0: 0.484375
+    v1: 0.53027344
+    pixelOffsetX: 10
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 户
+    u0: 0.49804688
+    u1: 0.51953125
+    v0: 0.24511719
+    v1: 0.2919922
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 44
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 恢
+    u0: 0.2578125
+    u1: 0.28222656
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 证
+    u0: 0.8642578
+    u1: 0.88720703
+    v0: 0.81152344
+    v1: 0.8535156
+    pixelOffsetX: 8
+    pixelOffsetY: 10
+    pixelWidth: 47
+    pixelHeight: 43
+    actualWidth: 45.296223
+  - letter: 认
+    u0: 0.24414062
+    u1: 0.26757812
+    v0: 0.4375
+    v1: 0.48339844
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 网
+    u0: 0.6098633
+    u1: 0.6308594
+    v0: 0.81152344
+    v1: 0.8544922
+    pixelOffsetX: 10
+    pixelOffsetY: 11
+    pixelWidth: 43
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 络
+    u0: 0.4609375
+    u1: 0.48535156
+    v0: 0.2939453
+    v1: 0.33984375
+    pixelOffsetX: 8
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 序
+    u0: 0.07714844
+    u1: 0.1015625
+    v0: 0
+    v1: 0.048828125
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 50
+    actualWidth: 45.296223
+  - letter: 供
+    u0: 0.73095703
+    u1: 0.7558594
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 般
+    u0: 0.43896484
+    u1: 0.4638672
+    v0: 0
+    v1: 0.047851562
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 49
+    actualWidth: 45.296223
+  - letter: 限
+    u0: 0.89208984
+    u1: 0.91552734
+    v0: 0.19628906
+    v1: 0.24316406
+    pixelOffsetX: 9
+    pixelOffsetY: 9
+    pixelWidth: 48
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: “
+    u0: 0.9008789
+    u1: 0.9111328
+    v0: 0.89453125
+    v1: 0.9111328
+    pixelOffsetX: 8
+    pixelOffsetY: 14
+    pixelWidth: 21
+    pixelHeight: 17
+    actualWidth: 18.712887
+  - letter: ”
+    u0: 0.88916016
+    u1: 0.89990234
+    v0: 0.89453125
+    v1: 0.9111328
+    pixelOffsetX: 7
+    pixelOffsetY: 15
+    pixelWidth: 22
+    pixelHeight: 17
+    actualWidth: 18.712887
+  - letter: 抱
+    u0: 0.32373047
+    u1: 0.34765625
+    v0: 0.1484375
+    v1: 0.1953125
+    pixelOffsetX: 7
+    pixelOffsetY: 8
+    pixelWidth: 49
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 歉
+    u0: 0.025878906
+    u1: 0.05078125
+    v0: 0
+    v1: 0.048828125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 50
+    actualWidth: 45.296223
+  - letter: 求
+    u0: 0.8803711
+    u1: 0.90478516
+    v0: 0.57910156
+    v1: 0.62402344
+    pixelOffsetX: 7
+    pixelOffsetY: 9
+    pixelWidth: 50
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 务
+    u0: 0.88623047
+    u1: 0.9111328
+    v0: 0.09863281
+    v1: 0.14550781
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 联
+    u0: 0.33544922
+    u1: 0.35986328
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 登
+    u0: 0.12939453
+    u1: 0.15429688
+    v0: 0.5332031
+    v1: 0.578125
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 吶
+    u0: 0.045898438
+    u1: 0.06738281
+    v0: 0.6738281
+    v1: 0.71875
+    pixelOffsetX: 9
+    pixelOffsetY: 10
+    pixelWidth: 44
+    pixelHeight: 46
+    actualWidth: 45.296223
+  - letter: 颗
+    u0: 0.43847656
+    u1: 0.4633789
+    v0: 0.71972656
+    v1: 0.7636719
+    pixelOffsetX: 5
+    pixelOffsetY: 11
+    pixelWidth: 51
+    pixelHeight: 45
+    actualWidth: 45.296223
+  - letter: 评
+    u0: 0.3544922
+    u1: 0.37695312
+    v0: 0.48535156
+    v1: 0.53125
+    pixelOffsetX: 9
+    pixelOffsetY: 8
+    pixelWidth: 46
+    pixelHeight: 47
+    actualWidth: 45.296223
+  - letter: 价
+    u0: 0.18115234
+    u1: 0.20605469
+    v0: 0.099609375
+    v1: 0.14648438
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 51
+    pixelHeight: 48
+    actualWidth: 45.296223
+  - letter: 配
+    u0: 0.27978516
+    u1: 0.30322266
+    v0: 0.76660156
+    v1: 0.8095703
+    pixelOffsetX: 8
+    pixelOffsetY: 11
+    pixelWidth: 48
+    pixelHeight: 44
+    actualWidth: 45.296223
+  - letter: 颜
+    u0: 0.58935547
+    u1: 0.61376953
+    v0: 0.14746094
+    v1: 0.19433594
+    pixelOffsetX: 6
+    pixelOffsetY: 8
+    pixelWidth: 50
+    pixelHeight: 48
+    actualWidth: 45.296223
+  image: {fileID: 2800000, guid: 5a2105eac15e7b9c7d93fbcdd4edcb4e, type: 3}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

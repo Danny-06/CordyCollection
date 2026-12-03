@@ -1,0 +1,260 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &5
+SceneSettings:
+  m_ObjectHideFlags: 0
+  m_PVSData:
+  m_PVSObjectsArray: []
+  m_PVSPortalsArray: []
+  m_OcclusionBakeSettings:
+    smallestOccluder: 0
+    smallestHole: 0
+    backfaceThreshold: 0
+--- !u!104 &6
+RenderSettings:
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientLight: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 0}
+  m_ObjectHideFlags: 0
+--- !u!127 &7
+HaloManager:
+  m_ObjectHideFlags: 0
+--- !u!157 &8
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  m_LightProbes: {fileID: 0}
+  m_Lightmaps: []
+  m_LightmapsMode: 1
+  m_BakedColorSpace: 0
+  m_UseDualLightmapsInForward: 0
+  m_LightmapEditorSettings:
+    m_Resolution: 2
+    m_LastUsedResolution: 0
+    m_TextureWidth: 1024
+    m_TextureHeight: 1024
+    m_BounceBoost: 1
+    m_BounceIntensity: 1
+    m_SkyLightColor: {r: 0.86, g: 0.93, b: 1, a: 1}
+    m_SkyLightIntensity: 0
+    m_Quality: 0
+    m_Bounces: 1
+    m_FinalGatherRays: 1000
+    m_FinalGatherContrastThreshold: 0.05
+    m_FinalGatherGradientThreshold: 0
+    m_FinalGatherInterpolationPoints: 15
+    m_AOAmount: 0
+    m_AOMaxDistance: 1
+    m_AOContrast: 1
+    m_LODSurfaceMappingDistance: 1
+    m_Padding: 2
+    m_TextureCompression: 1
+    m_LockAtlas: 0
+--- !u!196 &9
+NavMeshSettings:
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    accuratePlacement: 0
+    minRegionArea: 2
+    widthInaccuracy: 0
+    heightInaccuracy: 0
+  m_NavMesh: {fileID: 0}
+--- !u!1 &1
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 3}
+  - 114: {fileID: 10}
+  m_Layer: 0
+  m_Name: AssetBundleProxyPool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &2
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - 4: {fileID: 4}
+  - 114: {fileID: 11}
+  m_Layer: 0
+  m_Name: Placeholder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &4
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.021119928, y: 192.17598, z: 2.13122}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &10
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 494e203201eabca2f8c814037089ae07, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  master: {fileID: 11409266, guid: 3b8fd78657a730becad19aef7112a9ef, type: 2}
+  list:
+  - name: lv1_ga002
+    prefab: {fileID: 11484216, guid: 6300f03b0fc9e072471b7b4f43e55c53, type: 2}
+  - name: lv1_ga003
+    prefab: {fileID: 11443158, guid: 91f984367865650949581cd60f1bc53e, type: 2}
+  - name: lv1_ga004
+    prefab: {fileID: 11419550, guid: b318479c335240a0aaed6897eb562702, type: 2}
+  - name: lv2_gm001
+    prefab: {fileID: 11443158, guid: d14e2b163ead73617f2645d2ec987c26, type: 2}
+  - name: lv2_gm002
+    prefab: {fileID: 11469566, guid: 9d48e49cacce2686bbdf3061a4682ccc, type: 2}
+  - name: lv2_gm003
+    prefab: {fileID: 11469857, guid: 757d2bec04ce481034f91825f1081774, type: 2}
+  - name: lv3_cc001
+    prefab: {fileID: 11496012, guid: 5d18b6cf402f870a324d50bab896532b, type: 2}
+  - name: lv3_cc002
+    prefab: {fileID: 11458972, guid: 32aaf4cfb7f779f00e46b27e26509188, type: 2}
+  - name: lv4_ss001
+    prefab: {fileID: 11444804, guid: 7d9964e2b9bf2a2d2085004531ab272f, type: 2}
+  - name: lv4_ss002
+    prefab: {fileID: 11434467, guid: 4340346bf1b574410e9e62b2aad5b007, type: 2}
+  - name: lv4_ss003
+    prefab: {fileID: 11405464, guid: b91aba8503bcf7e4cee0b60e4f58de37, type: 2}
+  - name: lv4_ss004
+    prefab: {fileID: 11496729, guid: e1f3f4e26f2a871704018d2eaa6c9704, type: 2}
+  - name: lv5_cs001
+    prefab: {fileID: 11496012, guid: f1298807b880716a12268554010b9380, type: 2}
+  - name: lv5_cs002
+    prefab: {fileID: 11443158, guid: 78bea604234b5675d9809df8a4423efb, type: 2}
+  - name: lv5_cs003
+    prefab: {fileID: 11434467, guid: fbd82652d5f750398892a97d802fef56, type: 2}
+  - name: lv5_cs004
+    prefab: {fileID: 11496012, guid: b2df00893a9adf741cb66147cd25810b, type: 2}
+  - name: safezoneEnergyStage_01
+    prefab: {fileID: 11462687, guid: d2dcd8893379b9176b9f2766c7209e20, type: 2}
+  - name: safezoneEnergyStage_02
+    prefab: {fileID: 11492373, guid: 7dc91e5d9aa479e5545411071c35dd41, type: 2}
+  - name: safezoneEnergyStage_03
+    prefab: {fileID: 11492373, guid: 6e5b3d7cfccec531ba19d57ac6d401ac, type: 2}
+  - name: safezoneEnergyStage_04
+    prefab: {fileID: 11419666, guid: 7a62e48f2f442d40473ef4d5dcc8873a, type: 2}
+  - name: safezone_cc_01_a
+    prefab: {fileID: 11454731, guid: 6efaec03752fadc6b8584b29c08825dc, type: 2}
+  - name: safezone_cc_01_b
+    prefab: {fileID: 11480656, guid: 7ae871505b98c0b7aad6674df3af3218, type: 2}
+  - name: safezone_cc_01_c
+    prefab: {fileID: 11482579, guid: 2aed927572d5b1663d8c55a4a57647ef, type: 2}
+  - name: safezone_cc_01_d
+    prefab: {fileID: 11471360, guid: bce898c65f5024d637aeba847ae2b9b4, type: 2}
+  - name: safezone_cc_01_e
+    prefab: {fileID: 11401372, guid: 836a9d8ab84ee2c9bda67ac39ced85b4, type: 2}
+  - name: safezone_cs_01_a
+    prefab: {fileID: 11486667, guid: e10f80c4bbe75315eca8ca10094a6ce7, type: 2}
+  - name: safezone_cs_01_b
+    prefab: {fileID: 11409309, guid: 97b3a0f136944001eb3bf36efbd15841, type: 2}
+  - name: safezone_cs_01_c
+    prefab: {fileID: 11411975, guid: 36d2b7de1e5c46d2466c0e90bd24858a, type: 2}
+  - name: safezone_cs_01_d
+    prefab: {fileID: 11420844, guid: b297df55d01c6f872e48a77e1067efe2, type: 2}
+  - name: safezone_cs_01_e
+    prefab: {fileID: 11403601, guid: a49dc3a49ff8e7575d21dc4fe7964d85, type: 2}
+  - name: safezone_cs_01_f
+    prefab: {fileID: 11454546, guid: 1735cd80b08bf05d02cb226561110572, type: 2}
+  - name: safezone_cs_01_g
+    prefab: {fileID: 11472182, guid: fee7443a1972b060981ecc157557b3c4, type: 2}
+  - name: safezone_ga_01_a
+    prefab: {fileID: 11474009, guid: 76af9f77d95296b3944335da816da1d1, type: 2}
+  - name: safezone_ga_01_b
+    prefab: {fileID: 11464590, guid: a03709b02f0f55ba0172cf1d234edb18, type: 2}
+  - name: safezone_ga_01_c
+    prefab: {fileID: 11479834, guid: 35e6a842136dfe54da36d36355118d29, type: 2}
+  - name: safezone_ga_01_d
+    prefab: {fileID: 11457662, guid: bf8ddcec51e19062860c7f89c89fe767, type: 2}
+  - name: safezone_ga_01_e
+    prefab: {fileID: 11449862, guid: c905b45cda19b936ef76a16ea1b33d76, type: 2}
+  - name: safezone_gm_01_a
+    prefab: {fileID: 11453428, guid: 62da2fa29b52ada90489175628f9aaf7, type: 2}
+  - name: safezone_gm_01_b
+    prefab: {fileID: 11410883, guid: 0ed60c8bf7d11d3d000e769ff9dfe928, type: 2}
+  - name: safezone_gm_01_c
+    prefab: {fileID: 11498350, guid: d3f4c960dfadb19f6ec9c6634cb9125e, type: 2}
+  - name: safezone_gm_01_d
+    prefab: {fileID: 11477090, guid: c198e9ae84e3765069774fe3d9a45da8, type: 2}
+  - name: safezone_intro
+    prefab: {fileID: 11461818, guid: 78173dc3e98e9231f7a649f0c82db1cc, type: 2}
+  - name: safezone_ss_01_a
+    prefab: {fileID: 11491029, guid: ba070a5b2635886382506b33bc697d6d, type: 2}
+  - name: safezone_ss_01_b
+    prefab: {fileID: 11479834, guid: a46d83a84bee609ed93f0483c4bb66b2, type: 2}
+  - name: safezone_ss_01_c
+    prefab: {fileID: 11482579, guid: 4402915873b68ff4c7721ddcc2926597, type: 2}
+  - name: safezone_ss_01_d
+    prefab: {fileID: 11456797, guid: 9738bba91677691413470dda60639937, type: 2}
+  - name: safezone_ss_01_e
+    prefab: {fileID: 11439548, guid: 386f038d5a651e664b2dea8509d845a2, type: 2}
+  - name: safezone_ss_01_f
+    prefab: {fileID: 11491078, guid: 11e996ac6ae93a1fe2dc0c86e75c285c, type: 2}
+  manualList:
+  - {fileID: 11461526, guid: 84344ab5f7d1283cb000908d1f87fde7, type: 2}
+  - {fileID: 11486885, guid: 73270abf17bdc4b6eb17dae8641de492, type: 2}
+  - {fileID: 11461517, guid: 7e4d152d65d749af713f627cc599ad97, type: 2}
+  - {fileID: 11482579, guid: 4cc8e88c52e5456841fba0380feb74d1, type: 2}
+  - {fileID: 11452907, guid: 11103347fe3fb5a8effd33c9c64806bd, type: 2}
+--- !u!114 &11
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fba28b834cb3ec38c66089e0c0c72f93, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  list:
+  - {fileID: 147589, guid: 3b8fd78657a730becad19aef7112a9ef, type: 2}

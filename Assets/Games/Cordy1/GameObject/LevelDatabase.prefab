@@ -1,0 +1,803 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: LevelDatabase
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24606b569e823146601551592fe4e47e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  data:
+  - levelName: Title
+    levelDisplayName: Title
+    defaultUnlocked: 1
+    showHUDGear: 0
+    showHUDBattery: 0
+    showHUDTime: 0
+    showResultScreen: 0
+    showMapButton: 0
+    goalCollection: 0
+    goalTime: 0
+    collectionStars: 0
+    timeTrialStars: 0
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Maze
+    levelDisplayName: Level 6
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 100
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-01
+    invUnlock: cos_totem_horns
+    isPremium: 1
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Hub01
+    levelDisplayName:
+    defaultUnlocked: 1
+    showHUDGear: 0
+    showHUDBattery: 0
+    showHUDTime: 0
+    showResultScreen: 0
+    showMapButton: 1
+    goalCollection: 0
+    goalTime: 0
+    collectionStars: 0
+    timeTrialStars: 0
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: -1
+    includeInRegular: 0
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-01
+    levelDisplayName: Level 1
+    defaultUnlocked: 1
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 30
+    goalTime: 40
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle01-02
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-02
+    levelDisplayName: Level 2
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 40
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle01-03
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-03
+    levelDisplayName: Level 3
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 30
+    goalTime: 40
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle01-04
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-04
+    levelDisplayName: Level 4
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 30
+    goalTime: 30
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle01-05
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle01-05
+    levelDisplayName: Level 5
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 65
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Maze
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Hub02
+    levelDisplayName:
+    defaultUnlocked: 1
+    showHUDGear: 0
+    showHUDBattery: 0
+    showHUDTime: 0
+    showResultScreen: 0
+    showMapButton: 1
+    goalCollection: 0
+    goalTime: 65
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: -1
+    includeInRegular: 0
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-01
+    levelDisplayName: Level 7
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 40
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-02
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-02
+    levelDisplayName: Level 8
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 60
+    goalTime: 45
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-03
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-03
+    levelDisplayName: Level 9
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-04
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-04
+    levelDisplayName: Level 10
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 60
+    goalTime: 30
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle02-05
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle02-05
+    levelDisplayName: Level 11
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 50
+    goalTime: 55
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Maze02
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Maze02
+    levelDisplayName: Level 12
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 100
+    goalTime: 160
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-01
+    invUnlock: cos_propeller_beanie
+    isPremium: 1
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-01
+    levelDisplayName: Level 13
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 100
+    goalTime: 30
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-02
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-02
+    levelDisplayName: Level 14
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-03
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-03
+    levelDisplayName: Level 15
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 150
+    goalTime: 160
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-04
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-04
+    levelDisplayName: Level 16
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 120
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle03-05
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle03-05
+    levelDisplayName: Level 17
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 150
+    goalTime: 160
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Maze03
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Hub03
+    levelDisplayName:
+    defaultUnlocked: 1
+    showHUDGear: 0
+    showHUDBattery: 0
+    showHUDTime: 0
+    showResultScreen: 0
+    showMapButton: 1
+    goalCollection: 21
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 0
+    hubMusicIndex: -1
+    includeInRegular: 0
+    includeInLite: 0
+    levelFileName:
+  - levelName: Maze03
+    levelDisplayName: Level 18
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 270
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-01
+    invUnlock: cos_balloon_hat
+    isPremium: 1
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-01
+    levelDisplayName: Level 19
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 60
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-02
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-02
+    levelDisplayName: Level 20
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 90
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-03
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-03
+    levelDisplayName: Level 21
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 80
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-04
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-04
+    levelDisplayName: Level 22
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 110
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-05
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 2
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-05
+    levelDisplayName: Level 23
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 80
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-06
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-06
+    levelDisplayName: Level 24
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 105
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-07
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 0
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-07
+    levelDisplayName: Level 25
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 110
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - Puzzle04-08
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: Puzzle04-08
+    levelDisplayName: Level 26
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 90
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock:
+    - PlanetCore
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: 3
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  - levelName: PlanetCore
+    levelDisplayName: Core
+    defaultUnlocked: 0
+    showHUDGear: 1
+    showHUDBattery: 1
+    showHUDTime: 1
+    showResultScreen: 1
+    showMapButton: 1
+    goalCollection: 200
+    goalTime: 100
+    collectionStars: 1
+    timeTrialStars: 1
+    levelsToUnlock: []
+    invUnlock:
+    isPremium: 1
+    hubMusicIndex: -1
+    includeInRegular: 1
+    includeInLite: 0
+    levelFileName:
+  hubData:
+  - name: TOTEM WORLD
+    hubLevel: Hub01
+    innerLevels:
+    - Puzzle01-01
+    - Puzzle01-02
+    - Puzzle01-03
+    - Puzzle01-04
+    - Puzzle01-05
+    - Maze
+    isPremium: 0
+  - name: WINDMILL WORLD
+    hubLevel: Hub02
+    innerLevels:
+    - Puzzle02-01
+    - Puzzle02-02
+    - Puzzle02-03
+    - Puzzle02-04
+    - Puzzle02-05
+    - Maze02
+    isPremium: 0
+  - name: BALLOON WORLD
+    hubLevel: Hub03
+    innerLevels:
+    - Puzzle03-01
+    - Puzzle03-02
+    - Puzzle03-03
+    - Puzzle03-04
+    - Puzzle03-05
+    - Maze03
+    isPremium: 1
+  - name: MOUNTAIN WORLD
+    hubLevel: Hub04
+    innerLevels:
+    - Puzzle04-01
+    - Puzzle04-02
+    - Puzzle04-03
+    - Puzzle04-04
+    - Puzzle04-05
+    - Puzzle04-06
+    - Puzzle04-07
+    - Puzzle04-08
+    isPremium: 1
+  - name: CORE WORLD
+    hubLevel: HubCore
+    innerLevels:
+    - PlanetCore
+    isPremium: 1
+  debugBuildOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags:
+    - DEVELOPMENT_BUILD
+  releaseBuildOptions:
+    iOSIcons: []
+    AndroidIcons: []
+    flags:
+    - RELEASE_BUILD
+  androidMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags:
+      - ANDROID_MARKET
+      - UNCHECKED_MARKET
+    manifest: AndroidMarketManifest.xml
+  verizonMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags:
+      - VERIZON_MARKET
+    manifest: AndroidMarketManifest.xml
+  nookMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags:
+      - NOOK_MARKET
+      - UNCHECKED_MARKET
+      - NO_INAPP_PURCHASE
+    manifest: NookMarketManifest.xml
+  amazonMarket:
+    options:
+      iOSIcons: []
+      AndroidIcons: []
+      flags:
+      - AMAZON_MARKET
+      - UNCHECKED_MARKET
+      - NO_INAPP_PURCHASE
+    manifest: AmazonMarketManifest.xml
+  liteOptions:
+    iOSIcons:
+    - {fileID: 2800000, guid: dafe44a769dc5d21c2663ad5ed5a2684, type: 3}
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: e95e8006e09c8faf70e3e6184ca75883, type: 3}
+    AndroidIcons:
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: 6a3fefee35cff59e9db9bf43e74c212e, type: 3}
+    flags:
+    - LITE_VERSION
+  HDOptions:
+    iOSIcons:
+    - {fileID: 2800000, guid: f24e7b3166afdd70e2688435343230ac, type: 3}
+    - {fileID: 2800000, guid: dafe44a769dc5d21c2663ad5ed5a2684, type: 3}
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: e95e8006e09c8faf70e3e6184ca75883, type: 3}
+    AndroidIcons:
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: 6a3fefee35cff59e9db9bf43e74c212e, type: 3}
+    flags:
+    - HD_VERSION
+  phoneOnlyOptions:
+    iOSIcons:
+    - {fileID: 2800000, guid: dafe44a769dc5d21c2663ad5ed5a2684, type: 3}
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: e95e8006e09c8faf70e3e6184ca75883, type: 3}
+    AndroidIcons:
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: 6a3fefee35cff59e9db9bf43e74c212e, type: 3}
+    flags:
+    - PHONE_ONLY_VERSION
+  unlimitedOptions:
+    iOSIcons:
+    - {fileID: 2800000, guid: dafe44a769dc5d21c2663ad5ed5a2684, type: 3}
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: e95e8006e09c8faf70e3e6184ca75883, type: 3}
+    AndroidIcons:
+    - {fileID: 2800000, guid: 23de7518edba62a509146db7383a07a1, type: 3}
+    - {fileID: 2800000, guid: 6a3fefee35cff59e9db9bf43e74c212e, type: 3}
+    flags:
+    - UNLIMITED_VERSION
+  buildVersion: 16760
+  buildVersionCode: 30
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0
