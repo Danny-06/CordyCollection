@@ -77,6 +77,13 @@ public class RescaleScreenFX : ReloadableMonoBehaviour
 		Vector2 vector3 = new Vector2(maxCanvas.x / vector2.x, maxCanvas.y / vector2.y);
 		float num = Mathf.Max(vector.x * vector3.x / maxCanvas.x, vector.y * vector3.y / maxCanvas.y);
 		float num2 = (scaleMaxByDPI ? (maxFactor * (MathUtil.Max(72f, DeviceInfo.DPI) * (1f / 256f))) : maxFactor);
+		// port: the cap keeps the UI from growing huge on tablets; the phones of the time never reached it. Today's
+		// high-resolution phones do (a 1220-pixel-tall landscape phone needs about 1.6), which shrank menus like the
+		// settings, pause and HUD to about 80%. On a phone-sized screen the UI fills the screen as designed (as in Sky).
+		if (PortScreenIsPhoneSized())
+		{
+			num2 = num;
+		}
 		if (num > num2)
 		{
 			vector3 *= num2 / num;
@@ -160,6 +167,16 @@ public class RescaleScreenFX : ReloadableMonoBehaviour
 		{
 			batch.MarkDirty();
 		}
+	}
+
+	private static bool PortScreenIsPhoneSized()
+	{
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+		float dpi = Screen.dpi;
+		return dpi > 0f && Mathf.Min(PortScreen.width, PortScreen.height) / dpi < 4f;   // narrower than 4 inches
+#else
+		return false;
+#endif
 	}
 
 	private IEnumerator DoUpdateForAWhile()
