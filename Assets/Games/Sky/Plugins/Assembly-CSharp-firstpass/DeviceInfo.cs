@@ -263,7 +263,7 @@ public class DeviceInfo
 		{
 			val = PortCompat.DeviceString(func);
 		}
-		if (val == string.Empty)
+		if (val == string.Empty && PortCompat.HasAndroidBridge)   // port: no Java fallback without the plugin
 		{
 			AndroidJavaObject helper = GetHelper();
 			val = helper.Call<string>(func, new object[0]);
@@ -277,7 +277,7 @@ public class DeviceInfo
 		{
 			val = PortCompat.DeviceFloat(func);
 		}
-		if (val == 0f)
+		if (val == 0f && PortCompat.HasAndroidBridge)   // port: no Java fallback without the plugin
 		{
 			AndroidJavaObject helper = GetHelper();
 			val = helper.Call<float>(func, new object[0]);
@@ -291,7 +291,7 @@ public class DeviceInfo
 		{
 			val = PortCompat.DeviceBool(func) ? 1 : 0;
 		}
-		if (val == -1)
+		if (val == -1 && PortCompat.HasAndroidBridge)   // port: no Java fallback without the plugin
 		{
 			AndroidJavaObject helper = GetHelper();
 			if (helper.Call<bool>(func, new object[0]))
@@ -312,7 +312,7 @@ public class DeviceInfo
 		{
 			val = PortCompat.DeviceInt(func);
 		}
-		if (val == 0)
+		if (val == 0 && PortCompat.HasAndroidBridge)   // port: no Java fallback without the plugin
 		{
 			AndroidJavaObject helper = GetHelper();
 			val = (int)helper.Call<long>(func, new object[0]);

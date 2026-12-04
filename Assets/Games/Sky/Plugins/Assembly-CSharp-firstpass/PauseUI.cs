@@ -128,6 +128,11 @@ public class PauseUI : MonoBehaviour
 	{
 		anim["btn_leaderboard"].EnableRendering(false);
 		anim["txt_leaderboard"].EnableRendering(false);
+		if (!PortCompat.ShowMoreGames)   // port: the "games by SilverTree" store link is gone
+		{
+			anim["btn_otherGames"].EnableRendering(false);
+			anim["txt_otherGames"].EnableRendering(false);
+		}
 	}
 
 	private IEnumerator DoShow()
@@ -160,6 +165,7 @@ public class PauseUI : MonoBehaviour
 		UIButtonInfo btn_continue = new UIButtonInfo(anim["btn_continue"], 3, 4, 0.5f, 0.5f, 0.5f, 0.5f);
 		UIButtonInfo btn_quit = new UIButtonInfo(anim["btn_quit"], 3, 4, 0.5f, 0.5f, 0.5f, 0.5f);
 		UIButtonInfo btn_leaderboard = new UIButtonInfo(anim["btn_leaderboard"], 3, 4, 0.5f, 0.5f, 0.5f, 0.5f);
+		btn_otherGames.allowed = PortCompat.ShowMoreGames;   // port: hidden, so not touchable either
 		UIButtonInfo[] buttons = new UIButtonInfo[8] { btn_options, btn_achievements, btn_controls, btn_upgrades, btn_otherGames, btn_continue, btn_quit, btn_leaderboard };
 		SelectableButtonInfo select_btn_options = btn_options.CreateSelectableInfo();
 		SelectableButtonInfo select_btn_achievements = btn_achievements.CreateSelectableInfo();

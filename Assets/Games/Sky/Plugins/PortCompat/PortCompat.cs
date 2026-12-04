@@ -34,6 +34,10 @@ public static class PortCompat
 	// message when something is taken from the "get more gears" page (with FreeStore it costs nothing).
 	public const bool NoInAppPurchases = true;
 
+	// The pause menu's "games by SilverTree" button opened the publisher's store page, which is gone.
+	// When false the button and its label are hidden (Cordy 2's port does the same).
+	public const bool ShowMoreGames = false;
+
 	// The game's links (store pages, Facebook, Twitter, news) point at pages for the original Android
 	// release. When false they are not opened; the button still does everything else it did.
 	public const bool AllowExternalLinks = false;
@@ -61,11 +65,15 @@ public static class PortCompat
 	{
 		get
 		{
+#if UNITY_ANDROID || UNITY_IOS
+			return 1f;   // phones: the original mix is made for phone speakers; the phone's volume buttons set the level
+#else
 			if (sMasterVolume < 0f)
 			{
 				sMasterVolume = Mathf.Clamp01(ScopedPrefs.GetFloat(MasterVolumeKey, DefaultMasterVolume));
 			}
 			return sMasterVolume;
+#endif
 		}
 		set
 		{

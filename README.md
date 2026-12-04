@@ -36,6 +36,10 @@ rebuilds the original Android releases as Unity projects and puts them together 
     there is one.
 - **The games keep running when the window loses focus.**
 - **Cordy Sky is portrait:** a phone turns the screen; on Windows the window turns portrait while Sky runs.
+- **Fits wide screens and phones:** Cordy and Cordy 2 fill screens up to 22:9 (wider art for Cordy 1's map
+  and Cordy 2's title screen). On phones the games draw under the notch, but buttons and counters stay clear
+  of the notch and the rounded corners. Sky's buttons are sized for phone screens. Game sound plays at full
+  level on phones (use the phone's volume keys).
 
 ## Download
 

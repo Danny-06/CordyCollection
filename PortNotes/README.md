@@ -112,6 +112,19 @@ nothing reacts to the games' input set-up). Art, all taken from the games:
   language list and the dialogs shrink to fit a narrow screen. On a phone the selection screen turns freely;
   Cordy and Cordy 2 lock landscape while they run (`Shell.SetLandscape`), Cordy Sky portrait.
 - README images: `docs/images/` (screenshots of a test build).
+- Phones and wide screens (2026-12-04, made in the ports and assembled):
+  - `PortScreen.MaxAspect` is 22/9 in Cordy 1 and Cordy 2. `WideBackdrop` (`Plugins/PortCompat`) draws a wider
+    texture behind a menu backdrop sprite: Cordy 1's map (`port_map_background_wide.png`, sky extended) and
+    Cordy 2's title (`port_cordy2_title_wide.png`, the 22:9 art; the original sprite is hidden).
+  - Notch: the app draws under it (`androidRenderOutsideSafeArea`). `PortScreen.SafeInsets` = the safe area
+    plus a 3.5% margin on phones (rounded corners); each game's `RescaleScreenFX` moves edge-anchored UI groups
+    in by it. The selection screen does the same with `UiKit.SafeArea` (the `Safe` rect in `SelectorMenu`).
+  - Sky's `RescaleScreenFX` keeps the UI scale of a tablet on screens under 4 inches wide (it looked small).
+  - Phones: master volume is always 1 (`SaveStore.MasterVolume`, `PortCompat.MasterVolume`), the phone's own
+    volume controls loudness. Orientation is asked through the Android activity (`Shell.RequestAndroidOrientation`)
+    so it works with the rotation lock on.
+  - Never copy a port's .cs straight into `Assets/Games`: assemble rewrites attributes and APIs
+    (`RuntimeInitializeOnLoadMethod` -> `CordyCollection.GameStart`); a raw copy starts that game at launch.
 
 ## Testing
 

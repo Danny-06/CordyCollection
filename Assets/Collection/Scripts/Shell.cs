@@ -471,7 +471,9 @@ namespace CordyCollection
 			Screen.autorotateToPortraitUpsideDown = true;
 			Screen.autorotateToLandscapeLeft = true;
 			Screen.autorotateToLandscapeRight = true;
+			StopCoroutine("AutoRotateWhenTurned");
 			Screen.orientation = ScreenOrientation.AutoRotation;
+			RequestAndroidOrientation(AndroidFullUser);
 #elif UNITY_STANDALONE
 			if (mResized && !Screen.fullScreen)
 			{
@@ -489,9 +491,66 @@ namespace CordyCollection
 			Screen.autorotateToPortraitUpsideDown = false;
 			Screen.autorotateToLandscapeLeft = true;
 			Screen.autorotateToLandscapeRight = true;
-			Screen.orientation = ScreenOrientation.AutoRotation;
+			TurnTo(true);
 #endif
 		}
+
+#if UNITY_ANDROID || UNITY_IOS
+		// Unity's AutoRotation keeps whatever orientation the screen is in when the phone's auto-rotate is off,
+		// even one the game doesn't allow (Cordy 2 opened as a strip across an upright phone), and the selection
+		// screen stayed sideways after a landscape game. Android's "user" orientations do the right thing: they
+		// follow the sensor when auto-rotate is on and the phone's chosen orientation when it is off.
+		private const int AndroidUserLandscape = 11;   // ActivityInfo.SCREEN_ORIENTATION_USER_LANDSCAPE
+		private const int AndroidUserPortrait = 12;    // ActivityInfo.SCREEN_ORIENTATION_USER_PORTRAIT
+		private const int AndroidFullUser = 13;        // ActivityInfo.SCREEN_ORIENTATION_FULL_USER
+
+		private static void TurnTo(bool landscape)
+		{
+#if UNITY_ANDROID && !UNITY_EDITOR
+			// Unity's own request first (it posts it to the UI thread), then ours, which lands after it.
+			Screen.orientation = landscape ? ScreenOrientation.LandscapeLeft : ScreenOrientation.Portrait;
+			RequestAndroidOrientation(landscape ? AndroidUserLandscape : AndroidUserPortrait);
+#else
+			if ((Screen.width > Screen.height) == landscape || sInst == null)
+			{
+				Screen.orientation = ScreenOrientation.AutoRotation;
+				return;
+			}
+			Screen.orientation = landscape ? ScreenOrientation.LandscapeLeft : ScreenOrientation.Portrait;
+			sInst.StopCoroutine("AutoRotateWhenTurned");
+			sInst.StartCoroutine("AutoRotateWhenTurned", landscape);
+#endif
+		}
+
+		private IEnumerator AutoRotateWhenTurned(bool landscape)
+		{
+			float end = Time.realtimeSinceStartup + 3f;
+			while ((Screen.width > Screen.height) != landscape && Time.realtimeSinceStartup < end)
+			{
+				yield return null;
+			}
+			yield return new WaitForSecondsRealtime(0.3f);
+			Screen.orientation = ScreenOrientation.AutoRotation;
+		}
+
+		private static void RequestAndroidOrientation(int orientation)
+		{
+#if UNITY_ANDROID && !UNITY_EDITOR
+			try
+			{
+				using (AndroidJavaClass player = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
+				{
+					AndroidJavaObject activity = player.GetStatic<AndroidJavaObject>("currentActivity");
+					activity.Call("runOnUiThread", new AndroidJavaRunnable(() => activity.Call("setRequestedOrientation", orientation)));
+				}
+			}
+			catch (System.Exception e)
+			{
+				Debug.LogWarning("[Collection] orientation request failed: " + e.Message);
+			}
+#endif
+		}
+#endif
 
 		private void SetPortrait()
 		{
@@ -500,7 +559,7 @@ namespace CordyCollection
 			Screen.autorotateToLandscapeRight = false;
 			Screen.autorotateToPortrait = true;
 			Screen.autorotateToPortraitUpsideDown = true;
-			Screen.orientation = ScreenOrientation.AutoRotation;
+			TurnTo(false);
 #elif UNITY_STANDALONE
 			// A window: make it portrait (as Cordy Sky's own build opened). Full screen: the game shows
 			// itself between black bars.

@@ -33,7 +33,7 @@ namespace CordyCollection
 		private readonly List<Card> mCards = new List<Card>();
 		private readonly List<RawImage> mStars = new List<RawImage>();
 		private readonly List<Vector4> mStarData = new List<Vector4>();
-		private RectTransform mCanvas, mTitle;
+		private RectTransform mCanvas, mSafe, mTitle;
 		private RawImage mGlowA, mGlowB;
 		private AudioSource mMusic;
 		private CordyText mChoose;
@@ -86,6 +86,9 @@ namespace CordyCollection
 
 			mCanvas = (RectTransform)UiKit.Canvas(transform, "SelectorCanvas", 0).transform;
 			BuildBackground();
+			// Everything but the background stays clear of a phone's camera notch and rounded corners.
+			mSafe = UiKit.Rect(mCanvas, "Safe");
+			mSafe.gameObject.AddComponent<SafeArea>();
 			BuildTitle();
 			for (int i = 0; i < sOrder.Length; i++)
 			{
@@ -130,7 +133,7 @@ namespace CordyCollection
 
 		private void BuildTitle()
 		{
-			mTitle = UiKit.Place(UiKit.Rect(mCanvas, "Title"), new Vector2(0.5f, 1f), new Vector2(0f, -150f), new Vector2(1600f, 200f));
+			mTitle = UiKit.Place(UiKit.Rect(mSafe, "Title"), new Vector2(0.5f, 1f), new Vector2(0f, -150f), new Vector2(1600f, 200f));
 			RawImage halo = UiKit.Raw(mTitle, "Halo", UiKit.Glow(), new Color(0.35f, 0.8f, 1f, 0.28f));
 			UiKit.Place(halo.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, -10f), new Vector2(1500f, 420f));
 			CordyText cordy = UiKit.Text(mTitle, "Cordy", "CORDY", 150f, Color.white);
@@ -139,13 +142,13 @@ namespace CordyCollection
 			CordyText collection = UiKit.Text(mTitle, "Collection", "COLLECTION", 74f, Color.white);
 			collection.fontSet = "";
 			UiKit.Place(collection.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, -78f), new Vector2(1600f, 90f));
-			mChoose = UiKit.Text(mCanvas, "Choose", Texts.Choose, 40f, Color.white);
+			mChoose = UiKit.Text(mSafe, "Choose", Texts.Choose, 40f, Color.white);
 			UiKit.Place(mChoose.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -318f), new Vector2(1600f, 50f));
 		}
 
 		private void BuildLanguageButton()
 		{
-			mLangRt = UiKit.Place(UiKit.Rect(mCanvas, "Language"), new Vector2(1f, 1f), new Vector2(-215f, -78f), new Vector2(340f, 104f));
+			mLangRt = UiKit.Place(UiKit.Rect(mSafe, "Language"), new Vector2(1f, 1f), new Vector2(-215f, -78f), new Vector2(340f, 104f));
 			mLangGlow = UiKit.Image(mLangRt, "Glow", UiKit.GlowFrame(), new Color(0.35f, 0.9f, 1f, 0f));
 			UiKit.Stretch(mLangGlow.rectTransform).offsetMin = new Vector2(-34f, -34f);
 			mLangGlow.rectTransform.offsetMax = new Vector2(34f, 34f);
@@ -201,7 +204,7 @@ namespace CordyCollection
 		{
 			Card c = new Card { Game = g };
 			float x = (index - (sOrder.Length - 1) * 0.5f) * 600f;
-			c.Rt = UiKit.Place(UiKit.Rect(mCanvas, "Card_" + g.Id), new Vector2(0.5f, 0.5f), new Vector2(x, -150f), new Vector2(540f, 540f));
+			c.Rt = UiKit.Place(UiKit.Rect(mSafe, "Card_" + g.Id), new Vector2(0.5f, 0.5f), new Vector2(x, -150f), new Vector2(540f, 540f));
 
 			c.Glow = UiKit.Image(c.Rt, "Glow", UiKit.GlowFrame(), new Color(0.35f, 0.9f, 1f, 0f));
 			UiKit.Stretch(c.Glow.rectTransform).offsetMin = new Vector2(-60f, -60f);
@@ -286,7 +289,7 @@ namespace CordyCollection
 		// 1920x1080, or 1080x1920 on a portrait screen; the other side follows the screen's shape).
 		private void UpdateLayout()
 		{
-			float w = mCanvas.rect.width, h = mCanvas.rect.height;
+			float w = mSafe.rect.width, h = mSafe.rect.height;
 			// Top right needs the half-width of the title (about 380) plus the button (about 420) on each side.
 			bool langBelow = w < 1600f;
 			float bottom = langBelow ? LangSpace : 40f;

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Added during the port. The game is designed for portrait phones (768:1214 down to 9:16). Whatever the shape of
+// Added during the port. The game is designed for portrait phones (768:1214; the port also fills today's taller phones, down to 9:22). Whatever the shape of
 // the window, the game is drawn in a centred portrait area and the rest of the window is black.
 //
 // Game code uses PortScreen.width / height instead of Screen.width / height, and all "screen" positions it
@@ -10,7 +10,7 @@ public class PortScreen : MonoBehaviour
 	// The menus are laid out on a 768 x 1214 canvas. On anything wider than that shape the game crops the
 	// sides of the canvas (long titles get cut), so this is the widest shape the game area is allowed.
 	public const float MaxAspect = 768f / 1214f;
-	public const float MinAspect = 9f / 16f;  // tallest shape
+	public const float MinAspect = 9f / 22f;  // tallest shape (the original stopped at 9:16; tall phones got black bars)
 
 	private static int sFrame = -1;
 	private static int sWindowW;
@@ -61,6 +61,32 @@ public class PortScreen : MonoBehaviour
 	public static Vector2 offset
 	{
 		get { Refresh(); return new Vector2(sPixelRect.x, sPixelRect.y); }
+	}
+
+	// Port: how far a phone's camera notch and rounded corners reach into the game area, in pixels:
+	// x = left, y = right, z = top, w = bottom. Zero where the whole screen can be used (desktop, older phones).
+	// The game still draws there; RescaleScreenFX keeps edge-anchored UI out of it.
+	public static Vector4 SafeInsets
+	{
+		get
+		{
+			Refresh();
+			Rect safe = Screen.safeArea;
+			float w = Screen.width, h = Screen.height;
+			// left, right, top, bottom of the usable screen, measured from each screen edge
+			float l = safe.xMin, rt = w - safe.xMax, t = h - safe.yMax, b = safe.yMin;
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+			// Rounded screen corners aren't part of Android's safe area: keep a small margin on every edge.
+			float pad = 0.035f * Mathf.Min(w, h);
+			l = Mathf.Max(l, pad);
+			rt = Mathf.Max(rt, pad);
+			t = Mathf.Max(t, pad);
+			b = Mathf.Max(b, pad);
+#endif
+			Rect r = sPixelRect;   // black bars beside the game area count towards the margin
+			return new Vector4(Mathf.Max(0f, l - r.xMin), Mathf.Max(0f, rt - (w - r.xMax)),
+				Mathf.Max(0f, t - (h - r.yMax)), Mathf.Max(0f, b - r.yMin));
+		}
 	}
 
 	// Window position (mouse, touch) -> position inside the game area.

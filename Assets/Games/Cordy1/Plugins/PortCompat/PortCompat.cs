@@ -74,11 +74,15 @@ public static class PortCompat
 	{
 		get
 		{
+#if UNITY_ANDROID || UNITY_IOS
+			return 1f;   // phones: the original mix is made for phone speakers; the phone's volume buttons set the level
+#else
 			if (sMasterVolume < 0f)
 			{
 				sMasterVolume = Mathf.Clamp01(ScopedPrefs.GetFloat(MasterVolumeKey, DefaultMasterVolume));
 			}
 			return sMasterVolume;
+#endif
 		}
 		set
 		{

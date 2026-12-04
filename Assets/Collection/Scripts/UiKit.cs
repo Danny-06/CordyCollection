@@ -208,6 +208,51 @@ namespace CordyCollection
 		}
 	}
 
+	// Keeps a RectTransform on the part of the screen that a phone's camera notch and rounded corners leave
+	// free: Android's safe area, and on phones at least a small margin from every edge. All of it elsewhere.
+	public class SafeArea : MonoBehaviour
+	{
+		private RectTransform mRt;
+		private Vector4 mApplied = new Vector4(-1f, -1f, -1f, -1f);
+		private Vector2 mScreen;
+
+		private void Awake()
+		{
+			mRt = (RectTransform)transform;
+			mRt.pivot = new Vector2(0.5f, 0.5f);
+			Update();
+		}
+
+		public static Vector4 Insets()   // left, right, top, bottom, in pixels
+		{
+			Rect safe = Screen.safeArea;
+			float w = Screen.width, h = Screen.height;
+			Vector4 inset = new Vector4(safe.xMin, w - safe.xMax, h - safe.yMax, safe.yMin);
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+			float pad = 0.035f * Mathf.Min(w, h);   // rounded screen corners
+			inset = Vector4.Max(inset, new Vector4(pad, pad, pad, pad));
+#endif
+			return inset;
+		}
+
+		private void Update()
+		{
+			Vector4 inset = Insets();
+			Vector2 screen = new Vector2(Screen.width, Screen.height);
+			if (inset == mApplied && screen == mScreen)
+			{
+				return;
+			}
+			mApplied = inset;
+			mScreen = screen;
+			float w = Mathf.Max(1f, screen.x), h = Mathf.Max(1f, screen.y);
+			mRt.anchorMin = new Vector2(inset.x / w, inset.w / h);
+			mRt.anchorMax = new Vector2(1f - inset.y / w, 1f - inset.z / h);
+			mRt.offsetMin = Vector2.zero;
+			mRt.offsetMax = Vector2.zero;
+		}
+	}
+
 	// Keeps a canvas' reference shape in step with the screen's (portrait for Cordy Sky).
 	public class ShapeFit : MonoBehaviour
 	{

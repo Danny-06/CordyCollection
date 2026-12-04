@@ -4011,6 +4011,7 @@ GameObject:
   m_Component:
   - 4: {fileID: 470477}
   - 114: {fileID: 11482794}
+  - 114: {fileID: 11499001}
   m_Layer: 13
   m_Name: map_background
   m_TagString: Untagged
@@ -32177,7 +32178,7 @@ MonoBehaviour:
   alpha: 1
   visible: 1
   animColor: {r: 1, g: 1, b: 1, a: 1}
-  modColor: {r: 1, g: 1, b: 1, a: 1}
+  modColor: {r: 1, g: 1, b: 1, a: 0}
   clickEnabled: 1
   DBG_DrawRect: 0
 --- !u!4 &479343
@@ -37207,3 +37208,17 @@ Prefab:
   m_RootGameObject: {fileID: 147589}
   m_IsPrefabParent: 1
   m_IsExploded: 0
+--- !u!114 &11499001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 146858}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68209794d87c4830a907c7d80d65e1f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  texture: {fileID: 2800000, guid: 4b60a2a7f15f4eb72876964c1d7d72eb, type: 3}
+  shader: {fileID: 4800000, guid: 9fd8d9f64909913eb7e076485c631df4, type: 3}
+  width: 1700

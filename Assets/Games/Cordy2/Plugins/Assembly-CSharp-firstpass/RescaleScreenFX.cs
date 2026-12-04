@@ -50,6 +50,8 @@ public class RescaleScreenFX : ReloadableMonoBehaviour
 
 	private int mAppliedHeight;
 
+	private Vector4 mAppliedInsets;
+
 	private void Awake()
 	{
 		Root = base.transform;
@@ -131,6 +133,27 @@ public class RescaleScreenFX : ReloadableMonoBehaviour
 		float num6 = ((yAnchor != YAnchor.FarTop && yAnchor != YAnchor.FarBottom) ? 0f : ((0.5f - num4) * (maxCanvas.y - minCanvas.y) * vector3.y));
 		Root.localScale = new Vector3(vector3.x, vector3.y, 1f);
 		Root.localPosition = new Vector3((1f - vector3.x) * num3 * maxCanvas.x + num5, (vector3.y - 1f) * num4 * maxCanvas.y + num6, 0f);
+		// Port: keep edge-anchored UI out of a phone's camera notch; the game itself still draws there.
+		Vector4 safe = PortScreen.SafeInsets;
+		Vector3 pos = Root.localPosition;
+		if (num3 == 0f)
+		{
+			pos.x += safe.x * maxCanvas.x / PortScreen.width;
+		}
+		else if (num3 == 1f)
+		{
+			pos.x -= safe.y * maxCanvas.x / PortScreen.width;
+		}
+		if (num4 == 0f)
+		{
+			pos.y -= safe.z * maxCanvas.y / PortScreen.height;
+		}
+		else if (num4 == 1f)
+		{
+			pos.y += safe.w * maxCanvas.y / PortScreen.height;
+		}
+		Root.localPosition = pos;
+		mAppliedInsets = safe;
 		mAppliedWidth = PortScreen.width;
 		mAppliedHeight = PortScreen.height;
 		if (batch != null)
@@ -143,7 +166,7 @@ public class RescaleScreenFX : ReloadableMonoBehaviour
 	{
 		while (true)
 		{
-			if (mAppliedHeight != PortScreen.height || mAppliedWidth != PortScreen.width)
+			if (mAppliedHeight != PortScreen.height || mAppliedWidth != PortScreen.width || mAppliedInsets != PortScreen.SafeInsets)
 			{
 				Apply();
 			}

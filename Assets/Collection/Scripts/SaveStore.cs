@@ -332,7 +332,11 @@ namespace CordyCollection
 
 		public static float MasterVolume
 		{
+#if UNITY_ANDROID || UNITY_IOS
+			get { return 1f; }   // phones: the phone's volume buttons set the level
+#else
 			get { return Mathf.Clamp01(Collection.GetFloat("PortMasterVolume", DefaultMasterVolume)); }
+#endif
 			set { Collection.SetFloat("PortMasterVolume", Mathf.Clamp01(value)); Collection.Save(); }
 		}
 

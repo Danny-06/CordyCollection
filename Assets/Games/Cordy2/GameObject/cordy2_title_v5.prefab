@@ -43,6 +43,7 @@ GameObject:
   m_Component:
   - 4: {fileID: 407524}
   - 114: {fileID: 11452907}
+  - 114: {fileID: 11499001}
   m_Layer: 13
   m_Name: bkg_cordy2TitleScreen
   m_TagString: Untagged
@@ -15156,3 +15157,18 @@ Prefab:
   m_RootGameObject: {fileID: 147589}
   m_IsPrefabParent: 1
   m_IsExploded: 0
+--- !u!114 &11499001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 109266}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8debc1cce35983583caac6ba1c6a0dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  texture: {fileID: 2800000, guid: 13b2ce83a2cdeedf72ee34994e36a26b, type: 3}
+  shader: {fileID: 4800000, guid: a8c55d5c8bcfdd989b51d9879f95751a, type: 3}
+  width: 1540
+  hideOriginal: 1
