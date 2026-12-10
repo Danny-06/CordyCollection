@@ -93,6 +93,7 @@ namespace CordyCollection
 			SetSelectorOrientation();
 			SceneManager.sceneLoaded += OnSceneLoaded;
 			ShellRemote.Start(this);
+			AppVersion.ApplyWindowTitle();
 		}
 
 		private void Start()

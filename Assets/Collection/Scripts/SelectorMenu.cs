@@ -99,6 +99,10 @@ namespace CordyCollection
 				}
 			}
 			BuildLanguageButton();
+			// The version, small in the bottom right corner, so a bug report can say which build it is about.
+			CordyText version = UiKit.Text(mSafe, "Version", AppVersion.Label, 28f, new Color(0.7f, 0.85f, 1f, 0.6f));
+			version.fontSet = "";
+			UiKit.Place(version.rectTransform, new Vector2(1f, 0f), new Vector2(-70f, 32f), new Vector2(120f, 40f));
 			UpdateLayout();
 			Lang.Changed += RefreshTexts;
 			mMusic = gameObject.AddComponent<AudioSource>();

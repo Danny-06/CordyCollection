@@ -33,6 +33,8 @@ public class ParticleEmitter : MonoBehaviour
 	private bool mOneShotFired;
 	private bool mHadParticles;
 	private float mSinceBurst;
+	private float mLegacyMaxSize = -1f;
+	private float mAppliedAspect;
 
 	public bool emit
 	{
@@ -231,7 +233,8 @@ public class ParticleEmitter : MonoBehaviour
 		mSystemRenderer.receiveShadows = false;
 		mSystemRenderer.sortMode = ParticleSystemSortMode.None;
 		mSystemRenderer.cameraVelocityScale = r.cameraVelocityScale;
-		mSystemRenderer.maxParticleSize = Mathf.Max(0.0001f, r.maxParticleSize);
+		mLegacyMaxSize = r.maxParticleSize;
+		ApplyMaxParticleSize();
 		switch (r.stretchParticles)
 		{
 		case 2:
@@ -268,11 +271,35 @@ public class ParticleEmitter : MonoBehaviour
 		}
 	}
 
+	// The legacy maxParticleSize was a fraction of the view's HEIGHT; the ParticleSystem's is a fraction of its
+	// WIDTH (measured in both orientations). Passed on unchanged, capped effects (the shock rings of jumps and
+	// landings, glows) were 1.8x too big on a 16:9 screen and 2.2x on a 22:9 phone, and too small in portrait.
+	private void ApplyMaxParticleSize()
+	{
+		if (mSystemRenderer == null || mLegacyMaxSize < 0f)
+		{
+			return;
+		}
+		mAppliedAspect = ViewAspect();
+		mSystemRenderer.maxParticleSize = Mathf.Max(0.0001f, mLegacyMaxSize / mAppliedAspect);
+	}
+
+	private static float ViewAspect()
+	{
+		Camera cam = Camera.main;
+		Rect r = cam != null ? cam.pixelRect : new Rect(0f, 0f, Screen.width, Screen.height);
+		return r.width > 0f && r.height > 0f ? r.width / r.height : 1f;
+	}
+
 	private void LateUpdate()
 	{
 		if (!Setup())
 		{
 			return;
+		}
+		if (Mathf.Abs(ViewAspect() - mAppliedAspect) > 0.001f)
+		{
+			ApplyMaxParticleSize();   // the window or the phone turned
 		}
 		if (Time.timeScale > 0f)
 		{

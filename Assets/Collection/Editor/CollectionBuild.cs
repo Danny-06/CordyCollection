@@ -110,7 +110,8 @@ public static class CollectionBuild
 	{
 		PlayerSettings.companyName = "SilverTree Media";
 		PlayerSettings.productName = "Cordy Collection";
-		PlayerSettings.bundleVersion = "1.0";
+		PlayerSettings.bundleVersion = CordyCollection.AppVersion.Name;   // see AppVersion for how to release
+		PlayerSettings.Android.bundleVersionCode = CordyCollection.AppVersion.AndroidCode;
 		PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.cordyport.collection");
 		PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Standalone, "com.cordyport.collection");
 		// The selection and two of the games are landscape, Cordy Sky is portrait: all four are allowed,

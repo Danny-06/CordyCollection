@@ -49,6 +49,16 @@ See [Releases](../../releases):
   saves go to your user folder) and run `CordyCollection.exe`.
 - **Android:** install `CordyCollection.apk`. You need to allow installs from unknown sources.
 
+Each release has its own version number (v1.0, v1.1, ...) and notes on what changed. The version you have is
+shown in the bottom right corner of the selection screen and, on Windows, in the window's title bar; please
+mention it when you report a problem. A newer APK installs over an older one and keeps your saves.
+
+## Releasing a new version
+
+The version is set in one place, `Assets/Collection/Scripts/AppVersion.cs`: raise `Name`, and `AndroidCode` by
+one (Android only takes an APK as an update when its code is higher). Build both platforms and publish them as a
+new GitHub release `v<Name>` with notes on what changed. Earlier releases stay as they are.
+
 ## Building it yourself
 
 1. Install **Unity 2022.3.22f1** with Windows and/or Android build support.
